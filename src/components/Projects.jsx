@@ -1,53 +1,139 @@
-import img1 from '../assets/images/Image1.png'
-import img2 from '../assets/images/Image2.png'
-import img3 from '../assets/images/Image3.png'
-import img4 from '../assets/images/Image4.png'
-import img5 from '../assets/images/Image5.png'
-import imgBox2 from '../assets/images/ImageBox2.png'
+import { useState, useRef } from 'react'
+import SectionLabel from './SectionLabel'
+import { PROJECTS } from '../data/projects'
+import img1 from '../assets/images/projects/Paseo Venado default.jpg'
+import img2 from '../assets/images/projects/The Canyons — garage doors front.jpg'
+import img3 from '../assets/images/projects/the-oaks.png'
+import img4 from '../assets/images/projects/jens.png'
+import img5 from '../assets/images/projects/project-5.png'
+const PROJECT_IMAGES = {
+  'paseo-venado': { img: img1 },
+  'the-canyons':  { img: img2 },
+  'the-oaks':     { img: img3 },
+  'jens':         { img: img4 },
+  'project-5':    { img: img5 },
+}
 
-function SectionLabel({ text }) {
+function ProjectImage({ project, height }) {
+  const [tapped, setTapped] = useState(false)
+  const [hovered, setHovered] = useState(false)
+  const active = hovered || tapped
+  const { img } = PROJECT_IMAGES[project.slug]
   return (
-    <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1rem' }}>
-      <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="#6b7280" strokeWidth="2"><g clipPath="url(#cpr)"><path d="M2.5 7.5L10 1.667L17.5 7.5V16.667a1.667 1.667 0 01-1.667 1.666H4.167A1.667 1.667 0 012.5 16.667V7.5z" strokeLinecap="round" strokeLinejoin="round"/><path d="M7.5 18.333V10H12.5V18.333" strokeLinecap="round" strokeLinejoin="round"/></g><defs><clipPath id="cpr"><rect width="20" height="20" fill="white"/></clipPath></defs></svg>
-      <span style={{ fontSize: '0.7rem', fontWeight: 600, color: '#6b7280', letterSpacing: '0.18em', textTransform: 'uppercase' }}>{text}</span>
+    <div
+      onMouseEnter={() => setHovered(true)}
+      onMouseLeave={() => setHovered(false)}
+      onClick={() => setTapped(t => !t)}
+      style={{ overflow: 'hidden', position: 'relative', height, cursor: 'pointer', flexShrink: 0 }}
+    >
+      <img src={img} alt={project.alt} style={{
+        position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover',
+      }} />
+      <div style={{
+        position: 'absolute', inset: 0,
+        background: 'rgba(0,0,0,0.18)',
+        opacity: active ? 1 : 0, transition: 'opacity 0.4s ease',
+      }} />
     </div>
   )
 }
 
-const PHOTOS = [
-  { label: 'Custom Home — Sierra Vista',       img: img1 },
-  { label: 'Spec Home — Cochise County',        img: img2 },
-  { label: 'Metal Roof — Hereford AZ',          img: img3 },
-  { label: 'Custom Build — Fort Huachuca',      img: img4 },
-  { label: 'Home Renovation — Bisbee',          img: img5 },
-  { label: 'Commercial Project — Sierra Vista', img: imgBox2 },
-]
+function MobileCarousel() {
+  const [active, setActive] = useState(0)
+  const trackRef = useRef(null)
+
+  const handleScroll = () => {
+    const el = trackRef.current
+    if (!el) return
+    const idx = Math.round(el.scrollLeft / el.offsetWidth)
+    setActive(idx)
+  }
+
+  const goTo = (i) => {
+    const el = trackRef.current
+    if (!el) return
+    el.scrollTo({ left: i * el.offsetWidth, behavior: 'smooth' })
+    setActive(i)
+  }
+
+  return (
+    <div style={{ position: 'relative' }}>
+      <div
+        ref={trackRef}
+        onScroll={handleScroll}
+        style={{
+          display: 'flex', overflowX: 'scroll', scrollSnapType: 'x mandatory',
+          scrollBehavior: 'smooth', WebkitOverflowScrolling: 'touch',
+          gap: 12, paddingBottom: 4,
+          msOverflowStyle: 'none', scrollbarWidth: 'none',
+        }}
+      >
+        {PROJECTS.map(p => (
+          <div key={p.slug} style={{ scrollSnapAlign: 'center', width: '85vw', flexShrink: 0 }}>
+            <ProjectImage project={p} height={240} />
+          </div>
+        ))}
+      </div>
+      {/* Dot indicators */}
+      <div style={{ display: 'flex', justifyContent: 'center', gap: 8, marginTop: 16 }}>
+        {PROJECTS.map((p, i) => (
+          <button
+            key={p.slug}
+            onClick={() => goTo(i)}
+            aria-label={`Go to ${p.label}`}
+            style={{
+              width: i === active ? 20 : 8, height: 8, borderRadius: 4,
+              background: i === active ? '#245079' : '#CBD5E1',
+              border: 'none', padding: 0, cursor: 'pointer',
+              transition: 'all 0.3s ease',
+            }}
+          />
+        ))}
+      </div>
+    </div>
+  )
+}
 
 export default function Projects() {
+  const [row1, row2] = [PROJECTS.slice(0, 2), PROJECTS.slice(2)]
   return (
-    <section id="projects" style={{ background: '#fff', padding: '5rem 2rem' }}>
-      <div style={{ maxWidth: 1280, margin: '0 auto' }}>
-        <SectionLabel text="Projects" />
-        <h2 style={{ fontSize: 'clamp(1.8rem, 3vw, 2.6rem)', fontWeight: 700, color: '#111827', marginBottom: '0.75rem' }}>
-          Featured Projects
-        </h2>
-        <p style={{ color: '#6b7280', fontSize: '0.95rem', lineHeight: 1.75, maxWidth: 620, marginBottom: '3rem' }}>
-          See the craftsmanship and care that define every Su Casa Builders project. Our portfolio includes custom homes, additions, and specialty work completed across Southeast Arizona. Each project reflects our attention to detail, quality materials, and commitment to lasting construction.
-        </p>
+    <section id="projects" style={{ background: '#fff' }}>
+      <div style={{ maxWidth: 1440, margin: '0 auto', padding: '100px 75px', display: 'flex', flexDirection: 'column', gap: 80 }}>
+        <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: 0 }}>
+          <SectionLabel text="Projects" />
+          <h2 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 48, fontWeight: 400, color: '#245079', lineHeight: '130%', margin: '4px 0 16px' }}>
+            Featured Projects
+          </h2>
+          <p style={{ fontFamily: 'Manrope, sans-serif', color: '#3C3C3C', fontSize: 20, fontWeight: 400, lineHeight: '140%', margin: 0, maxWidth: 860 }}>
+            See the craftsmanship and care that define every Su Casa Builders project. Our portfolio includes custom homes, additions, and specialty work completed across Southeast Arizona. Each project reflects our attention to detail, quality materials, and commitment to lasting construction.
+          </p>
+        </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '1rem' }}>
-          {PHOTOS.map(p => (
-            <div key={p.label} style={{ position: 'relative', height: 220, borderRadius: 6, overflow: 'hidden', cursor: 'pointer' }}
-              onMouseEnter={e => e.currentTarget.querySelector('.overlay').style.opacity = '1'}
-              onMouseLeave={e => e.currentTarget.querySelector('.overlay').style.opacity = '0'}>
-              <img src={p.img} alt={p.label} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
-              <div className="overlay" style={{ position: 'absolute', inset: 0, background: 'rgba(0,0,0,0.55)', display: 'flex', alignItems: 'center', justifyContent: 'center', opacity: 0, transition: 'opacity 0.3s' }}>
-                <span style={{ color: '#fff', fontWeight: 600, fontSize: '0.9rem', borderBottom: '1px solid white', paddingBottom: 2 }}>{p.label}</span>
-              </div>
-            </div>
-          ))}
+        {/* Desktop grid */}
+        <div className="projects-desktop" style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
+          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 20 }}>
+            {row1.map(p => <ProjectImage key={p.slug} project={p} height={320} />)}
+          </div>
+          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: 20 }}>
+            {row2.map(p => <ProjectImage key={p.slug} project={p} height={290} />)}
+          </div>
+        </div>
+
+        {/* Mobile carousel */}
+        <div className="projects-mobile" style={{ display: 'none' }}>
+          <MobileCarousel />
         </div>
       </div>
+      <style>{`
+        .projects-desktop ::-webkit-scrollbar { display: none; }
+        @media (max-width: 768px) {
+          #projects > div { padding: 60px 24px !important; gap: 40px !important; }
+          .projects-desktop { display: none !important; }
+          .projects-mobile { display: block !important; }
+          .projects-mobile div[style*="overflow"] { overflow-x: scroll !important; }
+          .projects-mobile div[style*="overflow"]::-webkit-scrollbar { display: none; }
+        }
+      `}</style>
     </section>
   )
 }
