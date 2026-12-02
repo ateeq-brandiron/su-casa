@@ -6,17 +6,23 @@ import img2 from '../assets/images/projects/The Canyons — garage doors front.j
 import img3 from '../assets/images/projects/the-oaks.png'
 import img4 from '../assets/images/projects/jens.png'
 import img5 from '../assets/images/projects/project-5.png'
+import hover1 from '../assets/images/projects/Paseo - Image 1.png'
+import hover2 from '../assets/images/projects/Canyons - Image 3.png'
+import hover3 from '../assets/images/projects/The Oaks - Image 2.png'
+import hover4 from '../assets/images/projects/Jens - Image 4.png'
+import hover5 from '../assets/images/projects/The Willow.jpeg'
+
 const PROJECT_IMAGES = {
-  'paseo-venado': { img: img1 },
-  'the-canyons':  { img: img2 },
-  'the-oaks':     { img: img3 },
-  'jens':         { img: img4 },
-  'project-5':    { img: img5 },
+  'paseo-venado': { img: img1, hoverImg: hover1 },
+  'the-canyons':  { img: img2, hoverImg: hover2 },
+  'the-oaks':     { img: img3, hoverImg: hover3 },
+  'jens':         { img: img4, hoverImg: hover4 },
+  'project-5':    { img: img5, hoverImg: hover5 },
 }
 
 function ProjectImage({ project, height }) {
   const [hovered, setHovered] = useState(false)
-  const { img } = PROJECT_IMAGES[project.slug]
+  const { img, hoverImg } = PROJECT_IMAGES[project.slug]
   return (
     <div
       onMouseEnter={() => setHovered(true)}
@@ -25,7 +31,11 @@ function ProjectImage({ project, height }) {
     >
       <img src={img} alt={project.alt} style={{
         position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover',
-        transform: hovered ? 'scale(1.04)' : 'scale(1)', transition: 'transform 0.5s ease',
+        opacity: hovered ? 0 : 1, transition: 'opacity 0.5s ease',
+      }} />
+      <img src={hoverImg} alt={project.alt} style={{
+        position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover',
+        opacity: hovered ? 1 : 0, transition: 'opacity 0.5s ease',
       }} />
     </div>
   )
@@ -67,7 +77,6 @@ function MobileCarousel() {
           </div>
         ))}
       </div>
-      {/* Dot indicators */}
       <div style={{ display: 'flex', justifyContent: 'center', gap: 8, marginTop: 16 }}>
         {PROJECTS.map((p, i) => (
           <button
