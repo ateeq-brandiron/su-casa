@@ -94,6 +94,7 @@ export default function Hero() {
           width: '100%', height: '100%',
           objectFit: 'cover', objectPosition: 'center 30%',
         }} />
+        <div style={{ position: 'absolute', inset: 0, background: 'rgba(0,0,0,0.25)' }} />
 
         {/* Text — bottom-left, aligned to page grid */}
         <div style={{
