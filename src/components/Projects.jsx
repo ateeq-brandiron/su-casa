@@ -37,13 +37,8 @@ export default function Projects() {
 
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '1rem' }}>
           {PHOTOS.map(p => (
-            <div key={p.label} style={{ position: 'relative', height: 220, borderRadius: 6, overflow: 'hidden', cursor: 'pointer' }}
-              onMouseEnter={e => e.currentTarget.querySelector('.overlay').style.opacity = '1'}
-              onMouseLeave={e => e.currentTarget.querySelector('.overlay').style.opacity = '0'}>
+            <div key={p.label} style={{ position: 'relative', height: 220, borderRadius: 6, overflow: 'hidden' }}>
               <img src={p.img} alt={p.label} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
-              <div className="overlay" style={{ position: 'absolute', inset: 0, background: 'rgba(0,0,0,0.55)', display: 'flex', alignItems: 'center', justifyContent: 'center', opacity: 0, transition: 'opacity 0.3s' }}>
-                <span style={{ color: '#fff', fontWeight: 600, fontSize: '0.9rem', borderBottom: '1px solid white', paddingBottom: 2 }}>{p.label}</span>
-              </div>
             </div>
           ))}
         </div>
