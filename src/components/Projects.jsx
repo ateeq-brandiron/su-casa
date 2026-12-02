@@ -6,49 +6,27 @@ import img2 from '../assets/images/projects/The Canyons — garage doors front.j
 import img3 from '../assets/images/projects/the-oaks.png'
 import img4 from '../assets/images/projects/jens.png'
 import img5 from '../assets/images/projects/project-5.png'
-import hover1 from '../assets/images/projects/Paseo - Image 1.png'
-import hover2 from '../assets/images/projects/Canyons - Image 3.png'
-import hover3 from '../assets/images/projects/The Oaks - Image 2.png'
-import hover4 from '../assets/images/projects/Jens - Image 4.png'
-import hover5 from '../assets/images/projects/The Willow.jpeg'
-
-// Default images (plain photos) and hover images (with text overlay) in slug order
 const PROJECT_IMAGES = {
-  'paseo-venado': { img: img1, hoverImg: hover1 },
-  'the-canyons':  { img: img2, hoverImg: hover2 },
-  'the-oaks':     { img: img3, hoverImg: hover3 },
-  'jens':         { img: img4, hoverImg: hover4 },
-  'project-5':    { img: img5, hoverImg: hover5 },
+  'paseo-venado': { img: img1 },
+  'the-canyons':  { img: img2 },
+  'the-oaks':     { img: img3 },
+  'jens':         { img: img4 },
+  'project-5':    { img: img5 },
 }
 
 function ProjectImage({ project, height }) {
-  const [tapped, setTapped] = useState(false)
   const [hovered, setHovered] = useState(false)
-  const active = hovered || tapped
-  const { img, hoverImg } = PROJECT_IMAGES[project.slug]
+  const { img } = PROJECT_IMAGES[project.slug]
   return (
     <div
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
-      onClick={() => setTapped(t => !t)}
-      style={{ overflow: 'hidden', position: 'relative', height, cursor: 'pointer', flexShrink: 0 }}
+      style={{ overflow: 'hidden', position: 'relative', height, flexShrink: 0 }}
     >
       <img src={img} alt={project.alt} style={{
         position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover',
-        opacity: active ? 0 : 1, transition: 'opacity 0.5s ease',
+        transform: hovered ? 'scale(1.04)' : 'scale(1)', transition: 'transform 0.5s ease',
       }} />
-      <img src={hoverImg} alt="" aria-hidden="true" style={{
-        position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover',
-        opacity: active ? 1 : 0, transition: 'opacity 0.5s ease',
-      }} />
-      <div style={{
-        position: 'absolute', inset: 0,
-        background: 'linear-gradient(180deg, rgba(0,0,0,0.00) 40%, rgba(0,0,0,0.70) 100%)',
-        opacity: active ? 1 : 0, transition: 'opacity 0.5s ease',
-        display: 'flex', justifyContent: 'center', alignItems: 'flex-end', padding: '0 0 20px',
-      }}>
-        <span style={{ fontFamily: 'Manrope, sans-serif', fontWeight: 500, fontSize: 18, color: '#fff', lineHeight: '130%', textAlign: 'center' }}>{project.label}</span>
-      </div>
     </div>
   )
 }
