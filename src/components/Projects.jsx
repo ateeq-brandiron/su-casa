@@ -1,38 +1,31 @@
 import { useState, useRef } from 'react'
-import SectionLabel from './SectionLabel'
-import { PROJECTS } from '../data/projects'
-import img1 from '../assets/images/projects/Paseo Venado default.jpg'
-import img2 from '../assets/images/projects/The Canyons — garage doors front.jpg'
-import img3 from '../assets/images/projects/the-oaks.png'
-import img4 from '../assets/images/projects/jens.png'
-import img5 from '../assets/images/projects/project-5.png'
-const PROJECT_IMAGES = {
-  'paseo-venado': { img: img1 },
-  'the-canyons':  { img: img2 },
-  'the-oaks':     { img: img3 },
-  'jens':         { img: img4 },
-  'project-5':    { img: img5 },
-}
+import img1 from '../assets/images/Image1.png'
+import img2 from '../assets/images/Image2.png'
+import img3 from '../assets/images/Image3.png'
+import img4 from '../assets/images/Image4.png'
+import img5 from '../assets/images/Image5.png'
+import img6 from '../assets/images/ImageBox2.png'
+
+const PROJECTS = [
+  { slug: 'p1', alt: 'Su Casa Builders project 1', img: img1 },
+  { slug: 'p2', alt: 'Su Casa Builders project 2', img: img2 },
+  { slug: 'p3', alt: 'Su Casa Builders project 3', img: img3 },
+  { slug: 'p4', alt: 'Su Casa Builders project 4', img: img4 },
+  { slug: 'p5', alt: 'Su Casa Builders project 5', img: img5 },
+  { slug: 'p6', alt: 'Su Casa Builders project 6', img: img6 },
+]
 
 function ProjectImage({ project, height }) {
-  const [tapped, setTapped] = useState(false)
   const [hovered, setHovered] = useState(false)
-  const active = hovered || tapped
-  const { img } = PROJECT_IMAGES[project.slug]
   return (
     <div
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
-      onClick={() => setTapped(t => !t)}
-      style={{ overflow: 'hidden', position: 'relative', height, cursor: 'pointer', flexShrink: 0 }}
+      style={{ overflow: 'hidden', position: 'relative', height, flexShrink: 0 }}
     >
-      <img src={img} alt={project.alt} style={{
+      <img src={project.img} alt={project.alt} style={{
         position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover',
-      }} />
-      <div style={{
-        position: 'absolute', inset: 0,
-        background: 'rgba(0,0,0,0.18)',
-        opacity: active ? 1 : 0, transition: 'opacity 0.4s ease',
+        transform: hovered ? 'scale(1.04)' : 'scale(1)', transition: 'transform 0.5s ease',
       }} />
     </div>
   )
@@ -74,13 +67,12 @@ function MobileCarousel() {
           </div>
         ))}
       </div>
-      {/* Dot indicators */}
       <div style={{ display: 'flex', justifyContent: 'center', gap: 8, marginTop: 16 }}>
         {PROJECTS.map((p, i) => (
           <button
             key={p.slug}
             onClick={() => goTo(i)}
-            aria-label={`Go to ${p.label}`}
+            aria-label={`Go to project ${i + 1}`}
             style={{
               width: i === active ? 20 : 8, height: 8, borderRadius: 4,
               background: i === active ? '#245079' : '#CBD5E1',
@@ -100,7 +92,10 @@ export default function Projects() {
     <section id="projects" style={{ background: '#fff' }}>
       <div style={{ maxWidth: 1440, margin: '0 auto', padding: '100px 75px', display: 'flex', flexDirection: 'column', gap: 80 }}>
         <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: 0 }}>
-          <SectionLabel text="Projects" />
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1rem' }}>
+            <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="#6b7280" strokeWidth="2"><g clipPath="url(#cpr)"><path d="M2.5 7.5L10 1.667L17.5 7.5V16.667a1.667 1.667 0 01-1.667 1.666H4.167A1.667 1.667 0 012.5 16.667V7.5z" strokeLinecap="round" strokeLinejoin="round"/><path d="M7.5 18.333V10H12.5V18.333" strokeLinecap="round" strokeLinejoin="round"/></g><defs><clipPath id="cpr"><rect width="20" height="20" fill="white"/></clipPath></defs></svg>
+            <span style={{ fontSize: '0.7rem', fontWeight: 600, color: '#6b7280', letterSpacing: '0.18em', textTransform: 'uppercase' }}>Projects</span>
+          </div>
           <h2 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 48, fontWeight: 400, color: '#245079', lineHeight: '130%', margin: '4px 0 16px' }}>
             Featured Projects
           </h2>
@@ -109,7 +104,6 @@ export default function Projects() {
           </p>
         </div>
 
-        {/* Desktop grid */}
         <div className="projects-desktop" style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 20 }}>
             {row1.map(p => <ProjectImage key={p.slug} project={p} height={320} />)}
@@ -119,19 +113,15 @@ export default function Projects() {
           </div>
         </div>
 
-        {/* Mobile carousel */}
         <div className="projects-mobile" style={{ display: 'none' }}>
           <MobileCarousel />
         </div>
       </div>
       <style>{`
-        .projects-desktop ::-webkit-scrollbar { display: none; }
         @media (max-width: 768px) {
           #projects > div { padding: 60px 24px !important; gap: 40px !important; }
           .projects-desktop { display: none !important; }
           .projects-mobile { display: block !important; }
-          .projects-mobile div[style*="overflow"] { overflow-x: scroll !important; }
-          .projects-mobile div[style*="overflow"]::-webkit-scrollbar { display: none; }
         }
       `}</style>
     </section>
