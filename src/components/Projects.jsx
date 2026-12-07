@@ -1,16 +1,16 @@
 import { useState, useRef } from 'react'
 import SectionLabel from './SectionLabel'
 import { PROJECTS } from '../data/projects'
-import img1 from '../assets/images/projects/Paseo Venado default.jpg'
-import img2 from '../assets/images/projects/The Canyons — garage doors front.jpg'
+import img1 from '../assets/images/projects/paseo-venado-default.jpg'
+import img2 from '../assets/images/projects/the-canyons-garage-doors-front.jpg'
 import img3 from '../assets/images/projects/the-oaks.png'
 import img4 from '../assets/images/projects/jens.png'
 import img5 from '../assets/images/projects/project-5.png'
-import hover1 from '../assets/images/projects/Paseo - Image 1.png'
-import hover2 from '../assets/images/projects/Canyons - Image 3.png'
-import hover3 from '../assets/images/projects/The Oaks - Image 2.png'
-import hover4 from '../assets/images/projects/Jens - Image 4.png'
-import hover5 from '../assets/images/projects/The Willow.jpeg'
+import hover1 from '../assets/images/projects/paseo-image-1.png'
+import hover2 from '../assets/images/projects/canyons-image-3.png'
+import hover3 from '../assets/images/projects/the-oaks-image-2.png'
+import hover4 from '../assets/images/projects/jens-image-4.png'
+import hover5 from '../assets/images/projects/the-willow.jpeg'
 
 const PROJECT_IMAGES = {
   'paseo-venado': { img: img1, hoverImg: hover1 },
