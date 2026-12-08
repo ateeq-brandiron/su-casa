@@ -105,7 +105,7 @@ function renderBody(body) {
             <thead>
               <tr>
                 {header.map((cell, ci) => (
-                  <th key={ci} style={{ background: '#245079', color: '#fff', fontWeight: 700, padding: '10px 14px', textAlign: 'left', fontSize: '0.85rem', letterSpacing: '0.03em', whiteSpace: 'nowrap' }}>
+                  <th key={ci} style={{ background: '#245079', color: '#fff', fontWeight: 700, padding: '10px 14px', textAlign: 'left', fontSize: '0.85rem', letterSpacing: '0.03em' }}>
                     {cell}
                   </th>
                 ))}
@@ -207,7 +207,7 @@ export default function BlogPostPage() {
           <div style={{ position: 'absolute', inset: 0, zIndex: 0 }}>
             <img src={blogHeaderImg} alt="" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 30%', opacity: 0.22 }} />
           </div>
-          <div style={{ maxWidth: 860, margin: '0 auto', position: 'relative', zIndex: 1, padding: '56px 75px 48px' }}>
+          <div className="post-hero" style={{ maxWidth: 860, margin: '0 auto', position: 'relative', zIndex: 1, padding: '56px 75px 48px' }}>
             <Link to="/#blog" style={{ display: 'inline-flex', alignItems: 'center', gap: 6, color: 'rgba(255,255,255,0.75)', fontSize: '0.85rem', fontWeight: 600, textDecoration: 'none', marginBottom: 20 }}>
               <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="2">
                 <line x1="14" y1="8" x2="2" y2="8"/><polyline points="6,4 2,8 6,12"/>
@@ -229,7 +229,7 @@ export default function BlogPostPage() {
         {/* Article + sidebar */}
         <section style={{ background: '#f9fafb', padding: '60px 75px 80px' }}>
           <div style={{ maxWidth: 1200, margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 300px', gap: 48, alignItems: 'start' }} className="post-layout">
-            <article style={{ background: '#fff', border: '1px solid #e5e7eb', borderRadius: 8, padding: '2.5rem 3rem' }}>
+            <article className="post-article" style={{ background: '#fff', border: '1px solid #e5e7eb', borderRadius: 8, padding: '2.5rem 3rem', minWidth: 0, overflowX: 'hidden' }}>
               <p style={{ fontFamily: 'Manrope, sans-serif', fontSize: '1.05rem', color: '#374151', lineHeight: 1.85, margin: '0 0 2rem', fontWeight: 500, borderLeft: '3px solid #245079', paddingLeft: '1.25rem' }}>
                 {post.excerpt}
               </p>
@@ -272,6 +272,8 @@ export default function BlogPostPage() {
         }
         @media (max-width: 768px) {
           section { padding: 40px 24px !important; }
+          .post-article { padding: 1.5rem 1.25rem !important; }
+          .post-hero { padding: 40px 24px 36px !important; }
         }
       `}</style>
     </>
