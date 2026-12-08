@@ -45,19 +45,23 @@ function RelatedCard({ post }) {
 }
 
 function parseInline(text, keyPrefix) {
+  const tokenRegex = /\*\*([^*]+)\*\*|\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g
   const parts = []
-  const linkRegex = /\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g
   let last = 0
   let match
   let idx = 0
-  while ((match = linkRegex.exec(text)) !== null) {
+  while ((match = tokenRegex.exec(text)) !== null) {
     if (match.index > last) parts.push(text.slice(last, match.index))
-    parts.push(
-      <a key={`${keyPrefix}-a${idx++}`} href={match[2]} target="_blank" rel="noopener noreferrer"
-        style={{ color: '#245079', textDecoration: 'underline', fontWeight: 600 }}>
-        {match[1]}
-      </a>
-    )
+    if (match[1] !== undefined) {
+      parts.push(<strong key={`${keyPrefix}-b${idx++}`}>{match[1]}</strong>)
+    } else {
+      parts.push(
+        <a key={`${keyPrefix}-a${idx++}`} href={match[3]} target="_blank" rel="noopener noreferrer"
+          style={{ color: '#245079', textDecoration: 'underline', fontWeight: 600 }}>
+          {match[2]}
+        </a>
+      )
+    }
     last = match.index + match[0].length
   }
   if (last < text.length) parts.push(text.slice(last))
@@ -134,6 +138,19 @@ function renderBody(body) {
         i++
       }
       elements.push(<ul key={`ul-${i}`} style={{ paddingLeft: '1.75rem', margin: '0.25rem 0 1.25rem', listStyleType: 'disc' }}>{items}</ul>)
+
+    } else if (/^\d+\. /.test(line)) {
+      const items = []
+      while (i < lines.length && /^\d+\. /.test(lines[i])) {
+        const text = lines[i].replace(/^\d+\. /, '')
+        items.push(
+          <li key={i} style={{ fontFamily: 'Manrope, sans-serif', fontSize: '1rem', color: '#3C3C3C', lineHeight: 1.8, marginBottom: '0.5rem' }}>
+            {parseInline(text, `oli-${i}`)}
+          </li>
+        )
+        i++
+      }
+      elements.push(<ol key={`ol-${i}`} style={{ paddingLeft: '1.75rem', margin: '0.25rem 0 1.25rem' }}>{items}</ol>)
 
     } else if (line.trim() === '') {
       i++
