@@ -6,6 +6,7 @@ export const BLOG_POSTS = [
     date: '2026-11-04',
     category: 'General Contracting',
     readTime: '10 min read',
+    image: '/assets/blog/dual-revenue-header.webp',
     body: `In the construction industry, the traditional model often resembles a complex web of hand-offs. A homeowner or commercial property owner hires a General Contractor (GC), who then hires a series of independent subcontractors, who may, in turn, rely on temporary labor to fill the gaps. While this model is standard, it is frequently the source of the most common frustrations in building: scheduling delays, "finger-pointing" when errors occur, and fluctuating costs that seem to appear out of thin air.
 
 At Su Casa Builders, we have operated differently since 2003. Based in Sierra Vista and serving the greater Cochise County area, we have refined a dual-revenue model. We act as the General Contractor for custom homes, additions, and light commercial projects, but we also maintain our own stable, local crews to perform specialized B2B subcontracting in framing, roofing, and painting. This isn't just a business strategy; it is a philosophy of reliability. When your GC is also the trade professional performing the critical structural work, the result is a level of accountability that external-only models simply cannot match.
