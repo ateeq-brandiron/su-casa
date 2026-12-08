@@ -3,7 +3,7 @@ export const BLOG_POSTS = [
     slug: 'monsoon-resistant-pergolas-engineering-sierra-vista',
     title: 'Monsoon-Resistant Pergolas: Engineering for Sierra Vista',
     excerpt: `Building a pergola in Sierra Vista, AZ means engineering for UV exposure, monsoon-force winds, and flash flooding — not just aesthetics. This guide covers the materials, footings, hardware, and drainage details that make outdoor structures last in Cochise County's climate.`,
-    date: '2026-12-08',
+    date: '2026-11-18',
     category: 'Outdoor Construction',
     readTime: '12 min read',
     body: `Sierra Vista sits at roughly 4,600 feet elevation in Cochise County, a climate profile that creates a uniquely demanding environment for any outdoor structure. The monsoon season, which typically runs from late June through September, brings rapid-onset thunderstorms, sustained wind gusts, and intense downpours. These aren't coastal drizzles; they are southwestern desert rain events capable of depositing over an inch of rain in under an hour. Combined with the region's intense UV radiation and significant temperature swings, any pergola built here must be engineered for resilience, not just aesthetics.
