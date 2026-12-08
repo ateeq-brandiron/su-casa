@@ -11,6 +11,7 @@ const routes = [
   { path: '/service-areas/', priority: '0.7', changefreq: 'monthly' },
   { path: '/contact/',      priority: '0.7', changefreq: 'yearly'  },
   { path: '/blog/',         priority: '0.8', changefreq: 'weekly'  },
+  { path: '/blog/dual-revenue-reliability-su-casa-builders-advantage/', priority: '0.7', changefreq: 'monthly' },
   { path: '/blog/hidden-costs-sierra-vista-new-construction/', priority: '0.7', changefreq: 'monthly' },
   { path: '/blog/wood-framing-high-desert-structural-philosophy/', priority: '0.7', changefreq: 'monthly' },
   { path: '/blog/aging-in-place-remodeling-sierra-vista/', priority: '0.7', changefreq: 'monthly' },
