@@ -6,6 +6,7 @@ export const BLOG_POSTS = [
     date: '2026-12-02',
     category: 'Structural & Framing',
     readTime: '11 min read',
+    image: '/assets/blog/wood-framing-header.webp',
     body: `In the construction world, wood is often viewed as a universal language. However, any experienced builder will tell you that wood "speaks" differently depending on where it is planted. In the high-desert environment of Sierra Vista, Hereford, and the broader Cochise County area, the rules of residential framing change significantly.
 
 At Su Casa Builders, Inc, we have been operating as a [locally owned general contractor](https://sucasabuildersinc.com/) since 2003. Over two decades of building in Southeast Arizona, we have refined a structural philosophy that prioritizes the realities of the Arizona sun and our unique seasonal weather patterns. When you are planning a custom home or a light commercial addition, understanding why "standard" framing isn't enough for the high desert is the first step toward a durable structure.
