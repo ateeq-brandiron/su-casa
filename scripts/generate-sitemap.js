@@ -10,6 +10,9 @@ const routes = [
   { path: '/projects/',     priority: '0.8', changefreq: 'monthly' },
   { path: '/service-areas/', priority: '0.7', changefreq: 'monthly' },
   { path: '/contact/',      priority: '0.7', changefreq: 'yearly'  },
+  { path: '/blog/',         priority: '0.8', changefreq: 'weekly'  },
+  { path: '/blog/aging-in-place-remodeling-sierra-vista/', priority: '0.7', changefreq: 'monthly' },
+  { path: '/blog/how-to-choose-a-general-contractor-sierra-vista-az/', priority: '0.7', changefreq: 'monthly' },
 ]
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
