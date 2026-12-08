@@ -109,13 +109,13 @@ You don't have to remodel your entire home all at once. Many homeowners choose t
 2. **Phase 2 (Accessibility):** Address the main entry to the home. Replace round doorknobs with lever handles.
 3. **Phase 3 (Major Modifications):** Convert a tub to a curbless shower. Widen doorways if mobility aids become a primary necessity. Modify kitchen cabinetry for better reach.
 
-By planning these phases with a contractor, you can ensure that the work done today doesn't have to be undone tomorrow.
+By planning these phases with a contractor, you can ensure that the work done today doesn't have to be undone tomorrow. For more information on preparing for a project, you might find our guide on [Home Remodeling in Sierra Vista: What to Know Before Starting Your Project](https://sucasabuildersinc.com/home-remodeling-sierra-vista/) helpful.
 
 ## The Importance of Choosing a Local Expert
 
 Aging-in-place remodeling is a specialized field that requires a deep understanding of both structural engineering and human ergonomics. Since 2003, Su Casa Builders has maintained stable local crews who take pride in their work. We don't just build; we build for the long-term well-being of our neighbors.
 
-Choosing a contractor who is locally owned and operated means you have a partner who understands the specific building codes and environmental challenges of Cochise County. If you are unsure of where to start, our team can help you prioritize modifications based on your current needs and long-term goals.
+Choosing a contractor who is locally owned and operated means you have a partner who understands the specific building codes and environmental challenges of Cochise County. If you are unsure of where to start, our team can help you prioritize modifications based on your current needs and long-term goals. For tips on vetting a professional, read our article on [How to Choose the Right General Contractor in Sierra Vista, AZ](https://sucasabuildersinc.com/how-to-choose-general-contractor-sierra-vista-az/).
 
 ## Frequently Asked Questions: Aging-in-Place Remodeling
 
