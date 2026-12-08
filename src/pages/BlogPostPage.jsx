@@ -94,7 +94,8 @@ function renderBody(body) {
     } else if (line.startsWith('| ')) {
       const rows = []
       while (i < lines.length && lines[i].startsWith('| ')) {
-        const cells = lines[i].slice(2).split(' | ')
+        const cells = lines[i].slice(1, -1).split('|').map(c => c.trim())
+        if (cells.every(c => /^-+$/.test(c) || c === '')) { i++; continue }
         rows.push(cells)
         i++
       }
