@@ -6,6 +6,7 @@ export const BLOG_POSTS = [
     date: '2026-12-08',
     category: 'New Construction',
     readTime: '10 min read',
+    image: '/assets/blog/hidden-costs-header.webp',
     body: `When you begin the journey of building a home in Cochise County, the initial excitement is often fueled by a number: the "starting from" price. You see it on billboards, in brochures, and on developer websites across Sierra Vista and Hereford. It is a clean, manageable figure that makes the dream of a custom home feel immediately attainable. However, in the two decades Su Casa Builders, Inc. has operated as a general contractor in this region, we have seen how these baseline figures can become a source of frustration rather than a foundation for success.
 
 The reality of new home construction costs in Sierra Vista, AZ, is rarely captured in a single, static number. A "starting from" price is often a marketing tool designed to represent the absolute minimum cost of a structure—a "bare bones" model built on a perfectly flat lot with standard materials. For the homeowner who wants a durable, personalized space that can withstand the intense Arizona sun and seasonal monsoons, the gap between that starting price and the final move-in cost can be substantial. Understanding what lies in that gap is the difference between a stressful project and a successful build.
