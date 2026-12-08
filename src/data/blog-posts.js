@@ -37,7 +37,7 @@ This internal accountability naturally leads to higher quality control. Our crew
 
 ## Engineering for the Southeast Arizona Climate
 
-Building in Sierra Vista and the surrounding Southeast Arizona region presents challenges that builders from Phoenix or out-of-state often underestimate. We deal with an intense UV index that degrades materials faster than in almost any other climate, and we face seasonal monsoons that bring torrential rains and high winds.
+We deal with an intense UV index that degrades materials faster than in almost any other climate, and we face seasonal monsoons that bring torrential rains and high winds.
 
 Our integrated approach allows us to specialize in engineering structures specifically for these conditions. When we act as the framing and roofing subcontractor, we apply a deep understanding of local climate realities. We know how the high desert sun affects wood expansion and how monsoon-driven winds impact roof uplift.
 
@@ -179,7 +179,7 @@ Navigating the complexities of new home construction costs in Sierra Vista, AZ, 
 
 If you are ready to move past the marketing slogans and start a real conversation about your custom home building project, Su Casa Builders, Inc. is here to help. Whether you are looking for a full-service general contractor for a custom home in Hereford or need a reliable framing and roofing crew for a light commercial project, we bring the same level of precision and honesty to every job.
 
-Don't let unexpected expenses derail your dream. By focusing on durable structures, clear communication, and straightforward scheduling, we ensure that the only surprise you experience is how much you love your finished home. Let's work together to make your vision a reality, with quality nailed from day one.
+Don't let unexpected expenses derail your dream. By focusing on durable structures, clear communication, and straightforward scheduling, we ensure that the only surprise you experience is how much you love your finished home. Let's work together to make your vision a reality.
 
 ## Frequently Asked Questions: Navigating Construction Costs in Sierra Vista
 
