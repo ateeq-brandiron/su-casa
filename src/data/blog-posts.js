@@ -81,7 +81,7 @@ Ultimately, the decision of who to hire for your construction project comes down
 
 The dual-revenue model of Su Casa Builders—serving as both your General Contractor and your specialized subcontractor—is designed to provide peace of mind. It simplifies communication, ensures structural accountability, and delivers a level of craftsmanship that only comes from stable, local crews who take pride in their work.
 
-We invite you to experience the difference that integrated construction services can make. Whether you are planning a custom home, an addition, or a light commercial project, choose a partner who has quality nailed from the first frame to the final coat of paint. [Contact us today](https://sucasabuildersinc.com/#services).
+We invite you to experience the difference that integrated construction services can make. Whether you are planning a custom home, an addition, or a light commercial project, choose a partner who has quality nailed from the first frame to the final coat of paint.
 
 ## Frequently Asked Questions: Understanding Integrated Construction Services
 
@@ -103,7 +103,9 @@ The intense sun and monsoon rains in Southeast Arizona require a specific struct
 
 ### 5. Can Su Casa Builders, Inc. help with smaller projects, or only full custom homes?
 
-We handle a wide range of projects. While we are experts in custom home construction, our integrated model is perfect for residential additions, outdoor living spaces (like pergolas and screened porches), Pella window replacements, and light commercial structural modifications.`,
+We handle a wide range of projects. While we are experts in custom home construction, our integrated model is perfect for residential additions, outdoor living spaces (like pergolas and screened porches), Pella window replacements, and light commercial structural modifications.
+
+Looking for a contractor who can simplify project coordination and deliver dependable workmanship? Discover how Su Casa Builders can bring your construction project together. [Contact us today](https://sucasabuildersinc.com/#services).`,
   },
   {
     slug: 'hidden-costs-sierra-vista-new-construction',
