@@ -6,6 +6,7 @@ export const BLOG_POSTS = [
     date: '2026-11-25',
     category: 'Home Accessibility',
     readTime: '10 min read',
+    image: '/assets/blog/aging-in-place-header.webp',
     body: `For many residents in Sierra Vista and across Cochise County, the home is more than just a building; it is a repository of memories and a sanctuary of independence. As we age, however, the physical layout of a house can present new challenges. What was once a simple threshold can become a trip hazard, and a standard bathtub may become difficult to navigate.
 
 Choosing to stay in your current residence rather than moving to a managed care facility is a process known as "aging in place." Achieving this safely requires a proactive approach to home modifications. At Su Casa Builders, we have been serving this community since 2003, and we understand that aging-in-place remodeling in Sierra Vista is about more than just construction — it is about providing peace of mind for homeowners and their families.

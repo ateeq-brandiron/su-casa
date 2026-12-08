@@ -206,7 +206,7 @@ export default function BlogPostPage() {
         {/* Hero band */}
         <section style={{ background: '#245079', padding: '0 0 0', position: 'relative', overflow: 'hidden' }}>
           <div style={{ position: 'absolute', inset: 0, zIndex: 0 }}>
-            <img src={blogHeaderImg} alt="" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 30%', opacity: 0.22 }} />
+            <img src={post.image || blogHeaderImg} alt="" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 40%', opacity: post.image ? 0.35 : 0.22 }} />
           </div>
           <div className="post-hero" style={{ maxWidth: 860, margin: '0 auto', position: 'relative', zIndex: 1, padding: '56px 75px 48px' }}>
             <Link to="/#blog" style={{ display: 'inline-flex', alignItems: 'center', gap: 6, color: 'rgba(255,255,255,0.75)', fontSize: '0.85rem', fontWeight: 600, textDecoration: 'none', marginBottom: 20 }}>
