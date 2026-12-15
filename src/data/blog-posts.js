@@ -1,5 +1,119 @@
 export const BLOG_POSTS = [
   {
+    slug: 'framing-stage-of-construction-guide',
+    title: 'What Happens During the Framing Stage of Construction?',
+    excerpt: `The framing stage is when a building's structural skeleton goes up. After the foundation is complete, crews build the floor system, walls, window and door openings, and the roof structure. Knowing what happens during this phase helps you ask better questions and catch layout issues while they're still easy to fix.`,
+    date: '2026-12-15',
+    category: 'Structural & Framing',
+    readTime: '8 min read',
+    body: `The framing stage of construction is when a building's structural skeleton goes up. After the foundation is complete, crews build the floor system (if the home has one above the slab), the walls, the openings for windows and doors, and the roof structure. Together, these parts carry the building's weight down to the foundation and give every later trade something to build on.
+
+For homeowners, framing is also the first stage where you can walk through the rooms and see the layout in three dimensions. Knowing what happens during this phase helps you ask better questions and catch layout issues while they are still easier to address.
+
+## What Is Framing in Construction?
+
+Framing is the structural framework of a building. In many homes it is built from dimensional lumber and engineered wood products, though steel framing and masonry walls are also used in some construction, including in Southern Arizona.
+
+A useful idea is the **load path**: weight from the roof travels down through rafters or trusses, into the walls, through the floor system, and into the foundation. Each framing member plays a role in that chain.
+
+| Term | What it does |
+|------|-------------|
+| Stud | Vertical member that forms the wall |
+| Bottom and top plates | Horizontal members at the base and top of a wall that tie studs together |
+| Header | Horizontal member over a window or door opening that carries load around the opening |
+| Joist | Horizontal member that supports a floor or ceiling |
+| Truss | Factory-built, engineered roof or floor component |
+| Rafter | Site-built sloped roof member |
+| Sheathing | Panels fastened over framing that form the base for exterior finishes and can contribute to bracing |
+
+## Where Framing Fits in the Construction Sequence
+
+Every project is different, but a typical sequence looks like this:
+
+1. Foundation, along with any plumbing or utility work installed below or within the slab.
+2. Framing of floors, walls, and roof structure.
+3. Roof covering, windows, and exterior doors to "dry in" the structure.
+4. Rough-in of electrical, plumbing, and mechanical systems inside the walls and ceilings.
+5. Inspections of framing and rough-in work.
+6. Insulation.
+7. Drywall, followed by interior and exterior finishes.
+
+Because insulation and drywall cover the framing, this stage is the last easy opportunity to see what is inside the walls.
+
+## What Happens During the Framing Stage
+
+### Floor framing
+
+Many homes in the region are built on concrete slabs, where the slab itself serves as the floor. Homes with raised floors or multiple stories need floor framing: joists or floor trusses topped with subflooring.
+
+### Wall framing
+
+Crews lay out wall locations from the plans and mark where studs, openings, and intersecting walls go. Bottom plates are anchored to the foundation as the design specifies. Walls are assembled, raised, braced, and connected at corners and intersections.
+
+Window and door openings get headers sized for the loads above them. Exterior walls are typically sheathed, which provides a base for weather barriers and finishes and, where designed for it, helps the walls resist racking from wind.
+
+### Roof framing
+
+Roofs are framed with either engineered trusses or site-built rafters. Trusses are designed for specific spans and loads and should not be cut or altered without guidance from the truss designer or an engineer. Rafters are cut and assembled on site according to the plans. Roof sheathing follows, preparing the structure for underlayment and roofing.
+
+### Blocking and backing
+
+Blocking is extra wood added between studs or joists. Some blocking is structural or required for fire safety. Other blocking provides solid backing for things you will want to mount later, such as cabinets, shelving, grab bars, handrails, or a wall-mounted TV. Planning these locations during framing is much simpler than opening finished walls later.
+
+## Why Framing Accuracy Matters Later
+
+Framing affects nearly every finish that follows. Walls that are straight, plumb, and square make drywall, cabinets, countertops, tile, and trim fit properly. Window and door rough openings need to match the units ordered, with room for shimming and flashing.
+
+Small framing errors often show up later as uneven drywall, gaps at trim, or doors that do not close cleanly. Correcting them during framing is usually simpler than correcting them after finishes are installed.
+
+## Framing Inspections
+
+In many jurisdictions, a framing inspection takes place after framing and rough-in work are complete but before insulation and drywall cover them. The inspector reviews the work for compliance with the approved plans and applicable codes. Depending on the project, that may include connections, headers, bracing, fire blocking, and fastening.
+
+Inspection requirements and timing vary by jurisdiction, so confirm them with the local building department. If an inspector requests corrections, they are made and re-inspected before the project moves forward.
+
+## Southern Arizona Considerations
+
+Local conditions can influence framing decisions and scheduling:
+
+- **Wind.** Strong gusts, especially during monsoon storms, make proper connections between roof, walls, and foundation important. The required hardware depends on the structural design and local code.
+- **Monsoon rain.** Framing may get wet before the home is dried in. Short-term wetting is common in construction. The concern is enclosing wood that has not had a chance to dry, which can contribute to moisture problems later.
+- **Termites.** Termite protection is worth discussing with your builder, since wood framing near the ground can be vulnerable.
+- **Heat.** High summer temperatures can affect crew schedules and how quickly materials are installed after delivery.
+
+## What Homeowners Can Check During Framing
+
+With your contractor's approval and on a scheduled walkthrough, it helps to:
+
+- Confirm room sizes and wall locations match the plans.
+- Check window and door locations, sizes, and swing directions.
+- Request blocking where you plan to mount cabinets, shelves, or fixtures.
+- Review outlet, switch, and lighting locations before electrical rough-in.
+- Photograph walls and ceilings before insulation for future reference.
+
+Construction sites have real hazards, so follow your contractor's safety guidance during any visit.
+
+## Frequently Asked Questions
+
+### How long does the framing stage take?
+
+It depends on the home's size and complexity, crew size, weather, material availability, and inspection scheduling. Ask your contractor for an estimate based on your specific plans.
+
+### Is wood or steel framing better?
+
+Neither is better for every project. Each has trade-offs in cost, availability, installation methods, thermal performance, and how easily trades can work with it.
+
+### Can I make changes during framing?
+
+Minor changes, such as moving a non-structural interior wall slightly, may be possible. Changes affecting structural members, openings in load-bearing walls, or trusses may require revised plans, engineering, and approval. Changes can also affect cost and schedule.
+
+## Understanding Framing Helps You Build With Confidence
+
+The framing stage sets the structure, layout, and accuracy that every later stage depends on. Knowing what happens and what to check helps you stay involved in the right decisions at the right time.
+
+If you are planning new construction or an addition in Sierra Vista, Su Casa Builders Inc. can explain how framing fits into your project and what to expect at each stage. [Contact Su Casa Builders](https://sucasabuildersinc.com/) to request an estimate or schedule a consultation.`,
+  },
+  {
     slug: 'room-addition-sierra-vista-planning-guide',
     title: 'Planning a Room Addition in Sierra Vista: What to Know',
     excerpt: `A room addition can give you more space without moving. Before building in Sierra Vista, you need to know what your lot allows, which permits apply, how the new space connects to your existing home, and how to build for Arizona's sun, monsoons, and temperature swings.`,
