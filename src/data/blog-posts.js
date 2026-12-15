@@ -1,234 +1,5 @@
 export const BLOG_POSTS = [
   {
-    slug: 'framing-stage-of-construction-guide',
-    title: 'What Happens During the Framing Stage of Construction?',
-    excerpt: `The framing stage is when a building's structural skeleton goes up. After the foundation is complete, crews build the floor system, walls, window and door openings, and the roof structure. Knowing what happens during this phase helps you ask better questions and catch layout issues while they're still easy to fix.`,
-    date: '2026-12-15',
-    category: 'Structural & Framing',
-    readTime: '8 min read',
-    image: '/assets/blog/framing-stage-header.webp',
-    body: `The framing stage of construction is when a building's structural skeleton goes up. After the foundation is complete, crews build the floor system (if the home has one above the slab), the walls, the openings for windows and doors, and the roof structure. Together, these parts carry the building's weight down to the foundation and give every later trade something to build on.
-
-For homeowners, framing is also the first stage where you can walk through the rooms and see the layout in three dimensions. Knowing what happens during this phase helps you ask better questions and catch layout issues while they are still easier to address.
-
-## What Is Framing in Construction?
-
-Framing is the structural framework of a building. In many homes it is built from dimensional lumber and engineered wood products, though steel framing and masonry walls are also used in some construction, including in Southern Arizona.
-
-A useful idea is the **load path**: weight from the roof travels down through rafters or trusses, into the walls, through the floor system, and into the foundation. Each framing member plays a role in that chain.
-
-| Term | What it does |
-|------|-------------|
-| Stud | Vertical member that forms the wall |
-| Bottom and top plates | Horizontal members at the base and top of a wall that tie studs together |
-| Header | Horizontal member over a window or door opening that carries load around the opening |
-| Joist | Horizontal member that supports a floor or ceiling |
-| Truss | Factory-built, engineered roof or floor component |
-| Rafter | Site-built sloped roof member |
-| Sheathing | Panels fastened over framing that form the base for exterior finishes and can contribute to bracing |
-
-## Where Framing Fits in the Construction Sequence
-
-Every project is different, but a typical sequence looks like this:
-
-1. Foundation, along with any plumbing or utility work installed below or within the slab.
-2. Framing of floors, walls, and roof structure.
-3. Roof covering, windows, and exterior doors to "dry in" the structure.
-4. Rough-in of electrical, plumbing, and mechanical systems inside the walls and ceilings.
-5. Inspections of framing and rough-in work.
-6. Insulation.
-7. Drywall, followed by interior and exterior finishes.
-
-Because insulation and drywall cover the framing, this stage is the last easy opportunity to see what is inside the walls.
-
-## What Happens During the Framing Stage
-
-### Floor framing
-
-Many homes in the region are built on concrete slabs, where the slab itself serves as the floor. Homes with raised floors or multiple stories need floor framing: joists or floor trusses topped with subflooring.
-
-### Wall framing
-
-Crews lay out wall locations from the plans and mark where studs, openings, and intersecting walls go. Bottom plates are anchored to the foundation as the design specifies. Walls are assembled, raised, braced, and connected at corners and intersections.
-
-Window and door openings get headers sized for the loads above them. Exterior walls are typically sheathed, which provides a base for weather barriers and finishes and, where designed for it, helps the walls resist racking from wind.
-
-### Roof framing
-
-Roofs are framed with either engineered trusses or site-built rafters. Trusses are designed for specific spans and loads and should not be cut or altered without guidance from the truss designer or an engineer. Rafters are cut and assembled on site according to the plans. Roof sheathing follows, preparing the structure for underlayment and roofing.
-
-### Blocking and backing
-
-Blocking is extra wood added between studs or joists. Some blocking is structural or required for fire safety. Other blocking provides solid backing for things you will want to mount later, such as cabinets, shelving, grab bars, handrails, or a wall-mounted TV. Planning these locations during framing is much simpler than opening finished walls later.
-
-## Why Framing Accuracy Matters Later
-
-Framing affects nearly every finish that follows. Walls that are straight, plumb, and square make drywall, cabinets, countertops, tile, and trim fit properly. Window and door rough openings need to match the units ordered, with room for shimming and flashing.
-
-Small framing errors often show up later as uneven drywall, gaps at trim, or doors that do not close cleanly. Correcting them during framing is usually simpler than correcting them after finishes are installed.
-
-## Framing Inspections
-
-In many jurisdictions, a framing inspection takes place after framing and rough-in work are complete but before insulation and drywall cover them. The inspector reviews the work for compliance with the approved plans and applicable codes. Depending on the project, that may include connections, headers, bracing, fire blocking, and fastening.
-
-Inspection requirements and timing vary by jurisdiction, so confirm them with the local building department. If an inspector requests corrections, they are made and re-inspected before the project moves forward.
-
-## Southern Arizona Considerations
-
-Local conditions can influence framing decisions and scheduling:
-
-- **Wind.** Strong gusts, especially during monsoon storms, make proper connections between roof, walls, and foundation important. The required hardware depends on the structural design and local code.
-- **Monsoon rain.** Framing may get wet before the home is dried in. Short-term wetting is common in construction. The concern is enclosing wood that has not had a chance to dry, which can contribute to moisture problems later.
-- **Termites.** Termite protection is worth discussing with your builder, since wood framing near the ground can be vulnerable.
-- **Heat.** High summer temperatures can affect crew schedules and how quickly materials are installed after delivery.
-
-## What Homeowners Can Check During Framing
-
-With your contractor's approval and on a scheduled walkthrough, it helps to:
-
-- Confirm room sizes and wall locations match the plans.
-- Check window and door locations, sizes, and swing directions.
-- Request blocking where you plan to mount cabinets, shelves, or fixtures.
-- Review outlet, switch, and lighting locations before electrical rough-in.
-- Photograph walls and ceilings before insulation for future reference.
-
-Construction sites have real hazards, so follow your contractor's safety guidance during any visit.
-
-## Frequently Asked Questions
-
-### How long does the framing stage take?
-
-It depends on the home's size and complexity, crew size, weather, material availability, and inspection scheduling. Ask your contractor for an estimate based on your specific plans.
-
-### Is wood or steel framing better?
-
-Neither is better for every project. Each has trade-offs in cost, availability, installation methods, thermal performance, and how easily trades can work with it.
-
-### Can I make changes during framing?
-
-Minor changes, such as moving a non-structural interior wall slightly, may be possible. Changes affecting structural members, openings in load-bearing walls, or trusses may require revised plans, engineering, and approval. Changes can also affect cost and schedule.
-
-## Understanding Framing Helps You Build With Confidence
-
-The framing stage sets the structure, layout, and accuracy that every later stage depends on. Knowing what happens and what to check helps you stay involved in the right decisions at the right time.
-
-If you are planning new construction or an addition in Sierra Vista, Su Casa Builders Inc. can explain how framing fits into your project and what to expect at each stage. [Contact Su Casa Builders](https://sucasabuildersinc.com/) to request an estimate or schedule a consultation.`,
-  },
-  {
-    slug: 'room-addition-sierra-vista-planning-guide',
-    title: 'Planning a Room Addition in Sierra Vista: What to Know',
-    excerpt: `A room addition can give you more space without moving. Before building in Sierra Vista, you need to know what your lot allows, which permits apply, how the new space connects to your existing home, and how to build for Arizona's sun, monsoons, and temperature swings.`,
-    date: '2026-12-15',
-    category: 'Home Additions',
-    readTime: '9 min read',
-    body: `When a home starts to feel tight, a room addition is one way to gain space without leaving a neighborhood you already like. Planning a room [addition in Sierra Vista](https://sucasabuildersinc.com/#services) starts with three questions: what the new space needs to do, whether your lot and existing structure can support it, and which local requirements apply. Answering those early gives you a realistic picture of design options, cost factors, and timeline before any construction begins.
-
-This guide walks through the planning stages, the site and structural questions worth asking, and what to discuss with a contractor before you commit.
-
-## What Counts as a Room Addition?
-
-A room addition creates new square footage that becomes part of the home's living space. Common types include:
-
-- **Ground-level additions** that extend the home's footprint on a new foundation.
-- **Bump-outs**, which are smaller extensions that add a few feet to an existing room.
-- **Second-story additions**, built above part of the existing home. These require evaluating whether the current walls and foundation can carry the added weight.
-- **Enclosed living spaces** such as a sunroom built as part of the conditioned home rather than as an open patio cover.
-
-Each type connects to the house differently. That connection affects the foundation design, how the new roof ties into the old one, and how electrical, plumbing, and heating and cooling are extended.
-
-## Start With How You'll Use the Space
-
-Before anyone draws plans, define what the room needs to do. A home office, a guest bedroom, a family room, and a suite for an aging parent each come with different requirements.
-
-A bedroom, for example, typically needs an emergency escape opening, such as a properly sized window. A suite with its own bathroom means extending water supply and drain lines. A home office may need additional electrical circuits and outlets.
-
-It helps to separate must-haves from nice-to-haves. It also helps to think about how people will move between the old and new spaces. If the addition connects through what is now an exterior wall, that wall is often load-bearing. Creating an opening in it usually requires a properly sized header and may require engineering input.
-
-## Evaluate Your Lot and Existing Home
-
-A good idea on paper still has to fit the property. Early site questions include:
-
-- **Setbacks and lot coverage.** Local zoning rules limit how close new construction can sit to property lines and how much of the lot can be built on.
-- **HOA rules.** Many neighborhoods have design guidelines covering size, rooflines, and exterior materials.
-- **Utilities and easements.** Buried utility lines, sewer or septic components, and recorded easements can limit where an addition can go.
-- **Drainage.** During monsoon season, heavy rain moves quickly across a lot. An addition should not redirect runoff toward the home's foundation.
-- **Soil and foundation conditions.** Soil characteristics vary from site to site. Some projects may benefit from a soils evaluation before the foundation is designed.
-
-It is also important not to assume the existing foundation can carry new loads or connect directly to new work. How the new foundation ties into the old one depends on both structures and is usually addressed in the design and engineering stage.
-
-## Permits, Plans, and Inspections
-
-Room additions commonly require building permits, but the specific requirements depend on the jurisdiction and the scope of work. Properties inside Sierra Vista city limits fall under the [City of Sierra Vista](https://www.sierravistaaz.gov/), while properties in unincorporated areas fall under Cochise County. Confirm which authority covers your address before planning begins.
-
-A typical permitted addition moves through these steps:
-
-1. Preparing construction drawings, sometimes with engineered structural details.
-2. Submitting plans for review by the local building department.
-3. Receiving the permit and beginning construction.
-4. Passing inspections at key stages, which may include foundation, framing, electrical, plumbing, mechanical, insulation, and final.
-
-Plan review may result in requested changes, so build time for that into your schedule. Permits and inspections are there to confirm the work meets applicable codes, and they create a record of the work for future owners and insurers.
-
-## What Affects the Cost of a Room Addition?
-
-Room addition costs vary widely, and national averages may not reflect what a project costs in Sierra Vista. Instead of starting with a number, it helps to understand what drives the price:
-
-- **Size and type.** Second-story additions often involve more structural work than ground-level additions of similar size.
-- **Foundation and site work.** Excavation, grading, and drainage improvements add cost on sloped or difficult sites.
-- **Roof tie-in.** Matching an existing roofline can be straightforward or complex, depending on the design.
-- **Design and engineering.** Drawings, structural calculations, and any required reports.
-- **Utility extensions.** Your existing HVAC system or electrical panel may not have capacity for the new space and could need upgrades.
-- **Finishes.** Flooring, windows, doors, and fixtures vary significantly in price.
-- **Permit fees.** These depend on the jurisdiction and project value.
-- **Concealed conditions.** Opening the exterior wall at the tie-in can reveal issues that need attention before work continues.
-
-Setting aside a contingency for unexpected conditions is a practical way to protect the budget.
-
-## How Long Does a Room Addition Take?
-
-The timeline depends on the addition's size, design complexity, plan review time, material availability, weather, and the work needed to connect it to the existing home. It helps to think in phases: design and engineering, permitting, construction, and inspections. Each phase can affect the next. A delay in plan approval, for example, pushes back the construction start.
-
-Ask any contractor to explain which parts of the schedule they control and which depend on outside factors.
-
-## Building for Southern Arizona Conditions
-
-Local conditions are worth considering during design, not after:
-
-- **Sun and heat.** Window placement matters. West-facing glass can add significant afternoon heat gain. Insulation, roofing materials, and exterior finishes should suit strong UV exposure and wide temperature swings.
-- **Monsoon rain.** The joint where the new roof and wall meet old construction needs careful flashing. Gutters, roof slopes, and grading should move water away from both structures.
-- **Matching exteriors.** New stucco or paint may not match weathered existing surfaces exactly. Discuss expectations for color and texture early.
-
-## Questions to Ask Before Hiring a Contractor
-
-Before signing a contract, ask:
-
-- Is your contractor license active? You can verify Arizona contractor licenses through the [Arizona Registrar of Contractors](https://roc.az.gov/).
-- What insurance do you carry? Ask for general liability and workers' compensation documentation separately.
-- Who prepares the plans, handles engineering, and pulls permits?
-- How are change orders priced and approved?
-- What does the written scope include and exclude?
-
-## Frequently Asked Questions
-
-### Can a room addition be built on my existing foundation?
-
-Not automatically. Ground-level additions usually need their own foundation, and second-story additions depend on whether the existing foundation and walls can carry added loads. A structural evaluation is typically needed to answer this.
-
-### Do I need an engineer for a room addition?
-
-It depends on the design and local requirements. Additions involving new structural openings, second stories, or unusual site conditions are more likely to need engineered details.
-
-### Will a room addition increase my home's value?
-
-It may, but no addition guarantees a specific return. Value depends on the local market, the quality of the work, and how well the new space fits the home.
-
-## Plan Your Addition With Clear Information
-
-A successful room addition starts with clear goals, an honest look at the site, and realistic expectations about permits, cost factors, and scheduling. The more of these questions you answer early, the fewer surprises you face once construction begins.
-
-If you are considering a room addition in Sierra Vista, Su Casa Builders Inc. can walk through your goals, review your property, and explain what the project may involve. [Contact Su Casa Builders](https://sucasabuildersinc.com/#contact) to request an estimate or schedule a consultation.`,
-  },
-  {
     slug: 'custom-carpentry-sierra-vista-home',
     title: 'Custom Carpentry to Upgrade Your Sierra Vista Home',
     excerpt: `Discover how custom pergolas, covered patios, screened porches, and interior trim work can transform your Sierra Vista home—and what material choices, permit considerations, and contractor checks matter most in Cochise County's high-desert climate.`,
@@ -373,112 +144,150 @@ The most successful carpentry projects start with clear priorities: how you want
 If you are considering a carpentry project in Sierra Vista, you can [review the services Su Casa Builders offers](https://sucasabuildersinc.com/#services) or [contact Su Casa to request an estimate](https://sucasabuildersinc.com/#contact) and talk through your plans.`,
   },
   {
-    slug: 'dual-revenue-reliability-su-casa-builders-advantage',
-    title: 'Dual-Revenue Reliability: The Su Casa Builders Advantage',
-    excerpt: `Most GCs manage—they don't build. Su Casa Builders operates as both a general contractor and a specialized subcontractor in framing, roofing, and painting, giving clients in Sierra Vista and Cochise County a single point of accountability, streamlined scheduling, and transparent pricing with no middleman markups.`,
-    date: '2026-11-04',
-    category: 'General Contracting',
+    slug: 'aging-in-place-remodeling-sierra-vista',
+    title: 'Aging-in-Place Remodeling Sierra Vista: Safety & Access',
+    excerpt: `Staying in your home as you age requires strategic modifications — from curbless showers and grab bars to wider doorways and better lighting. Su Casa Builders has served Sierra Vista and Cochise County since 2003, delivering the structural expertise to make your home safe and accessible for the long term.`,
+    date: '2026-11-25',
+    category: 'Home Accessibility',
     readTime: '10 min read',
-    image: '/assets/blog/dual-revenue-header.webp',
-    body: `In the construction industry, the traditional model often resembles a complex web of hand-offs. A homeowner or commercial property owner hires a General Contractor (GC), who then hires a series of independent subcontractors, who may, in turn, rely on temporary labor to fill the gaps. While this model is standard, it is frequently the source of the most common frustrations in building: scheduling delays, "finger-pointing" when errors occur, and fluctuating costs that seem to appear out of thin air.
+    image: '/assets/blog/aging-in-place-header.webp',
+    body: `For many residents in Sierra Vista and across Cochise County, the home is more than just a building; it is a repository of memories and a sanctuary of independence. As we age, however, the physical layout of a house can present new challenges. What was once a simple threshold can become a trip hazard, and a standard bathtub may become difficult to navigate.
 
-At Su Casa Builders, we have operated differently since 2003. Based in Sierra Vista and serving the greater Cochise County area, we have refined a dual-revenue model. We act as the General Contractor for custom homes, additions, and light commercial projects, but we also maintain our own stable, local crews to perform specialized B2B subcontracting in framing, roofing, and painting. This isn't just a business strategy; it is a philosophy of reliability. When your GC is also the trade professional performing the critical structural work, the result is a level of accountability that external-only models simply cannot match.
+Choosing to stay in your current residence rather than moving to a managed care facility is a process known as "aging in place." Achieving this safely requires a proactive approach to home modifications. At Su Casa Builders, we have been serving this community since 2003, and we understand that aging-in-place remodeling in Sierra Vista is about more than just construction — it is about providing peace of mind for homeowners and their families.
 
-## The Myth of the "Paper Contractor" and the Reality of Craftsmanship
+### What is Aging in Place?
 
-In the modern market, many general contracting firms have evolved into what we call "paper contractors." These are entities that own a laptop and a list of phone numbers but do not own a hammer or employ a single tradesperson directly. They manage the logistics, which is a vital skill, but they are entirely dependent on the availability and whim of third-party subcontractors. If a crew finds a more lucrative job across the state, the paper contractor is left making excuses to the client about why no one showed up on Tuesday.
+Aging in place refers to the ability to live in one's own home and community safely, independently, and comfortably, regardless of age, income, or ability level. It involves making strategic structural and aesthetic modifications to a residence so that it adapts to the occupant's changing physical needs over time.
 
-Su Casa Builders, Inc. was built on the principle that "We have quality nailed." To live up to that tagline, we realized early on that we needed to control the most critical phases of the build. By maintaining our own internal capabilities for framing, roofing, and painting and offering Pella Windows, we move beyond mere management and into the realm of [direct craftsmanship](https://felixconstruction.com/careers).
+## Signs Your Home May Need Accessibility Modifications
 
-When a Sierra Vista homeowner hires us for a custom home or a significant addition, they aren't just hiring a manager; they are hiring a team of local experts who will be on-site physically executing the work. This integration ensures that the structural philosophy we promise during the design phase is the one actually implemented in the field. In the high desert of Southeast Arizona, where wood framing requires a specific structural philosophy to combat the intense sun and dry heat, this direct control is not just a benefit—it is a necessity for long-term durability.
+It is often better to plan for modifications before they become an emergency. Recognizing the early signs that a home is no longer serving your needs is the first step in a successful remodeling project. You might notice that certain tasks feel more strenuous than they used to, or perhaps you have experienced a "near-miss" slip in the bathroom.
 
-## Streamlined Scheduling: Eliminating the "Waiting Game"
+Common indicators that it is time to consider aging-in-place remodeling include:
 
-One of the greatest stressors in any construction project is the "waiting game." You have likely heard stories of projects stalling for weeks because the plumber is waiting for the framer, or the painter is waiting for the roofer to finish. In a traditional model, the GC is often at the mercy of these independent schedules. If one subcontractor falls behind, it creates a domino effect that can push a completion date back by months.
+- **Difficulty navigating stairs:** Even one or two steps at an entryway can become a barrier.
+- **Struggling in the bathroom:** If getting in or out of the tub feels precarious, or if you find yourself grabbing onto towel racks for balance (which are not designed to hold human weight), modifications are necessary.
+- **Narrow passages:** If you use a walker or anticipate needing one, standard 30-inch doors can feel restrictive and cause frequent bumps against the frame.
+- **Poor lighting:** Dimly lit hallways or kitchens increase the risk of falls and make daily tasks more difficult.
+- **Reaching and bending:** If kitchen cabinets or laundry machines require excessive bending or reaching, the layout is no longer optimized for your comfort.
 
-Because Su Casa Builders, Inc. provides [integrated construction services](https://www.azleg.gov/ars/41/02580.htm), we hold the master key to the schedule. Our dual-revenue model means our crews are already synchronized. We don't have to wait for a third-party framing company to fit us into their calendar; we manage our own framing crews. We know exactly when the roofing team will be ready because they are part of the same organization, anchored by the same local roots in Hereford and Sierra Vista.
+## The Bathroom: Prioritizing Safety in High-Risk Areas
 
-This level of coordination allows for straightforward scheduling. We don't deal in "best-guess" timelines. Because we are the ones performing the labor in key phases, we can provide clear, upfront timelines that reflect the reality of our internal capacity. For the client, this translates to a project that moves with purpose, avoiding the stagnant periods that characterize so many other construction experiences.
+Statistically, the bathroom is one of the most hazardous rooms in the home due to wet surfaces and the physical requirements of bathing. When we discuss aging-in-place remodeling in Sierra Vista, the bathroom is usually the primary focus of the project.
 
-## Accountability Without the Finger-Pointing
+### Curbless and Walk-In Showers
 
-Perhaps the most significant advantage of working with a GC who also provides subcontractor services is the elimination of the "blame game." In a fractured construction model, if a leak occurs or a wall is out of plumb, the GC blames the subcontractor, and the subcontractor blames the supplier or the previous trade. The client is left in the middle, frustrated and facing potential extra costs.
+Traditional bathtubs require a high step-over, which can be dangerous. A curbless shower, also known as a roll-in shower, eliminates this barrier entirely. The floor of the shower is flush with the rest of the bathroom floor, allowing for a seamless transition. This is not only safer but also makes the room feel larger and more modern.
 
-At Su Casa Builders, Inc. the buck stops with us. Since we handle the framing, roofing, and painting internally, there is no one else to point to. If we are building a custom home in Cochise County and we are also the ones who framed it and roofed it, we take 100% responsibility for the structural integrity of that building.
+### Grab Bars and Structural Blocking
 
-This internal accountability naturally leads to higher quality control. Our crews know that their work will be inspected by their own colleagues and supervisors who are responsible for the entire project's success. We aren't just trying to get through a "work order" and move to the next city; we are building our reputation in our own community, where we have operated since 2003. Every nail driven and every shingle laid is a reflection of our 20-plus-year local footprint.
+A common misconception is that grab bars can simply be screwed into any wall. For a grab bar to be safe, it must be anchored into solid wood blocking behind the drywall. During a remodel, Su Casa Builders ensures that this structural reinforcement is installed correctly. We recommend placing bars near the toilet and inside the shower area to provide stable points of contact.
 
-## Engineering for the Southeast Arizona Climate
+### Comfort-Height Toilets
 
-We deal with an intense UV index that degrades materials faster than in almost any other climate, and we face seasonal monsoons that bring torrential rains and high winds.
+Standard toilets can be quite low, making it difficult for those with knee or hip issues to sit and stand. Replacing these with "comfort-height" or "chair-height" toilets can significantly reduce strain. These models are typically two to three inches taller than standard units, aligning more closely with the height of a standard chair.
 
-Our integrated approach allows us to specialize in engineering structures specifically for these conditions. When we act as the framing and roofing subcontractor, we apply a deep understanding of local climate realities. We know how the high desert sun affects wood expansion and how monsoon-driven winds impact roof uplift.
+## The Kitchen: Enhancing Functionality and Reach
 
-For example, when we design and build outdoor living spaces—such as pergolas, covered patios, and metal awnings—we aren't just looking at the aesthetics. We are looking at the structural framing and roofing requirements necessary to ensure that a screened porch or a patio cover doesn't just look good on day one, but remains standing after a decade of Arizona summers. Because we perform the work ourselves, we can guarantee that the materials and techniques used are the ones best suited for Cochise County's unique environment.
+The kitchen is the heart of the home, but it can become difficult to use if items are stored too high or too low. Modifications here focus on ergonomics and reducing the need for strenuous movement.
 
-## Transparency and Clear Upfront Pricing
+### Reachable Storage
 
-One of the most common complaints about the construction industry is the "starting from" price. Many contractors will quote a low initial number to win a contract, only to bury the client in change orders and hidden costs once the project is underway. Often, these costs arise because the GC didn't realize how much their subcontractors were going to charge or because the subcontractors discovered "unforeseen" issues that the GC didn't account for.
+We often recommend installing pull-out shelves or "lazy Susans" in lower cabinets. This allows you to bring the contents of the cabinet to you rather than reaching deep into dark corners. Additionally, moving frequently used items to counter-level storage can minimize the need to use step stools, which are a major fall risk.
 
-Because Su Casa Builders, Inc. is a locally owned and operated general contractor and a B2B subcontractor, we have a granular understanding of costs. We know exactly what the labor and materials for framing, roofing, and painting cost because we handle them every day. This allows us to offer clear, upfront pricing with a transparency-first approach.
+### Lever-Style Handles and Faucets
 
-We don't need to guess what a framing crew will charge us; we are the framing crew. This eliminates the "markup on a markup" that often happens when a GC subcontracts every single aspect of a build. We provide our clients in Sierra Vista and Hereford with a straightforward financial picture from the beginning, demystifying the hidden costs that plague the industry.
+Twisting a round doorknob or a small faucet handle can be painful for those with arthritis. Replacing these with lever-style handles makes operation much easier, as they can be pushed down with a palm or even an elbow if your hands are full. Lever-style faucets with a single handle are also preferred for their ease of temperature control.
 
-## The Stability of Local Crews
+### Workstation Adjustments
 
-The construction industry is notorious for high turnover and "ghosting." Many companies rely on revolving doors of temporary workers who have no long-term stake in the company's reputation. Su Casa Builders, Inc. differentiates itself through its stable, local crews.
+For those who prefer to sit while prepping food, we can modify a section of the cabinetry to include a recessed area under the counter. This allows a chair or wheelchair to pull up directly to the workspace, ensuring you can continue to enjoy cooking without physical exhaustion.
 
-Our team members aren't just names on a payroll; they are the backbone of our 20-year history in Cochise County. Many of our crew members have been with us through countless monsoons and hundreds of custom builds. This stability is the secret ingredient to our "quality nailed" promise. When you have a team that has worked together for years, they develop a shorthand and a collective standard of excellence that a group of strangers simply cannot replicate.
+## Entryways and Layouts: Creating a Seamless Flow
 
-For a homeowner, this means seeing familiar faces on the job site. It means knowing that the people framing your house are the same people who will be there to roof it and paint it. This continuity builds trust and ensures that the specific instructions and nuances of your project are carried through every phase of construction without being lost in translation between different companies.
+The transition from the outdoors to the indoors should be effortless. In Sierra Vista and Hereford, many homes feature ranch-style layouts, which are inherently better suited for aging in place because they lack interior stairs. However, the entries often still require attention.
 
-## Versatility: From Custom Homes to Light Commercial
+### Step-Free Entry and Ramps
 
-Our dual-revenue model doesn't just benefit residential clients; it is equally effective for light commercial property owners and regional general contractors who need reliable partners. Because we maintain specialized expertise in framing, roofing, and painting, we are a trusted subcontractor for other GCs across Southeast Arizona who need a subcontractor they can trust to show up and perform to code.
+If your home has a step up from the driveway or porch, a ramp or a graded walkway may be necessary. Su Casa Builders focuses on creating entries that are aesthetically pleasing and structurally sound, ensuring they withstand the intense Arizona sun and monsoon rains. A gradual slope is much safer than a steep incline and provides accessibility for everyone, from guests with strollers to residents with mobility aids.
 
-For commercial owners, this means we can handle everything from structural modifications to full-scale commercial framing and roofing. Whether it's a new retail space in Sierra Vista or a structural renovation in Hereford, our integrated approach ensures that the project remains on schedule and within budget. We understand the local building codes in Cochise County intimately, ensuring that every commercial project is not only durable but fully compliant with all regional regulations.
+### Widening Doorways and Hallways
 
-This versatility also extends to specialized [residential construction services](https://sucasabuildersinc.com/#services) needs, such as aging-in-place remodeling and Pella window replacements. Because we have the structural expertise of a framer and the finishing expertise of a painter, we can execute complex remodels that require both heavy lifting and fine detail. We don't have to call in three different companies to replace a window and repair the surrounding wall; we have the internal skills to handle the entire scope.
+Standard interior doors are often too narrow for wheelchairs or walkers. Widening these openings to at least 32 to 36 inches provides the necessary clearance. This modification involves more than just a new door; it requires structural adjustments to the framing, a task that our experienced framing crews handle with precision.
 
-## Why "Locally Owned and Operated" Matters
+### Level Floor Transitions
 
-In an era where regional and national construction entities are expanding into smaller markets, the value of a truly local partner cannot be overstated. Su Casa Builders isn't a franchise or a satellite office of a Phoenix-based firm. We are rooted in Sierra Vista.
+Different flooring materials often create small "lips" or height differences at doorways. Replacing thick carpet with hard surfaces like tile or luxury vinyl plank can eliminate these trip hazards. Ensuring that transitions between rooms are flush is a critical component of a safe home environment.
 
-Being local means we are accountable to our neighbors. If a roof we installed in 2010 has an issue after a record-breaking monsoon, we are here to answer the call. We aren't going to disappear when the project ends. Our reputation is built on two decades of integrity-driven service in Cochise County.
+## Bedroom and Hallway Enhancements
 
-Our deep local roots also mean we have established relationships with local inspectors and permit offices. We know the [specific requirements for building](https://roc.az.gov/) in Hereford vs. Sierra Vista. We understand the soil conditions, the wind patterns, and the drainage needs of the high desert. This local knowledge, combined with our integrated service model, makes Su Casa Builders a dependable partner for anyone looking to build for the long term in Southeast Arizona.
+Safety does not stop at the kitchen or bathroom door. The paths you take throughout the night and day must be clear and well-lit.
 
-## Choosing a More Connected Construction Experience
+### Improved Lighting
 
-Ultimately, the decision of who to hire for your construction project comes down to trust. Do you trust a fragmented system of disconnected subcontractors, or do you trust a unified team with a 20-year track record of doing the work themselves?
+As vision changes, the need for high-quality lighting increases. We recommend installing additional overhead lighting, task lighting under cabinets, and motion-activated nightlights along hallways and in the bedroom. Rocker-style light switches, which are large and flat, are also easier to operate than traditional toggle switches.
 
-The dual-revenue model of Su Casa Builders—serving as both your General Contractor and your specialized subcontractor—is designed to provide peace of mind. It simplifies communication, ensures structural accountability, and delivers a level of craftsmanship that only comes from stable, local crews who take pride in their work.
+### Sturdy Handrails
 
-We invite you to experience the difference that integrated construction services can make. Whether you are planning a custom home, an addition, or a light commercial project, choose a partner who has quality nailed from the first frame to the final coat of paint.
+If your home does have steps or long hallways, installing handrails on both sides provides extra stability. These should be continuous and easy to grip, providing a secure hold from the beginning of the path to the end.
 
-## Frequently Asked Questions: Understanding Integrated Construction Services
+## Structural Work Homeowners Often Overlook
 
-### 1. What is the main benefit of hiring a GC that also does subcontracting?
+When considering aging-in-place remodeling in Sierra Vista, many people think of the visible changes. However, the most important work often happens behind the walls.
 
-The primary benefit is accountability. When a General Contractor like Su Casa Builders uses their own internal crews for framing, roofing, and painting, there is no "middleman." This leads to better communication, more accurate scheduling, and a single point of responsibility for the quality and structural integrity of the project.
+- **Wall Blocking:** As mentioned with grab bars, installing wood blocking during a renovation is a smart move even if you don't need the bars immediately. It "future-proofs" the home, making it easy to add safety features later without another major remodel.
+- **Electrical Outlet Height:** Raising electrical outlets a few inches higher than the standard position can reduce the amount of bending required to plug in lamps or appliances.
+- **Structural Framing:** Widening a doorway often involves moving studs and ensuring the header (the beam above the door) is properly supported. This requires a general contractor who understands the structural integrity of your specific home type.
 
-### 2. Does this model make the project more expensive?
+## Local Relevance: The Sierra Vista Advantage
 
-Actually, it often makes the project more cost-effective. By handling key trades internally, we eliminate the multiple layers of markups that occur when a GC has to hire external subcontractors for every task. It also reduces the likelihood of costly delays and "surprise" charges during the build.
+Homeowners in Cochise County are in a unique position. The prevalence of single-story, slab-on-grade ranch homes in Sierra Vista and Hereford makes many of these modifications more straightforward than they would be in older, multi-story homes in other parts of the country.
 
-### 3. Are Su Casa Builders' crews local to the Sierra Vista area?
+Our local climate also plays a role. We use materials that are durable enough to handle the temperature swings and monsoon moisture common in Southeast Arizona. Whether it is an exterior ramp or a new patio enclosure to allow for safe outdoor living, we build to last in this environment.
 
-Yes. We are locally owned and operated, and we pride ourselves on maintaining stable, local crews. Many of our team members live in Sierra Vista, Hereford, and the surrounding Cochise County area, which contributes to our deep understanding of the local climate and building codes.
+## Phasing the Work: What to Do Now vs. Later
 
-### 4. How does the Arizona climate affect the way you build?
+You don't have to remodel your entire home all at once. Many homeowners choose to phase their aging-in-place modifications to manage costs and minimize disruption.
 
-The intense sun and monsoon rains in Southeast Arizona require a specific structural philosophy. Because we handle our own framing and roofing, we can ensure that every structure is engineered to withstand high UV exposure and heavy seasonal rainfall, using materials and techniques proven to last in the high desert.
+1. **Phase 1 (Immediate Safety):** Focus on the bathroom. Install grab bars and a comfort-height toilet. Improve lighting in hallways and entryways.
+2. **Phase 2 (Accessibility):** Address the main entry to the home. Replace round doorknobs with lever handles.
+3. **Phase 3 (Major Modifications):** Convert a tub to a curbless shower. Widen doorways if mobility aids become a primary necessity. Modify kitchen cabinetry for better reach.
 
-### 5. Can Su Casa Builders, Inc. help with smaller projects, or only full custom homes?
+By planning these phases with a contractor, you can ensure that the work done today doesn't have to be undone tomorrow. For more information on preparing for a project, you might find our guide on [Home Remodeling in Sierra Vista: What to Know Before Starting Your Project](https://sucasabuildersinc.com/home-remodeling-sierra-vista/) helpful.
 
-We handle a wide range of projects. While we are experts in custom home construction, our integrated model is perfect for residential additions, outdoor living spaces (like pergolas and screened porches), Pella window replacements, and light commercial structural modifications.
+## The Importance of Choosing a Local Expert
 
-Looking for a contractor who can simplify project coordination and deliver dependable workmanship? Discover how Su Casa Builders can bring your construction project together. [Contact us today](https://sucasabuildersinc.com/#services).`,
+Aging-in-place remodeling is a specialized field that requires a deep understanding of both structural engineering and human ergonomics. Since 2003, Su Casa Builders has maintained stable local crews who take pride in their work. We don't just build; we build for the long-term well-being of our neighbors.
+
+Choosing a contractor who is locally owned and operated means you have a partner who understands the specific building codes and environmental challenges of Cochise County. If you are unsure of where to start, our team can help you prioritize modifications based on your current needs and long-term goals. For tips on vetting a professional, read our article on [How to Choose the Right General Contractor in Sierra Vista, AZ](https://sucasabuildersinc.com/how-to-choose-general-contractor-sierra-vista-az/).
+
+## Frequently Asked Questions: Aging-in-Place Remodeling
+
+### How wide should doorways be for a wheelchair?
+
+For a wheelchair to pass through comfortably, a doorway should have a clear opening width of at least 32 inches, though 36 inches is often preferred to allow for hand clearance and easier turning. This usually requires installing a 34-inch or 36-inch door frame.
+
+### Can grab bars be added to any wall?
+
+Technically, they can be added to most walls, but they must be anchored into structural blocking or studs to be safe. Simply using drywall anchors is not sufficient and can lead to the bar pulling out of the wall during a fall. If your walls don't have blocking, a contractor will need to open the wall to install it or use specialized heavy-duty fasteners designed for stud-mounting.
+
+### Should I renovate or move as I get older?
+
+This depends on your goals and the current state of your home. If you love your neighborhood and your home is a single-story layout, renovating is often more cost-effective and less stressful than moving. Aging-in-place modifications allow you to keep your social ties and stay in a familiar environment. However, if a home requires extreme structural changes that exceed its value, moving might be considered.
+
+### Do aging-in-place modifications add home value?
+
+Many of these modifications, such as walk-in showers, improved lighting, and open layouts, are highly desirable for all age groups. While some specialized medical equipment might not add traditional "resale value," high-quality accessibility updates make the home appealing to a wider range of buyers, including the growing demographic of retirees moving to Sierra Vista.
+
+### What is the most important modification to start with?
+
+Most experts agree that the bathroom is the most critical area. Reducing the risk of slips and falls in the shower and improving toilet accessibility provides the most immediate impact on daily safety and independence.
+
+## Schedule Your Consultation with Su Casa Builders
+
+Making your home safer shouldn't be a source of stress. Whether you are planning for the future or need immediate modifications to accommodate a change in mobility, Su Casa Builders is here to help. Our team provides clear communication, transparent pricing, and the structural expertise needed to make your home a safe haven for years to come.
+
+**Ready to make your home more accessible? Contact Su Casa Builders today to schedule an in-home accessibility consultation in Sierra Vista or Hereford.**`,
   },
   {
     slug: 'hidden-costs-sierra-vista-new-construction',
@@ -730,150 +539,112 @@ We have spent over 20 years perfecting our approach. From material selection to 
 **Planning a new home in the high desert?** Partner with Su Casa Builders for [professional construction solutions](https://sucasabuildersinc.com/#services) designed around your property's needs. Contact us to discuss your project!`,
   },
   {
-    slug: 'aging-in-place-remodeling-sierra-vista',
-    title: 'Aging-in-Place Remodeling Sierra Vista: Safety & Access',
-    excerpt: `Staying in your home as you age requires strategic modifications — from curbless showers and grab bars to wider doorways and better lighting. Su Casa Builders has served Sierra Vista and Cochise County since 2003, delivering the structural expertise to make your home safe and accessible for the long term.`,
-    date: '2026-11-25',
-    category: 'Home Accessibility',
+    slug: 'dual-revenue-reliability-su-casa-builders-advantage',
+    title: 'Dual-Revenue Reliability: The Su Casa Builders Advantage',
+    excerpt: `Most GCs manage—they don't build. Su Casa Builders operates as both a general contractor and a specialized subcontractor in framing, roofing, and painting, giving clients in Sierra Vista and Cochise County a single point of accountability, streamlined scheduling, and transparent pricing with no middleman markups.`,
+    date: '2026-11-04',
+    category: 'General Contracting',
     readTime: '10 min read',
-    image: '/assets/blog/aging-in-place-header.webp',
-    body: `For many residents in Sierra Vista and across Cochise County, the home is more than just a building; it is a repository of memories and a sanctuary of independence. As we age, however, the physical layout of a house can present new challenges. What was once a simple threshold can become a trip hazard, and a standard bathtub may become difficult to navigate.
+    image: '/assets/blog/dual-revenue-header.webp',
+    body: `In the construction industry, the traditional model often resembles a complex web of hand-offs. A homeowner or commercial property owner hires a General Contractor (GC), who then hires a series of independent subcontractors, who may, in turn, rely on temporary labor to fill the gaps. While this model is standard, it is frequently the source of the most common frustrations in building: scheduling delays, "finger-pointing" when errors occur, and fluctuating costs that seem to appear out of thin air.
 
-Choosing to stay in your current residence rather than moving to a managed care facility is a process known as "aging in place." Achieving this safely requires a proactive approach to home modifications. At Su Casa Builders, we have been serving this community since 2003, and we understand that aging-in-place remodeling in Sierra Vista is about more than just construction — it is about providing peace of mind for homeowners and their families.
+At Su Casa Builders, we have operated differently since 2003. Based in Sierra Vista and serving the greater Cochise County area, we have refined a dual-revenue model. We act as the General Contractor for custom homes, additions, and light commercial projects, but we also maintain our own stable, local crews to perform specialized B2B subcontracting in framing, roofing, and painting. This isn't just a business strategy; it is a philosophy of reliability. When your GC is also the trade professional performing the critical structural work, the result is a level of accountability that external-only models simply cannot match.
 
-### What is Aging in Place?
+## The Myth of the "Paper Contractor" and the Reality of Craftsmanship
 
-Aging in place refers to the ability to live in one's own home and community safely, independently, and comfortably, regardless of age, income, or ability level. It involves making strategic structural and aesthetic modifications to a residence so that it adapts to the occupant's changing physical needs over time.
+In the modern market, many general contracting firms have evolved into what we call "paper contractors." These are entities that own a laptop and a list of phone numbers but do not own a hammer or employ a single tradesperson directly. They manage the logistics, which is a vital skill, but they are entirely dependent on the availability and whim of third-party subcontractors. If a crew finds a more lucrative job across the state, the paper contractor is left making excuses to the client about why no one showed up on Tuesday.
 
-## Signs Your Home May Need Accessibility Modifications
+Su Casa Builders, Inc. was built on the principle that "We have quality nailed." To live up to that tagline, we realized early on that we needed to control the most critical phases of the build. By maintaining our own internal capabilities for framing, roofing, and painting and offering Pella Windows, we move beyond mere management and into the realm of [direct craftsmanship](https://felixconstruction.com/careers).
 
-It is often better to plan for modifications before they become an emergency. Recognizing the early signs that a home is no longer serving your needs is the first step in a successful remodeling project. You might notice that certain tasks feel more strenuous than they used to, or perhaps you have experienced a "near-miss" slip in the bathroom.
+When a Sierra Vista homeowner hires us for a custom home or a significant addition, they aren't just hiring a manager; they are hiring a team of local experts who will be on-site physically executing the work. This integration ensures that the structural philosophy we promise during the design phase is the one actually implemented in the field. In the high desert of Southeast Arizona, where wood framing requires a specific structural philosophy to combat the intense sun and dry heat, this direct control is not just a benefit—it is a necessity for long-term durability.
 
-Common indicators that it is time to consider aging-in-place remodeling include:
+## Streamlined Scheduling: Eliminating the "Waiting Game"
 
-- **Difficulty navigating stairs:** Even one or two steps at an entryway can become a barrier.
-- **Struggling in the bathroom:** If getting in or out of the tub feels precarious, or if you find yourself grabbing onto towel racks for balance (which are not designed to hold human weight), modifications are necessary.
-- **Narrow passages:** If you use a walker or anticipate needing one, standard 30-inch doors can feel restrictive and cause frequent bumps against the frame.
-- **Poor lighting:** Dimly lit hallways or kitchens increase the risk of falls and make daily tasks more difficult.
-- **Reaching and bending:** If kitchen cabinets or laundry machines require excessive bending or reaching, the layout is no longer optimized for your comfort.
+One of the greatest stressors in any construction project is the "waiting game." You have likely heard stories of projects stalling for weeks because the plumber is waiting for the framer, or the painter is waiting for the roofer to finish. In a traditional model, the GC is often at the mercy of these independent schedules. If one subcontractor falls behind, it creates a domino effect that can push a completion date back by months.
 
-## The Bathroom: Prioritizing Safety in High-Risk Areas
+Because Su Casa Builders, Inc. provides [integrated construction services](https://www.azleg.gov/ars/41/02580.htm), we hold the master key to the schedule. Our dual-revenue model means our crews are already synchronized. We don't have to wait for a third-party framing company to fit us into their calendar; we manage our own framing crews. We know exactly when the roofing team will be ready because they are part of the same organization, anchored by the same local roots in Hereford and Sierra Vista.
 
-Statistically, the bathroom is one of the most hazardous rooms in the home due to wet surfaces and the physical requirements of bathing. When we discuss aging-in-place remodeling in Sierra Vista, the bathroom is usually the primary focus of the project.
+This level of coordination allows for straightforward scheduling. We don't deal in "best-guess" timelines. Because we are the ones performing the labor in key phases, we can provide clear, upfront timelines that reflect the reality of our internal capacity. For the client, this translates to a project that moves with purpose, avoiding the stagnant periods that characterize so many other construction experiences.
 
-### Curbless and Walk-In Showers
+## Accountability Without the Finger-Pointing
 
-Traditional bathtubs require a high step-over, which can be dangerous. A curbless shower, also known as a roll-in shower, eliminates this barrier entirely. The floor of the shower is flush with the rest of the bathroom floor, allowing for a seamless transition. This is not only safer but also makes the room feel larger and more modern.
+Perhaps the most significant advantage of working with a GC who also provides subcontractor services is the elimination of the "blame game." In a fractured construction model, if a leak occurs or a wall is out of plumb, the GC blames the subcontractor, and the subcontractor blames the supplier or the previous trade. The client is left in the middle, frustrated and facing potential extra costs.
 
-### Grab Bars and Structural Blocking
+At Su Casa Builders, Inc. the buck stops with us. Since we handle the framing, roofing, and painting internally, there is no one else to point to. If we are building a custom home in Cochise County and we are also the ones who framed it and roofed it, we take 100% responsibility for the structural integrity of that building.
 
-A common misconception is that grab bars can simply be screwed into any wall. For a grab bar to be safe, it must be anchored into solid wood blocking behind the drywall. During a remodel, Su Casa Builders ensures that this structural reinforcement is installed correctly. We recommend placing bars near the toilet and inside the shower area to provide stable points of contact.
+This internal accountability naturally leads to higher quality control. Our crews know that their work will be inspected by their own colleagues and supervisors who are responsible for the entire project's success. We aren't just trying to get through a "work order" and move to the next city; we are building our reputation in our own community, where we have operated since 2003. Every nail driven and every shingle laid is a reflection of our 20-plus-year local footprint.
 
-### Comfort-Height Toilets
+## Engineering for the Southeast Arizona Climate
 
-Standard toilets can be quite low, making it difficult for those with knee or hip issues to sit and stand. Replacing these with "comfort-height" or "chair-height" toilets can significantly reduce strain. These models are typically two to three inches taller than standard units, aligning more closely with the height of a standard chair.
+We deal with an intense UV index that degrades materials faster than in almost any other climate, and we face seasonal monsoons that bring torrential rains and high winds.
 
-## The Kitchen: Enhancing Functionality and Reach
+Our integrated approach allows us to specialize in engineering structures specifically for these conditions. When we act as the framing and roofing subcontractor, we apply a deep understanding of local climate realities. We know how the high desert sun affects wood expansion and how monsoon-driven winds impact roof uplift.
 
-The kitchen is the heart of the home, but it can become difficult to use if items are stored too high or too low. Modifications here focus on ergonomics and reducing the need for strenuous movement.
+For example, when we design and build outdoor living spaces—such as pergolas, covered patios, and metal awnings—we aren't just looking at the aesthetics. We are looking at the structural framing and roofing requirements necessary to ensure that a screened porch or a patio cover doesn't just look good on day one, but remains standing after a decade of Arizona summers. Because we perform the work ourselves, we can guarantee that the materials and techniques used are the ones best suited for Cochise County's unique environment.
 
-### Reachable Storage
+## Transparency and Clear Upfront Pricing
 
-We often recommend installing pull-out shelves or "lazy Susans" in lower cabinets. This allows you to bring the contents of the cabinet to you rather than reaching deep into dark corners. Additionally, moving frequently used items to counter-level storage can minimize the need to use step stools, which are a major fall risk.
+One of the most common complaints about the construction industry is the "starting from" price. Many contractors will quote a low initial number to win a contract, only to bury the client in change orders and hidden costs once the project is underway. Often, these costs arise because the GC didn't realize how much their subcontractors were going to charge or because the subcontractors discovered "unforeseen" issues that the GC didn't account for.
 
-### Lever-Style Handles and Faucets
+Because Su Casa Builders, Inc. is a locally owned and operated general contractor and a B2B subcontractor, we have a granular understanding of costs. We know exactly what the labor and materials for framing, roofing, and painting cost because we handle them every day. This allows us to offer clear, upfront pricing with a transparency-first approach.
 
-Twisting a round doorknob or a small faucet handle can be painful for those with arthritis. Replacing these with lever-style handles makes operation much easier, as they can be pushed down with a palm or even an elbow if your hands are full. Lever-style faucets with a single handle are also preferred for their ease of temperature control.
+We don't need to guess what a framing crew will charge us; we are the framing crew. This eliminates the "markup on a markup" that often happens when a GC subcontracts every single aspect of a build. We provide our clients in Sierra Vista and Hereford with a straightforward financial picture from the beginning, demystifying the hidden costs that plague the industry.
 
-### Workstation Adjustments
+## The Stability of Local Crews
 
-For those who prefer to sit while prepping food, we can modify a section of the cabinetry to include a recessed area under the counter. This allows a chair or wheelchair to pull up directly to the workspace, ensuring you can continue to enjoy cooking without physical exhaustion.
+The construction industry is notorious for high turnover and "ghosting." Many companies rely on revolving doors of temporary workers who have no long-term stake in the company's reputation. Su Casa Builders, Inc. differentiates itself through its stable, local crews.
 
-## Entryways and Layouts: Creating a Seamless Flow
+Our team members aren't just names on a payroll; they are the backbone of our 20-year history in Cochise County. Many of our crew members have been with us through countless monsoons and hundreds of custom builds. This stability is the secret ingredient to our "quality nailed" promise. When you have a team that has worked together for years, they develop a shorthand and a collective standard of excellence that a group of strangers simply cannot replicate.
 
-The transition from the outdoors to the indoors should be effortless. In Sierra Vista and Hereford, many homes feature ranch-style layouts, which are inherently better suited for aging in place because they lack interior stairs. However, the entries often still require attention.
+For a homeowner, this means seeing familiar faces on the job site. It means knowing that the people framing your house are the same people who will be there to roof it and paint it. This continuity builds trust and ensures that the specific instructions and nuances of your project are carried through every phase of construction without being lost in translation between different companies.
 
-### Step-Free Entry and Ramps
+## Versatility: From Custom Homes to Light Commercial
 
-If your home has a step up from the driveway or porch, a ramp or a graded walkway may be necessary. Su Casa Builders focuses on creating entries that are aesthetically pleasing and structurally sound, ensuring they withstand the intense Arizona sun and monsoon rains. A gradual slope is much safer than a steep incline and provides accessibility for everyone, from guests with strollers to residents with mobility aids.
+Our dual-revenue model doesn't just benefit residential clients; it is equally effective for light commercial property owners and regional general contractors who need reliable partners. Because we maintain specialized expertise in framing, roofing, and painting, we are a trusted subcontractor for other GCs across Southeast Arizona who need a subcontractor they can trust to show up and perform to code.
 
-### Widening Doorways and Hallways
+For commercial owners, this means we can handle everything from structural modifications to full-scale commercial framing and roofing. Whether it's a new retail space in Sierra Vista or a structural renovation in Hereford, our integrated approach ensures that the project remains on schedule and within budget. We understand the local building codes in Cochise County intimately, ensuring that every commercial project is not only durable but fully compliant with all regional regulations.
 
-Standard interior doors are often too narrow for wheelchairs or walkers. Widening these openings to at least 32 to 36 inches provides the necessary clearance. This modification involves more than just a new door; it requires structural adjustments to the framing, a task that our experienced framing crews handle with precision.
+This versatility also extends to specialized [residential construction services](https://sucasabuildersinc.com/#services) needs, such as aging-in-place remodeling and Pella window replacements. Because we have the structural expertise of a framer and the finishing expertise of a painter, we can execute complex remodels that require both heavy lifting and fine detail. We don't have to call in three different companies to replace a window and repair the surrounding wall; we have the internal skills to handle the entire scope.
 
-### Level Floor Transitions
+## Why "Locally Owned and Operated" Matters
 
-Different flooring materials often create small "lips" or height differences at doorways. Replacing thick carpet with hard surfaces like tile or luxury vinyl plank can eliminate these trip hazards. Ensuring that transitions between rooms are flush is a critical component of a safe home environment.
+In an era where regional and national construction entities are expanding into smaller markets, the value of a truly local partner cannot be overstated. Su Casa Builders isn't a franchise or a satellite office of a Phoenix-based firm. We are rooted in Sierra Vista.
 
-## Bedroom and Hallway Enhancements
+Being local means we are accountable to our neighbors. If a roof we installed in 2010 has an issue after a record-breaking monsoon, we are here to answer the call. We aren't going to disappear when the project ends. Our reputation is built on two decades of integrity-driven service in Cochise County.
 
-Safety does not stop at the kitchen or bathroom door. The paths you take throughout the night and day must be clear and well-lit.
+Our deep local roots also mean we have established relationships with local inspectors and permit offices. We know the [specific requirements for building](https://roc.az.gov/) in Hereford vs. Sierra Vista. We understand the soil conditions, the wind patterns, and the drainage needs of the high desert. This local knowledge, combined with our integrated service model, makes Su Casa Builders a dependable partner for anyone looking to build for the long term in Southeast Arizona.
 
-### Improved Lighting
+## Choosing a More Connected Construction Experience
 
-As vision changes, the need for high-quality lighting increases. We recommend installing additional overhead lighting, task lighting under cabinets, and motion-activated nightlights along hallways and in the bedroom. Rocker-style light switches, which are large and flat, are also easier to operate than traditional toggle switches.
+Ultimately, the decision of who to hire for your construction project comes down to trust. Do you trust a fragmented system of disconnected subcontractors, or do you trust a unified team with a 20-year track record of doing the work themselves?
 
-### Sturdy Handrails
+The dual-revenue model of Su Casa Builders—serving as both your General Contractor and your specialized subcontractor—is designed to provide peace of mind. It simplifies communication, ensures structural accountability, and delivers a level of craftsmanship that only comes from stable, local crews who take pride in their work.
 
-If your home does have steps or long hallways, installing handrails on both sides provides extra stability. These should be continuous and easy to grip, providing a secure hold from the beginning of the path to the end.
+We invite you to experience the difference that integrated construction services can make. Whether you are planning a custom home, an addition, or a light commercial project, choose a partner who has quality nailed from the first frame to the final coat of paint.
 
-## Structural Work Homeowners Often Overlook
+## Frequently Asked Questions: Understanding Integrated Construction Services
 
-When considering aging-in-place remodeling in Sierra Vista, many people think of the visible changes. However, the most important work often happens behind the walls.
+### 1. What is the main benefit of hiring a GC that also does subcontracting?
 
-- **Wall Blocking:** As mentioned with grab bars, installing wood blocking during a renovation is a smart move even if you don't need the bars immediately. It "future-proofs" the home, making it easy to add safety features later without another major remodel.
-- **Electrical Outlet Height:** Raising electrical outlets a few inches higher than the standard position can reduce the amount of bending required to plug in lamps or appliances.
-- **Structural Framing:** Widening a doorway often involves moving studs and ensuring the header (the beam above the door) is properly supported. This requires a general contractor who understands the structural integrity of your specific home type.
+The primary benefit is accountability. When a General Contractor like Su Casa Builders uses their own internal crews for framing, roofing, and painting, there is no "middleman." This leads to better communication, more accurate scheduling, and a single point of responsibility for the quality and structural integrity of the project.
 
-## Local Relevance: The Sierra Vista Advantage
+### 2. Does this model make the project more expensive?
 
-Homeowners in Cochise County are in a unique position. The prevalence of single-story, slab-on-grade ranch homes in Sierra Vista and Hereford makes many of these modifications more straightforward than they would be in older, multi-story homes in other parts of the country.
+Actually, it often makes the project more cost-effective. By handling key trades internally, we eliminate the multiple layers of markups that occur when a GC has to hire external subcontractors for every task. It also reduces the likelihood of costly delays and "surprise" charges during the build.
 
-Our local climate also plays a role. We use materials that are durable enough to handle the temperature swings and monsoon moisture common in Southeast Arizona. Whether it is an exterior ramp or a new patio enclosure to allow for safe outdoor living, we build to last in this environment.
+### 3. Are Su Casa Builders' crews local to the Sierra Vista area?
 
-## Phasing the Work: What to Do Now vs. Later
+Yes. We are locally owned and operated, and we pride ourselves on maintaining stable, local crews. Many of our team members live in Sierra Vista, Hereford, and the surrounding Cochise County area, which contributes to our deep understanding of the local climate and building codes.
 
-You don't have to remodel your entire home all at once. Many homeowners choose to phase their aging-in-place modifications to manage costs and minimize disruption.
+### 4. How does the Arizona climate affect the way you build?
 
-1. **Phase 1 (Immediate Safety):** Focus on the bathroom. Install grab bars and a comfort-height toilet. Improve lighting in hallways and entryways.
-2. **Phase 2 (Accessibility):** Address the main entry to the home. Replace round doorknobs with lever handles.
-3. **Phase 3 (Major Modifications):** Convert a tub to a curbless shower. Widen doorways if mobility aids become a primary necessity. Modify kitchen cabinetry for better reach.
+The intense sun and monsoon rains in Southeast Arizona require a specific structural philosophy. Because we handle our own framing and roofing, we can ensure that every structure is engineered to withstand high UV exposure and heavy seasonal rainfall, using materials and techniques proven to last in the high desert.
 
-By planning these phases with a contractor, you can ensure that the work done today doesn't have to be undone tomorrow. For more information on preparing for a project, you might find our guide on [Home Remodeling in Sierra Vista: What to Know Before Starting Your Project](https://sucasabuildersinc.com/home-remodeling-sierra-vista/) helpful.
+### 5. Can Su Casa Builders, Inc. help with smaller projects, or only full custom homes?
 
-## The Importance of Choosing a Local Expert
+We handle a wide range of projects. While we are experts in custom home construction, our integrated model is perfect for residential additions, outdoor living spaces (like pergolas and screened porches), Pella window replacements, and light commercial structural modifications.
 
-Aging-in-place remodeling is a specialized field that requires a deep understanding of both structural engineering and human ergonomics. Since 2003, Su Casa Builders has maintained stable local crews who take pride in their work. We don't just build; we build for the long-term well-being of our neighbors.
-
-Choosing a contractor who is locally owned and operated means you have a partner who understands the specific building codes and environmental challenges of Cochise County. If you are unsure of where to start, our team can help you prioritize modifications based on your current needs and long-term goals. For tips on vetting a professional, read our article on [How to Choose the Right General Contractor in Sierra Vista, AZ](https://sucasabuildersinc.com/how-to-choose-general-contractor-sierra-vista-az/).
-
-## Frequently Asked Questions: Aging-in-Place Remodeling
-
-### How wide should doorways be for a wheelchair?
-
-For a wheelchair to pass through comfortably, a doorway should have a clear opening width of at least 32 inches, though 36 inches is often preferred to allow for hand clearance and easier turning. This usually requires installing a 34-inch or 36-inch door frame.
-
-### Can grab bars be added to any wall?
-
-Technically, they can be added to most walls, but they must be anchored into structural blocking or studs to be safe. Simply using drywall anchors is not sufficient and can lead to the bar pulling out of the wall during a fall. If your walls don't have blocking, a contractor will need to open the wall to install it or use specialized heavy-duty fasteners designed for stud-mounting.
-
-### Should I renovate or move as I get older?
-
-This depends on your goals and the current state of your home. If you love your neighborhood and your home is a single-story layout, renovating is often more cost-effective and less stressful than moving. Aging-in-place modifications allow you to keep your social ties and stay in a familiar environment. However, if a home requires extreme structural changes that exceed its value, moving might be considered.
-
-### Do aging-in-place modifications add home value?
-
-Many of these modifications, such as walk-in showers, improved lighting, and open layouts, are highly desirable for all age groups. While some specialized medical equipment might not add traditional "resale value," high-quality accessibility updates make the home appealing to a wider range of buyers, including the growing demographic of retirees moving to Sierra Vista.
-
-### What is the most important modification to start with?
-
-Most experts agree that the bathroom is the most critical area. Reducing the risk of slips and falls in the shower and improving toilet accessibility provides the most immediate impact on daily safety and independence.
-
-## Schedule Your Consultation with Su Casa Builders
-
-Making your home safer shouldn't be a source of stress. Whether you are planning for the future or need immediate modifications to accommodate a change in mobility, Su Casa Builders is here to help. Our team provides clear communication, transparent pricing, and the structural expertise needed to make your home a safe haven for years to come.
-
-**Ready to make your home more accessible? Contact Su Casa Builders today to schedule an in-home accessibility consultation in Sierra Vista or Hereford.**`,
+Looking for a contractor who can simplify project coordination and deliver dependable workmanship? Discover how Su Casa Builders can bring your construction project together. [Contact us today](https://sucasabuildersinc.com/#services).`,
   },
   {
     slug: 'how-to-choose-a-general-contractor-sierra-vista-az',
@@ -1048,5 +819,234 @@ Not automatically. Compare what each bid includes, the materials specified, the 
 The right contractor should make your project easier to understand, not harder. Verifying licensing and insurance, comparing detailed estimates, and asking how the work will be managed gives you clearer expectations before construction starts.
 
 If you're planning a construction or home improvement project, you can learn more about [Su Casa Builders Inc.](https://sucasabuildersinc.com/) and [the services Su Casa provides](https://sucasabuildersinc.com/#services). When you're ready to talk through your project's scope and priorities, [contact Su Casa Builders to request an estimate](https://sucasabuildersinc.com/#contact).`,
+  },
+  {
+    slug: 'room-addition-sierra-vista-planning-guide',
+    title: 'Planning a Room Addition in Sierra Vista: What to Know',
+    excerpt: `A room addition can give you more space without moving. Before building in Sierra Vista, you need to know what your lot allows, which permits apply, how the new space connects to your existing home, and how to build for Arizona's sun, monsoons, and temperature swings.`,
+    date: '2026-10-14',
+    category: 'Home Additions',
+    readTime: '9 min read',
+    body: `When a home starts to feel tight, a room addition is one way to gain space without leaving a neighborhood you already like. Planning a room [addition in Sierra Vista](https://sucasabuildersinc.com/#services) starts with three questions: what the new space needs to do, whether your lot and existing structure can support it, and which local requirements apply. Answering those early gives you a realistic picture of design options, cost factors, and timeline before any construction begins.
+
+This guide walks through the planning stages, the site and structural questions worth asking, and what to discuss with a contractor before you commit.
+
+## What Counts as a Room Addition?
+
+A room addition creates new square footage that becomes part of the home's living space. Common types include:
+
+- **Ground-level additions** that extend the home's footprint on a new foundation.
+- **Bump-outs**, which are smaller extensions that add a few feet to an existing room.
+- **Second-story additions**, built above part of the existing home. These require evaluating whether the current walls and foundation can carry the added weight.
+- **Enclosed living spaces** such as a sunroom built as part of the conditioned home rather than as an open patio cover.
+
+Each type connects to the house differently. That connection affects the foundation design, how the new roof ties into the old one, and how electrical, plumbing, and heating and cooling are extended.
+
+## Start With How You'll Use the Space
+
+Before anyone draws plans, define what the room needs to do. A home office, a guest bedroom, a family room, and a suite for an aging parent each come with different requirements.
+
+A bedroom, for example, typically needs an emergency escape opening, such as a properly sized window. A suite with its own bathroom means extending water supply and drain lines. A home office may need additional electrical circuits and outlets.
+
+It helps to separate must-haves from nice-to-haves. It also helps to think about how people will move between the old and new spaces. If the addition connects through what is now an exterior wall, that wall is often load-bearing. Creating an opening in it usually requires a properly sized header and may require engineering input.
+
+## Evaluate Your Lot and Existing Home
+
+A good idea on paper still has to fit the property. Early site questions include:
+
+- **Setbacks and lot coverage.** Local zoning rules limit how close new construction can sit to property lines and how much of the lot can be built on.
+- **HOA rules.** Many neighborhoods have design guidelines covering size, rooflines, and exterior materials.
+- **Utilities and easements.** Buried utility lines, sewer or septic components, and recorded easements can limit where an addition can go.
+- **Drainage.** During monsoon season, heavy rain moves quickly across a lot. An addition should not redirect runoff toward the home's foundation.
+- **Soil and foundation conditions.** Soil characteristics vary from site to site. Some projects may benefit from a soils evaluation before the foundation is designed.
+
+It is also important not to assume the existing foundation can carry new loads or connect directly to new work. How the new foundation ties into the old one depends on both structures and is usually addressed in the design and engineering stage.
+
+## Permits, Plans, and Inspections
+
+Room additions commonly require building permits, but the specific requirements depend on the jurisdiction and the scope of work. Properties inside Sierra Vista city limits fall under the [City of Sierra Vista](https://www.sierravistaaz.gov/), while properties in unincorporated areas fall under Cochise County. Confirm which authority covers your address before planning begins.
+
+A typical permitted addition moves through these steps:
+
+1. Preparing construction drawings, sometimes with engineered structural details.
+2. Submitting plans for review by the local building department.
+3. Receiving the permit and beginning construction.
+4. Passing inspections at key stages, which may include foundation, framing, electrical, plumbing, mechanical, insulation, and final.
+
+Plan review may result in requested changes, so build time for that into your schedule. Permits and inspections are there to confirm the work meets applicable codes, and they create a record of the work for future owners and insurers.
+
+## What Affects the Cost of a Room Addition?
+
+Room addition costs vary widely, and national averages may not reflect what a project costs in Sierra Vista. Instead of starting with a number, it helps to understand what drives the price:
+
+- **Size and type.** Second-story additions often involve more structural work than ground-level additions of similar size.
+- **Foundation and site work.** Excavation, grading, and drainage improvements add cost on sloped or difficult sites.
+- **Roof tie-in.** Matching an existing roofline can be straightforward or complex, depending on the design.
+- **Design and engineering.** Drawings, structural calculations, and any required reports.
+- **Utility extensions.** Your existing HVAC system or electrical panel may not have capacity for the new space and could need upgrades.
+- **Finishes.** Flooring, windows, doors, and fixtures vary significantly in price.
+- **Permit fees.** These depend on the jurisdiction and project value.
+- **Concealed conditions.** Opening the exterior wall at the tie-in can reveal issues that need attention before work continues.
+
+Setting aside a contingency for unexpected conditions is a practical way to protect the budget.
+
+## How Long Does a Room Addition Take?
+
+The timeline depends on the addition's size, design complexity, plan review time, material availability, weather, and the work needed to connect it to the existing home. It helps to think in phases: design and engineering, permitting, construction, and inspections. Each phase can affect the next. A delay in plan approval, for example, pushes back the construction start.
+
+Ask any contractor to explain which parts of the schedule they control and which depend on outside factors.
+
+## Building for Southern Arizona Conditions
+
+Local conditions are worth considering during design, not after:
+
+- **Sun and heat.** Window placement matters. West-facing glass can add significant afternoon heat gain. Insulation, roofing materials, and exterior finishes should suit strong UV exposure and wide temperature swings.
+- **Monsoon rain.** The joint where the new roof and wall meet old construction needs careful flashing. Gutters, roof slopes, and grading should move water away from both structures.
+- **Matching exteriors.** New stucco or paint may not match weathered existing surfaces exactly. Discuss expectations for color and texture early.
+
+## Questions to Ask Before Hiring a Contractor
+
+Before signing a contract, ask:
+
+- Is your contractor license active? You can verify Arizona contractor licenses through the [Arizona Registrar of Contractors](https://roc.az.gov/).
+- What insurance do you carry? Ask for general liability and workers' compensation documentation separately.
+- Who prepares the plans, handles engineering, and pulls permits?
+- How are change orders priced and approved?
+- What does the written scope include and exclude?
+
+## Frequently Asked Questions
+
+### Can a room addition be built on my existing foundation?
+
+Not automatically. Ground-level additions usually need their own foundation, and second-story additions depend on whether the existing foundation and walls can carry added loads. A structural evaluation is typically needed to answer this.
+
+### Do I need an engineer for a room addition?
+
+It depends on the design and local requirements. Additions involving new structural openings, second stories, or unusual site conditions are more likely to need engineered details.
+
+### Will a room addition increase my home's value?
+
+It may, but no addition guarantees a specific return. Value depends on the local market, the quality of the work, and how well the new space fits the home.
+
+## Plan Your Addition With Clear Information
+
+A successful room addition starts with clear goals, an honest look at the site, and realistic expectations about permits, cost factors, and scheduling. The more of these questions you answer early, the fewer surprises you face once construction begins.
+
+If you are considering a room addition in Sierra Vista, Su Casa Builders Inc. can walk through your goals, review your property, and explain what the project may involve. [Contact Su Casa Builders](https://sucasabuildersinc.com/#contact) to request an estimate or schedule a consultation.`,
+  },
+  {
+    slug: 'framing-stage-of-construction-guide',
+    title: 'What Happens During the Framing Stage of Construction?',
+    excerpt: `The framing stage is when a building's structural skeleton goes up. After the foundation is complete, crews build the floor system, walls, window and door openings, and the roof structure. Knowing what happens during this phase helps you ask better questions and catch layout issues while they're still easy to fix.`,
+    date: '2026-10-07',
+    category: 'Structural & Framing',
+    readTime: '8 min read',
+    image: '/assets/blog/framing-stage-header.webp',
+    body: `The framing stage of construction is when a building's structural skeleton goes up. After the foundation is complete, crews build the floor system (if the home has one above the slab), the walls, the openings for windows and doors, and the roof structure. Together, these parts carry the building's weight down to the foundation and give every later trade something to build on.
+
+For homeowners, framing is also the first stage where you can walk through the rooms and see the layout in three dimensions. Knowing what happens during this phase helps you ask better questions and catch layout issues while they are still easier to address.
+
+## What Is Framing in Construction?
+
+Framing is the structural framework of a building. In many homes it is built from dimensional lumber and engineered wood products, though steel framing and masonry walls are also used in some construction, including in Southern Arizona.
+
+A useful idea is the **load path**: weight from the roof travels down through rafters or trusses, into the walls, through the floor system, and into the foundation. Each framing member plays a role in that chain.
+
+| Term | What it does |
+|------|-------------|
+| Stud | Vertical member that forms the wall |
+| Bottom and top plates | Horizontal members at the base and top of a wall that tie studs together |
+| Header | Horizontal member over a window or door opening that carries load around the opening |
+| Joist | Horizontal member that supports a floor or ceiling |
+| Truss | Factory-built, engineered roof or floor component |
+| Rafter | Site-built sloped roof member |
+| Sheathing | Panels fastened over framing that form the base for exterior finishes and can contribute to bracing |
+
+## Where Framing Fits in the Construction Sequence
+
+Every project is different, but a typical sequence looks like this:
+
+1. Foundation, along with any plumbing or utility work installed below or within the slab.
+2. Framing of floors, walls, and roof structure.
+3. Roof covering, windows, and exterior doors to "dry in" the structure.
+4. Rough-in of electrical, plumbing, and mechanical systems inside the walls and ceilings.
+5. Inspections of framing and rough-in work.
+6. Insulation.
+7. Drywall, followed by interior and exterior finishes.
+
+Because insulation and drywall cover the framing, this stage is the last easy opportunity to see what is inside the walls.
+
+## What Happens During the Framing Stage
+
+### Floor framing
+
+Many homes in the region are built on concrete slabs, where the slab itself serves as the floor. Homes with raised floors or multiple stories need floor framing: joists or floor trusses topped with subflooring.
+
+### Wall framing
+
+Crews lay out wall locations from the plans and mark where studs, openings, and intersecting walls go. Bottom plates are anchored to the foundation as the design specifies. Walls are assembled, raised, braced, and connected at corners and intersections.
+
+Window and door openings get headers sized for the loads above them. Exterior walls are typically sheathed, which provides a base for weather barriers and finishes and, where designed for it, helps the walls resist racking from wind.
+
+### Roof framing
+
+Roofs are framed with either engineered trusses or site-built rafters. Trusses are designed for specific spans and loads and should not be cut or altered without guidance from the truss designer or an engineer. Rafters are cut and assembled on site according to the plans. Roof sheathing follows, preparing the structure for underlayment and roofing.
+
+### Blocking and backing
+
+Blocking is extra wood added between studs or joists. Some blocking is structural or required for fire safety. Other blocking provides solid backing for things you will want to mount later, such as cabinets, shelving, grab bars, handrails, or a wall-mounted TV. Planning these locations during framing is much simpler than opening finished walls later.
+
+## Why Framing Accuracy Matters Later
+
+Framing affects nearly every finish that follows. Walls that are straight, plumb, and square make drywall, cabinets, countertops, tile, and trim fit properly. Window and door rough openings need to match the units ordered, with room for shimming and flashing.
+
+Small framing errors often show up later as uneven drywall, gaps at trim, or doors that do not close cleanly. Correcting them during framing is usually simpler than correcting them after finishes are installed.
+
+## Framing Inspections
+
+In many jurisdictions, a framing inspection takes place after framing and rough-in work are complete but before insulation and drywall cover them. The inspector reviews the work for compliance with the approved plans and applicable codes. Depending on the project, that may include connections, headers, bracing, fire blocking, and fastening.
+
+Inspection requirements and timing vary by jurisdiction, so confirm them with the local building department. If an inspector requests corrections, they are made and re-inspected before the project moves forward.
+
+## Southern Arizona Considerations
+
+Local conditions can influence framing decisions and scheduling:
+
+- **Wind.** Strong gusts, especially during monsoon storms, make proper connections between roof, walls, and foundation important. The required hardware depends on the structural design and local code.
+- **Monsoon rain.** Framing may get wet before the home is dried in. Short-term wetting is common in construction. The concern is enclosing wood that has not had a chance to dry, which can contribute to moisture problems later.
+- **Termites.** Termite protection is worth discussing with your builder, since wood framing near the ground can be vulnerable.
+- **Heat.** High summer temperatures can affect crew schedules and how quickly materials are installed after delivery.
+
+## What Homeowners Can Check During Framing
+
+With your contractor's approval and on a scheduled walkthrough, it helps to:
+
+- Confirm room sizes and wall locations match the plans.
+- Check window and door locations, sizes, and swing directions.
+- Request blocking where you plan to mount cabinets, shelves, or fixtures.
+- Review outlet, switch, and lighting locations before electrical rough-in.
+- Photograph walls and ceilings before insulation for future reference.
+
+Construction sites have real hazards, so follow your contractor's safety guidance during any visit.
+
+## Frequently Asked Questions
+
+### How long does the framing stage take?
+
+It depends on the home's size and complexity, crew size, weather, material availability, and inspection scheduling. Ask your contractor for an estimate based on your specific plans.
+
+### Is wood or steel framing better?
+
+Neither is better for every project. Each has trade-offs in cost, availability, installation methods, thermal performance, and how easily trades can work with it.
+
+### Can I make changes during framing?
+
+Minor changes, such as moving a non-structural interior wall slightly, may be possible. Changes affecting structural members, openings in load-bearing walls, or trusses may require revised plans, engineering, and approval. Changes can also affect cost and schedule.
+
+## Understanding Framing Helps You Build With Confidence
+
+The framing stage sets the structure, layout, and accuracy that every later stage depends on. Knowing what happens and what to check helps you stay involved in the right decisions at the right time.
+
+If you are planning new construction or an addition in Sierra Vista, Su Casa Builders Inc. can explain how framing fits into your project and what to expect at each stage. [Contact Su Casa Builders](https://sucasabuildersinc.com/) to request an estimate or schedule a consultation.`,
   },
 ]
