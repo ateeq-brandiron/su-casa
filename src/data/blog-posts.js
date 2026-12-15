@@ -6,6 +6,7 @@ export const BLOG_POSTS = [
     date: '2026-12-15',
     category: 'Structural & Framing',
     readTime: '8 min read',
+    image: '/assets/blog/framing-stage-header.webp',
     body: `The framing stage of construction is when a building's structural skeleton goes up. After the foundation is complete, crews build the floor system (if the home has one above the slab), the walls, the openings for windows and doors, and the roof structure. Together, these parts carry the building's weight down to the foundation and give every later trade something to build on.
 
 For homeowners, framing is also the first stage where you can walk through the rooms and see the layout in three dimensions. Knowing what happens during this phase helps you ask better questions and catch layout issues while they are still easier to address.
