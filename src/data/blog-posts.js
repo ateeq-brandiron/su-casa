@@ -1,149 +1,5 @@
 export const BLOG_POSTS = [
   {
-    slug: 'custom-carpentry-sierra-vista-home',
-    title: 'Custom Carpentry to Upgrade Your Sierra Vista Home',
-    excerpt: `Discover how custom pergolas, covered patios, screened porches, and interior trim work can transform your Sierra Vista home—and what material choices, permit considerations, and contractor checks matter most in Cochise County's high-desert climate.`,
-    date: '2026-12-02',
-    category: 'Special Projects',
-    readTime: '11 min read',
-    image: '/assets/blog/custom-carpentry-header.webp',
-    body: `Custom carpentry upgrades for Sierra Vista homes usually fall into two groups: outdoor structures that make a yard usable in the sun, such as pergolas, covered patios, and screened porches, or elevate the interior of your home by expanding the layout or refreshing the trim, molding or building storage solutions. The right choice depends on how you plan to use the space, how much sun and rain protection you need, and how the new work will connect to your existing house.
-
-This guide from [Su Casa Builders Inc.](https://sucasabuildersinc.com/) walks through common carpentry upgrades, what each one involves, how local conditions affect material choices, and what to ask before you hire someone to build it.
-
-## What Is Custom Carpentry?
-
-Custom carpentry is woodwork designed and built for a specific space rather than assembled from a standard kit or bought as freestanding furniture. It generally includes two kinds of work:
-
-- **Rough carpentry**, or framing, which forms the structural skeleton of walls, roofs, and outdoor structures.
-- **Finish carpentry**, which covers the visible details, such as trim, molding, shelving, and built-ins.
-
-Many projects involve both. A covered patio, for example, needs properly sized and connected framing before any visible finishes go on.
-
-Prefabricated kits can work well for simple layouts on level ground. A custom design becomes more useful when the space is irregular, the structure attaches to the house, or the site has slope, drainage, or wind exposure that a standard kit was not designed around. Custom work also covers a wide range: AZPM, for instance, profiled a Sierra Vista woodworker whose [award-winning 33-foot spiral slide and staircase](https://www.azpm.org/s/96567-precision-carpentry-and-fun-combine-for-slides-in-sierra-vista/) shows how far precision carpentry can go.
-
-## Outdoor Carpentry Ideas for Shade and Comfort
-
-Sierra Vista sits at roughly 4,600 feet, so outdoor spaces get intense sunlight and UV exposure for much of the year. The summer monsoon adds heavy rain bursts and gusty winds. Outdoor structures need to handle both.
-
-### Pergolas and Arbors
-
-A pergola is an open framework of posts, beams, and rafters. It provides partial shade, not rain protection. How much shade it gives depends on the spacing and depth of the top members and how they are oriented to the sun's path across your yard.
-
-Homeowners often add shade cloth, louvers, or climbing plants to increase coverage. Keep in mind that adding fabric or panels changes how the structure catches wind, which can affect how posts and connections should be designed and anchored.
-
-Pergolas can be freestanding or attached to the house. An attached pergola needs a secure connection to the home's framing, and that connection has to be detailed so water does not get into the wall.
-
-### Covered Patios
-
-A covered patio has a solid roof, so it offers full shade and protection from rain. That added protection also adds complexity:
-
-- **Attachment:** Most attached patio covers connect to the house with a ledger board fastened to the existing framing. Flashing at that connection helps keep water out of the wall.
-- **Roof slope and drainage:** The roof needs enough pitch to shed water. Gutters and downspouts should direct runoff away from the foundation and walkways, which matters during monsoon downpours.
-- **Roofline tie-in:** Some designs connect to or extend the existing roof. Whether that works depends on the current roof structure, which may need to be evaluated first.
-- **Wind:** Solid roofs can experience uplift in strong winds, so post anchors and connections need to be suited to the design and site.
-
-Covered patios can be framed in wood with roofing to match the house, or built with metal roof panels. Metal panels are durable and can reflect heat depending on the finish, but they can be louder in rain and still need periodic checks of fasteners and seals.
-
-### Screened Porches
-
-A screened porch encloses a covered area with screen panels, keeping out insects while letting air move through. Because screens are stretched across framed openings, the framing needs to stay straight and square so screens stay tight over time. Screen material also degrades in strong UV, so plan for periodic replacement.
-
-### Comparing Common Outdoor Structures
-
-| Structure | Shade | Rain Protection | Main Planning Considerations |
-|---|---|---|---|
-| Pergola | Partial, depends on design | Minimal unless covered | Orientation, post anchoring, wind load if shade fabric is added |
-| Covered patio | Full | Yes | House attachment, flashing, roof pitch, drainage, wind uplift |
-| Screened porch | Full when roofed | Yes, from the roof | Square framing, screen durability, door placement |
-
-## Choosing Materials for High-Desert Sun and Monsoons
-
-No outdoor material is maintenance-free. Each option trades off cost, appearance, durability, and upkeep.
-
-- **Sun exposure:** UV breaks down the surface of wood over time, causing graying, checking, and fading. Exterior stains and paints slow this process but need to be reapplied periodically.
-- **Pressure-treated lumber:** Treated wood resists rot and insects. It is rated for different exposures, such as above-ground or ground contact, so the rating should match where the lumber is used. It can also shrink or twist as it dries.
-- **Naturally durable species:** The heartwood of species such as cedar and redwood resists decay, but it still weathers and needs finishing to hold its color.
-- **Fasteners and connectors:** Some treated lumber is corrosive to ordinary steel. Fastener and connector manufacturers specify compatible products, typically hot-dip galvanized or stainless steel, for use with treated wood.
-- **Moisture details:** Keeping wood off bare soil, using post bases that raise posts above concrete, and allowing water to drain away all help reduce moisture-related deterioration.
-
-The best material for a project depends on the design, the budget, the look you want, and how much maintenance you are willing to do.
-
-## Interior Carpentry: Trim, Molding, and Built-Ins
-
-Inside the home, finish carpentry adds detail and can make better use of space.
-
-### Trim, Crown Molding, and Wainscoting
-
-Upgrading baseboards, door and window casing, crown molding, or wainscoting can change the character of a room. A few practical points affect the result:
-
-- Walls and ceilings are rarely perfectly straight, so trim often needs scribing or coping to fit tightly.
-- Medium-density fiberboard (MDF) is stable and paints well, but it dents more easily than wood and can swell if it gets wet.
-- Wood shrinks in dry air. Letting trim acclimate to the home's conditions before installation can help reduce gaps at joints later.
-
-### Built-In Shelving and Storage
-
-Built-ins, such as bookshelves beside a fireplace, a mudroom bench, or a home office desk, are fitted to a specific wall and anchored to the framing. Planning usually involves locating studs and checking for outlets, switches, HVAC registers, or plumbing in the wall. Shelf length and material thickness also matter, since long, thin shelves can sag under weight over time.
-
-## Do Carpentry Projects Need Permits in Sierra Vista?
-
-It depends on the scope of work and where the property is located. Properties inside city limits fall under the City of Sierra Vista, while properties in unincorporated areas fall under Cochise County.
-
-Attached roofed structures, larger outdoor structures, and projects that add electrical work, such as ceiling fans or lighting, are more likely to require permits and inspections. Some small freestanding structures or interior trim work may not. Requirements change, so confirm with the local building authority before work begins. If your neighborhood has a homeowners association, check whether it requires design approval as well.
-
-## How to Choose a Carpentry Contractor
-
-A few checks can help you compare contractors before signing anything:
-
-1. **Verify licensing.** Look up the contractor with the Arizona Registrar of Contractors. The agency also publishes a [list of unlicensed contractor violators](https://roc.az.gov/unlicensed-violators-list).
-2. **Ask about insurance separately.** Licensing, bonding, general liability insurance, and workers' compensation are separate matters. Ask for current documentation.
-3. **Check reviews and complaint history.** The [Better Business Bureau's directory of Sierra Vista general contractors](https://www.bbb.org/us/az/sierra-vista/category/general-contractor) is one place to start.
-4. **Look at local industry ties.** Regional groups such as the [Southeastern Arizona Contractors Association](https://www.saca-az.org/page-1861116) can help you learn about contractors working in the area.
-5. **Get the scope in writing.** Confirm materials, who handles permits, how hidden conditions will be addressed, and any warranty terms.
-
-## What Affects the Cost and Timeline?
-
-Carpentry project costs vary widely, so any estimate should be based on your specific project. Common factors include:
-
-- Size and design complexity
-- Material type and grade
-- Footings or foundation work for posts
-- How the structure attaches to the house or roof
-- Permits, plan review, and inspections
-- Added electrical work
-- Site access and existing conditions
-
-Timelines depend on design decisions, permit review, material availability, and weather. Monsoon storms, for example, can pause exterior work.
-
-## Frequently Asked Questions
-
-### How long does a custom pergola project take?
-
-It depends on the design, materials, permit requirements, and weather. For many projects, design, approvals, and material ordering take longer than on-site construction. A contractor can give a more specific estimate once the design is set.
-
-### Do I need a permit for a covered patio in Sierra Vista?
-
-Often, yes, especially for attached roofed structures, but it depends on the size, design, and whether the property is under City of Sierra Vista or Cochise County jurisdiction. Confirm requirements with the building department and agree in writing on who will obtain any permits.
-
-### What wood holds up best in the Arizona sun?
-
-There is no single best choice. Pressure-treated lumber rated for the exposure, and naturally decay-resistant species such as cedar and redwood heartwood, are common options. Any exterior wood needs a protective finish and periodic maintenance to manage UV exposure.
-
-### Can new carpentry match my home's existing style?
-
-New work can usually be designed to complement your home's architecture, colors, and materials. An exact match may depend on whether the original materials are still available and how much existing finishes have faded.
-
-### What is the difference between a general contractor and a carpentry subcontractor?
-
-A general contractor manages a whole project and coordinates multiple trades. A subcontractor typically performs one specialized part of the work, such as framing or finish carpentry, often under a general contractor.
-
-## Planning Your Carpentry Upgrade
-
-The most successful carpentry projects start with clear priorities: how you want to use the space, how much protection you need from sun and rain, and how the new work will fit your house. Thinking through materials, permits, and maintenance early helps avoid surprises once construction begins.
-
-If you are considering a carpentry project in Sierra Vista, you can [review the services Su Casa Builders offers](https://sucasabuildersinc.com/#services) or [contact Su Casa to request an estimate](https://sucasabuildersinc.com/#contact) and talk through your plans.`,
-  },
-  {
     slug: 'aging-in-place-remodeling-sierra-vista',
     title: 'Aging-in-Place Remodeling Sierra Vista: Safety & Access',
     excerpt: `Staying in your home as you age requires strategic modifications — from curbless showers and grab bars to wider doorways and better lighting. Su Casa Builders has served Sierra Vista and Cochise County since 2003, delivering the structural expertise to make your home safe and accessible for the long term.`,
@@ -819,6 +675,150 @@ Not automatically. Compare what each bid includes, the materials specified, the 
 The right contractor should make your project easier to understand, not harder. Verifying licensing and insurance, comparing detailed estimates, and asking how the work will be managed gives you clearer expectations before construction starts.
 
 If you're planning a construction or home improvement project, you can learn more about [Su Casa Builders Inc.](https://sucasabuildersinc.com/) and [the services Su Casa provides](https://sucasabuildersinc.com/#services). When you're ready to talk through your project's scope and priorities, [contact Su Casa Builders to request an estimate](https://sucasabuildersinc.com/#contact).`,
+  },
+  {
+    slug: 'custom-carpentry-sierra-vista-home',
+    title: 'Custom Carpentry to Upgrade Your Sierra Vista Home',
+    excerpt: `Discover how custom pergolas, covered patios, screened porches, and interior trim work can transform your Sierra Vista home—and what material choices, permit considerations, and contractor checks matter most in Cochise County's high-desert climate.`,
+    date: '2026-10-21',
+    category: 'Special Projects',
+    readTime: '11 min read',
+    image: '/assets/blog/custom-carpentry-header.webp',
+    body: `Custom carpentry upgrades for Sierra Vista homes usually fall into two groups: outdoor structures that make a yard usable in the sun, such as pergolas, covered patios, and screened porches, or elevate the interior of your home by expanding the layout or refreshing the trim, molding or building storage solutions. The right choice depends on how you plan to use the space, how much sun and rain protection you need, and how the new work will connect to your existing house.
+
+This guide from [Su Casa Builders Inc.](https://sucasabuildersinc.com/) walks through common carpentry upgrades, what each one involves, how local conditions affect material choices, and what to ask before you hire someone to build it.
+
+## What Is Custom Carpentry?
+
+Custom carpentry is woodwork designed and built for a specific space rather than assembled from a standard kit or bought as freestanding furniture. It generally includes two kinds of work:
+
+- **Rough carpentry**, or framing, which forms the structural skeleton of walls, roofs, and outdoor structures.
+- **Finish carpentry**, which covers the visible details, such as trim, molding, shelving, and built-ins.
+
+Many projects involve both. A covered patio, for example, needs properly sized and connected framing before any visible finishes go on.
+
+Prefabricated kits can work well for simple layouts on level ground. A custom design becomes more useful when the space is irregular, the structure attaches to the house, or the site has slope, drainage, or wind exposure that a standard kit was not designed around. Custom work also covers a wide range: AZPM, for instance, profiled a Sierra Vista woodworker whose [award-winning 33-foot spiral slide and staircase](https://www.azpm.org/s/96567-precision-carpentry-and-fun-combine-for-slides-in-sierra-vista/) shows how far precision carpentry can go.
+
+## Outdoor Carpentry Ideas for Shade and Comfort
+
+Sierra Vista sits at roughly 4,600 feet, so outdoor spaces get intense sunlight and UV exposure for much of the year. The summer monsoon adds heavy rain bursts and gusty winds. Outdoor structures need to handle both.
+
+### Pergolas and Arbors
+
+A pergola is an open framework of posts, beams, and rafters. It provides partial shade, not rain protection. How much shade it gives depends on the spacing and depth of the top members and how they are oriented to the sun's path across your yard.
+
+Homeowners often add shade cloth, louvers, or climbing plants to increase coverage. Keep in mind that adding fabric or panels changes how the structure catches wind, which can affect how posts and connections should be designed and anchored.
+
+Pergolas can be freestanding or attached to the house. An attached pergola needs a secure connection to the home's framing, and that connection has to be detailed so water does not get into the wall.
+
+### Covered Patios
+
+A covered patio has a solid roof, so it offers full shade and protection from rain. That added protection also adds complexity:
+
+- **Attachment:** Most attached patio covers connect to the house with a ledger board fastened to the existing framing. Flashing at that connection helps keep water out of the wall.
+- **Roof slope and drainage:** The roof needs enough pitch to shed water. Gutters and downspouts should direct runoff away from the foundation and walkways, which matters during monsoon downpours.
+- **Roofline tie-in:** Some designs connect to or extend the existing roof. Whether that works depends on the current roof structure, which may need to be evaluated first.
+- **Wind:** Solid roofs can experience uplift in strong winds, so post anchors and connections need to be suited to the design and site.
+
+Covered patios can be framed in wood with roofing to match the house, or built with metal roof panels. Metal panels are durable and can reflect heat depending on the finish, but they can be louder in rain and still need periodic checks of fasteners and seals.
+
+### Screened Porches
+
+A screened porch encloses a covered area with screen panels, keeping out insects while letting air move through. Because screens are stretched across framed openings, the framing needs to stay straight and square so screens stay tight over time. Screen material also degrades in strong UV, so plan for periodic replacement.
+
+### Comparing Common Outdoor Structures
+
+| Structure | Shade | Rain Protection | Main Planning Considerations |
+|---|---|---|---|
+| Pergola | Partial, depends on design | Minimal unless covered | Orientation, post anchoring, wind load if shade fabric is added |
+| Covered patio | Full | Yes | House attachment, flashing, roof pitch, drainage, wind uplift |
+| Screened porch | Full when roofed | Yes, from the roof | Square framing, screen durability, door placement |
+
+## Choosing Materials for High-Desert Sun and Monsoons
+
+No outdoor material is maintenance-free. Each option trades off cost, appearance, durability, and upkeep.
+
+- **Sun exposure:** UV breaks down the surface of wood over time, causing graying, checking, and fading. Exterior stains and paints slow this process but need to be reapplied periodically.
+- **Pressure-treated lumber:** Treated wood resists rot and insects. It is rated for different exposures, such as above-ground or ground contact, so the rating should match where the lumber is used. It can also shrink or twist as it dries.
+- **Naturally durable species:** The heartwood of species such as cedar and redwood resists decay, but it still weathers and needs finishing to hold its color.
+- **Fasteners and connectors:** Some treated lumber is corrosive to ordinary steel. Fastener and connector manufacturers specify compatible products, typically hot-dip galvanized or stainless steel, for use with treated wood.
+- **Moisture details:** Keeping wood off bare soil, using post bases that raise posts above concrete, and allowing water to drain away all help reduce moisture-related deterioration.
+
+The best material for a project depends on the design, the budget, the look you want, and how much maintenance you are willing to do.
+
+## Interior Carpentry: Trim, Molding, and Built-Ins
+
+Inside the home, finish carpentry adds detail and can make better use of space.
+
+### Trim, Crown Molding, and Wainscoting
+
+Upgrading baseboards, door and window casing, crown molding, or wainscoting can change the character of a room. A few practical points affect the result:
+
+- Walls and ceilings are rarely perfectly straight, so trim often needs scribing or coping to fit tightly.
+- Medium-density fiberboard (MDF) is stable and paints well, but it dents more easily than wood and can swell if it gets wet.
+- Wood shrinks in dry air. Letting trim acclimate to the home's conditions before installation can help reduce gaps at joints later.
+
+### Built-In Shelving and Storage
+
+Built-ins, such as bookshelves beside a fireplace, a mudroom bench, or a home office desk, are fitted to a specific wall and anchored to the framing. Planning usually involves locating studs and checking for outlets, switches, HVAC registers, or plumbing in the wall. Shelf length and material thickness also matter, since long, thin shelves can sag under weight over time.
+
+## Do Carpentry Projects Need Permits in Sierra Vista?
+
+It depends on the scope of work and where the property is located. Properties inside city limits fall under the City of Sierra Vista, while properties in unincorporated areas fall under Cochise County.
+
+Attached roofed structures, larger outdoor structures, and projects that add electrical work, such as ceiling fans or lighting, are more likely to require permits and inspections. Some small freestanding structures or interior trim work may not. Requirements change, so confirm with the local building authority before work begins. If your neighborhood has a homeowners association, check whether it requires design approval as well.
+
+## How to Choose a Carpentry Contractor
+
+A few checks can help you compare contractors before signing anything:
+
+1. **Verify licensing.** Look up the contractor with the Arizona Registrar of Contractors. The agency also publishes a [list of unlicensed contractor violators](https://roc.az.gov/unlicensed-violators-list).
+2. **Ask about insurance separately.** Licensing, bonding, general liability insurance, and workers' compensation are separate matters. Ask for current documentation.
+3. **Check reviews and complaint history.** The [Better Business Bureau's directory of Sierra Vista general contractors](https://www.bbb.org/us/az/sierra-vista/category/general-contractor) is one place to start.
+4. **Look at local industry ties.** Regional groups such as the [Southeastern Arizona Contractors Association](https://www.saca-az.org/page-1861116) can help you learn about contractors working in the area.
+5. **Get the scope in writing.** Confirm materials, who handles permits, how hidden conditions will be addressed, and any warranty terms.
+
+## What Affects the Cost and Timeline?
+
+Carpentry project costs vary widely, so any estimate should be based on your specific project. Common factors include:
+
+- Size and design complexity
+- Material type and grade
+- Footings or foundation work for posts
+- How the structure attaches to the house or roof
+- Permits, plan review, and inspections
+- Added electrical work
+- Site access and existing conditions
+
+Timelines depend on design decisions, permit review, material availability, and weather. Monsoon storms, for example, can pause exterior work.
+
+## Frequently Asked Questions
+
+### How long does a custom pergola project take?
+
+It depends on the design, materials, permit requirements, and weather. For many projects, design, approvals, and material ordering take longer than on-site construction. A contractor can give a more specific estimate once the design is set.
+
+### Do I need a permit for a covered patio in Sierra Vista?
+
+Often, yes, especially for attached roofed structures, but it depends on the size, design, and whether the property is under City of Sierra Vista or Cochise County jurisdiction. Confirm requirements with the building department and agree in writing on who will obtain any permits.
+
+### What wood holds up best in the Arizona sun?
+
+There is no single best choice. Pressure-treated lumber rated for the exposure, and naturally decay-resistant species such as cedar and redwood heartwood, are common options. Any exterior wood needs a protective finish and periodic maintenance to manage UV exposure.
+
+### Can new carpentry match my home's existing style?
+
+New work can usually be designed to complement your home's architecture, colors, and materials. An exact match may depend on whether the original materials are still available and how much existing finishes have faded.
+
+### What is the difference between a general contractor and a carpentry subcontractor?
+
+A general contractor manages a whole project and coordinates multiple trades. A subcontractor typically performs one specialized part of the work, such as framing or finish carpentry, often under a general contractor.
+
+## Planning Your Carpentry Upgrade
+
+The most successful carpentry projects start with clear priorities: how you want to use the space, how much protection you need from sun and rain, and how the new work will fit your house. Thinking through materials, permits, and maintenance early helps avoid surprises once construction begins.
+
+If you are considering a carpentry project in Sierra Vista, you can [review the services Su Casa Builders offers](https://sucasabuildersinc.com/#services) or [contact Su Casa to request an estimate](https://sucasabuildersinc.com/#contact) and talk through your plans.`,
   },
   {
     slug: 'room-addition-sierra-vista-planning-guide',
