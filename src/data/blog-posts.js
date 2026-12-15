@@ -1,5 +1,119 @@
 export const BLOG_POSTS = [
   {
+    slug: 'room-addition-sierra-vista-planning-guide',
+    title: 'Planning a Room Addition in Sierra Vista: What to Know',
+    excerpt: `A room addition can give you more space without moving. Before building in Sierra Vista, you need to know what your lot allows, which permits apply, how the new space connects to your existing home, and how to build for Arizona's sun, monsoons, and temperature swings.`,
+    date: '2026-12-15',
+    category: 'Home Additions',
+    readTime: '9 min read',
+    body: `When a home starts to feel tight, a room addition is one way to gain space without leaving a neighborhood you already like. Planning a room [addition in Sierra Vista](https://sucasabuildersinc.com/#services) starts with three questions: what the new space needs to do, whether your lot and existing structure can support it, and which local requirements apply. Answering those early gives you a realistic picture of design options, cost factors, and timeline before any construction begins.
+
+This guide walks through the planning stages, the site and structural questions worth asking, and what to discuss with a contractor before you commit.
+
+## What Counts as a Room Addition?
+
+A room addition creates new square footage that becomes part of the home's living space. Common types include:
+
+- **Ground-level additions** that extend the home's footprint on a new foundation.
+- **Bump-outs**, which are smaller extensions that add a few feet to an existing room.
+- **Second-story additions**, built above part of the existing home. These require evaluating whether the current walls and foundation can carry the added weight.
+- **Enclosed living spaces** such as a sunroom built as part of the conditioned home rather than as an open patio cover.
+
+Each type connects to the house differently. That connection affects the foundation design, how the new roof ties into the old one, and how electrical, plumbing, and heating and cooling are extended.
+
+## Start With How You'll Use the Space
+
+Before anyone draws plans, define what the room needs to do. A home office, a guest bedroom, a family room, and a suite for an aging parent each come with different requirements.
+
+A bedroom, for example, typically needs an emergency escape opening, such as a properly sized window. A suite with its own bathroom means extending water supply and drain lines. A home office may need additional electrical circuits and outlets.
+
+It helps to separate must-haves from nice-to-haves. It also helps to think about how people will move between the old and new spaces. If the addition connects through what is now an exterior wall, that wall is often load-bearing. Creating an opening in it usually requires a properly sized header and may require engineering input.
+
+## Evaluate Your Lot and Existing Home
+
+A good idea on paper still has to fit the property. Early site questions include:
+
+- **Setbacks and lot coverage.** Local zoning rules limit how close new construction can sit to property lines and how much of the lot can be built on.
+- **HOA rules.** Many neighborhoods have design guidelines covering size, rooflines, and exterior materials.
+- **Utilities and easements.** Buried utility lines, sewer or septic components, and recorded easements can limit where an addition can go.
+- **Drainage.** During monsoon season, heavy rain moves quickly across a lot. An addition should not redirect runoff toward the home's foundation.
+- **Soil and foundation conditions.** Soil characteristics vary from site to site. Some projects may benefit from a soils evaluation before the foundation is designed.
+
+It is also important not to assume the existing foundation can carry new loads or connect directly to new work. How the new foundation ties into the old one depends on both structures and is usually addressed in the design and engineering stage.
+
+## Permits, Plans, and Inspections
+
+Room additions commonly require building permits, but the specific requirements depend on the jurisdiction and the scope of work. Properties inside Sierra Vista city limits fall under the [City of Sierra Vista](https://www.sierravistaaz.gov/), while properties in unincorporated areas fall under Cochise County. Confirm which authority covers your address before planning begins.
+
+A typical permitted addition moves through these steps:
+
+1. Preparing construction drawings, sometimes with engineered structural details.
+2. Submitting plans for review by the local building department.
+3. Receiving the permit and beginning construction.
+4. Passing inspections at key stages, which may include foundation, framing, electrical, plumbing, mechanical, insulation, and final.
+
+Plan review may result in requested changes, so build time for that into your schedule. Permits and inspections are there to confirm the work meets applicable codes, and they create a record of the work for future owners and insurers.
+
+## What Affects the Cost of a Room Addition?
+
+Room addition costs vary widely, and national averages may not reflect what a project costs in Sierra Vista. Instead of starting with a number, it helps to understand what drives the price:
+
+- **Size and type.** Second-story additions often involve more structural work than ground-level additions of similar size.
+- **Foundation and site work.** Excavation, grading, and drainage improvements add cost on sloped or difficult sites.
+- **Roof tie-in.** Matching an existing roofline can be straightforward or complex, depending on the design.
+- **Design and engineering.** Drawings, structural calculations, and any required reports.
+- **Utility extensions.** Your existing HVAC system or electrical panel may not have capacity for the new space and could need upgrades.
+- **Finishes.** Flooring, windows, doors, and fixtures vary significantly in price.
+- **Permit fees.** These depend on the jurisdiction and project value.
+- **Concealed conditions.** Opening the exterior wall at the tie-in can reveal issues that need attention before work continues.
+
+Setting aside a contingency for unexpected conditions is a practical way to protect the budget.
+
+## How Long Does a Room Addition Take?
+
+The timeline depends on the addition's size, design complexity, plan review time, material availability, weather, and the work needed to connect it to the existing home. It helps to think in phases: design and engineering, permitting, construction, and inspections. Each phase can affect the next. A delay in plan approval, for example, pushes back the construction start.
+
+Ask any contractor to explain which parts of the schedule they control and which depend on outside factors.
+
+## Building for Southern Arizona Conditions
+
+Local conditions are worth considering during design, not after:
+
+- **Sun and heat.** Window placement matters. West-facing glass can add significant afternoon heat gain. Insulation, roofing materials, and exterior finishes should suit strong UV exposure and wide temperature swings.
+- **Monsoon rain.** The joint where the new roof and wall meet old construction needs careful flashing. Gutters, roof slopes, and grading should move water away from both structures.
+- **Matching exteriors.** New stucco or paint may not match weathered existing surfaces exactly. Discuss expectations for color and texture early.
+
+## Questions to Ask Before Hiring a Contractor
+
+Before signing a contract, ask:
+
+- Is your contractor license active? You can verify Arizona contractor licenses through the [Arizona Registrar of Contractors](https://roc.az.gov/).
+- What insurance do you carry? Ask for general liability and workers' compensation documentation separately.
+- Who prepares the plans, handles engineering, and pulls permits?
+- How are change orders priced and approved?
+- What does the written scope include and exclude?
+
+## Frequently Asked Questions
+
+### Can a room addition be built on my existing foundation?
+
+Not automatically. Ground-level additions usually need their own foundation, and second-story additions depend on whether the existing foundation and walls can carry added loads. A structural evaluation is typically needed to answer this.
+
+### Do I need an engineer for a room addition?
+
+It depends on the design and local requirements. Additions involving new structural openings, second stories, or unusual site conditions are more likely to need engineered details.
+
+### Will a room addition increase my home's value?
+
+It may, but no addition guarantees a specific return. Value depends on the local market, the quality of the work, and how well the new space fits the home.
+
+## Plan Your Addition With Clear Information
+
+A successful room addition starts with clear goals, an honest look at the site, and realistic expectations about permits, cost factors, and scheduling. The more of these questions you answer early, the fewer surprises you face once construction begins.
+
+If you are considering a room addition in Sierra Vista, Su Casa Builders Inc. can walk through your goals, review your property, and explain what the project may involve. [Contact Su Casa Builders](https://sucasabuildersinc.com/#contact) to request an estimate or schedule a consultation.`,
+  },
+  {
     slug: 'custom-carpentry-sierra-vista-home',
     title: 'Custom Carpentry to Upgrade Your Sierra Vista Home',
     excerpt: `Discover how custom pergolas, covered patios, screened porches, and interior trim work can transform your Sierra Vista home—and what material choices, permit considerations, and contractor checks matter most in Cochise County's high-desert climate.`,
