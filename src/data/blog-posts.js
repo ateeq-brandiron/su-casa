@@ -6,6 +6,7 @@ export const BLOG_POSTS = [
     date: '2026-12-02',
     category: 'Special Projects',
     readTime: '11 min read',
+    image: '/assets/blog/custom-carpentry-header.webp',
     body: `Custom carpentry upgrades for Sierra Vista homes usually fall into two groups: outdoor structures that make a yard usable in the sun, such as pergolas, covered patios, and screened porches, or elevate the interior of your home by expanding the layout or refreshing the trim, molding or building storage solutions. The right choice depends on how you plan to use the space, how much sun and rain protection you need, and how the new work will connect to your existing house.
 
 This guide from [Su Casa Builders Inc.](https://sucasabuildersinc.com/) walks through common carpentry upgrades, what each one involves, how local conditions affect material choices, and what to ask before you hire someone to build it.
