@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from 'react'
-import heroImg from '../assets/images/hero/hero-bg.png'
+import heroImg from '../assets/images/hero/hero-bg.jpg'
 import patternImg from '../assets/images/hero/pattern-hero.png'
 import infoBg from '../assets/images/hero/hero-info-abstract.png'
 import heroVideo from '../assets/images/hero/hero-video.mp4'
