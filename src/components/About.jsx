@@ -1,8 +1,8 @@
 import { useState } from 'react'
 import SectionLabel from './SectionLabel'
 import imageBoxHover from '../assets/images/about/about-top-hover.png'
-import imageBox2 from '../assets/images/about/about-bottom.png'
-import imageBox2Hover from '../assets/images/about/about-bottom-hover.png'
+import imageBox2 from '../assets/images/about/about-1.jpg'
+import imageBox2Hover from '../assets/images/about/about-2.webp'
 
 function SwapImage({ src, hoverSrc }) {
   const [hovered, setHovered] = useState(false)
