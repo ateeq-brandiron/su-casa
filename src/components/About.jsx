@@ -1,7 +1,8 @@
 import { useState } from 'react'
 import SectionLabel from './SectionLabel'
-import imageBox1 from '../assets/images/about/about-1.jpg'
-import imageBox2 from '../assets/images/about/about-2.webp'
+import imageBoxHover from '../assets/images/about/about-top-hover.png'
+import imageBox2 from '../assets/images/about/about-bottom.png'
+import imageBox2Hover from '../assets/images/about/about-bottom-hover.png'
 
 function SwapImage({ src, hoverSrc }) {
   const [hovered, setHovered] = useState(false)
@@ -24,9 +25,9 @@ export default function About() {
         {/* Two stacked images — fills left column */}
         <div style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 20 }}>
           <div style={{ width: '100%', height: 275, overflow: 'hidden' }}>
-            <img src={imageBox1} alt="" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50%' }} />
+            <img src={imageBoxHover} alt="" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50%' }} />
           </div>
-          <SwapImage src={imageBox2} hoverSrc={imageBox2} />
+          <SwapImage src={imageBox2} hoverSrc={imageBox2Hover} />
         </div>
 
         {/* Text */}
