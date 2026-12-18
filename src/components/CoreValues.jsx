@@ -26,7 +26,7 @@ function CoreImage() {
     <div
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
-      style={{ flex: '0 0 480px', alignSelf: 'stretch', overflow: 'hidden', position: 'relative', border: '1px solid #D1D5DB' }}
+      style={{ flex: 1, alignSelf: 'stretch', overflow: 'hidden', position: 'relative', border: '1px solid #D1D5DB' }}
     >
       <img src={frame2} alt="" style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50%', opacity: hovered ? 0 : 1, transition: 'opacity 0.5s ease' }} />
       <img src={frame2Hover} alt="" aria-hidden="true" style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50%', opacity: hovered ? 1 : 0, transition: 'opacity 0.5s ease' }} />
