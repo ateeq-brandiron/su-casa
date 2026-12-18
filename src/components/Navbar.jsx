@@ -70,13 +70,13 @@ export default function Navbar() {
       transition: 'box-shadow 0.3s',
     }}>
       <div style={{ maxWidth: 1440, margin: '0 auto', padding: '0 75px', height: 100, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-        {/* Logo */}
-        <a href="#" onClick={(e) => handleNav(e, 'home')} style={{ textDecoration: 'none', display: 'flex', alignItems: 'center' }}>
-          <img src={logoSrc} alt="Su Casa Builders" style={{ height: 38, width: 'auto' }} />
-        </a>
-
-        {/* Tagline */}
-        <p className="hidden-mobile" style={{ fontFamily: 'Manrope, sans-serif', fontSize: '0.95rem', fontWeight: 500, color: '#245079', margin: 0, letterSpacing: '0.01em', whiteSpace: 'nowrap' }}>We've got Quality Nailed.</p>
+        {/* Logo + Tagline */}
+        <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
+          <a href="#" onClick={(e) => handleNav(e, 'home')} style={{ textDecoration: 'none', display: 'flex', alignItems: 'center' }}>
+            <img src={logoSrc} alt="Su Casa Builders" style={{ height: 38, width: 'auto' }} />
+          </a>
+          <p className="hidden-mobile" style={{ fontFamily: 'DM Sans, sans-serif', fontSize: '0.9rem', fontWeight: 400, fontStyle: 'italic', color: '#245079', margin: 0, whiteSpace: 'nowrap' }}>We've got Quality Nailed.</p>
+        </div>
 
         {/* Desktop links */}
         <div style={{ display: 'flex', gap: '2.25rem', alignItems: 'center' }} className="hidden-mobile">
