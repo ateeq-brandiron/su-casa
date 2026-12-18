@@ -4,7 +4,7 @@ import { SERVICES } from '../data/services'
 import frame1 from '../assets/images/services/general-contracting-card.png'
 import frame1c from '../assets/images/services/special-projects-card.png'
 import service1 from '../assets/images/services/general-contracting-1.2.webp'
-import service2 from '../assets/images/services/subcontracting-hover.jpg'
+import service2 from '../assets/images/services/subcontracting.jpg'
 import service3 from '../assets/images/services/special-projects-hover.jpg'
 import patternImg from '../assets/images/services/pattern-services.png'
 
