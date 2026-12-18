@@ -1,8 +1,8 @@
 import { useState } from 'react'
 import SectionLabel from './SectionLabel'
 import { VALUES } from '../data/core-values'
-import frame2 from '../assets/images/core-values/core-values-default.webp'
-import frame2Hover from '../assets/images/core-values/core-values-hover.webp'
+import frame2 from '../assets/images/core-values/core-values-1.2.webp'
+import frame2Hover from '../assets/images/core-values/core-values-2.2.jpg'
 
 function ValueCard({ v }) {
   return (
