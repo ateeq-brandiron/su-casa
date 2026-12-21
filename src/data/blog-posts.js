@@ -6,7 +6,7 @@ export const BLOG_POSTS = [
     date: '2026-11-15',
     category: 'Outdoor Living',
     readTime: '9 min read',
-    image: '/assets/blog/blog-header.png',
+    image: '/assets/blog/monsoon-pergolas-header.webp',
     body: `For homeowners in Sierra Vista and Hereford, the outdoor living space is an extension of the home. However, the Southeast Arizona climate presents a unique set of challenges that standard "big box" pergola kits are often unequipped to handle. While shade is the primary driver for many backyard projects, the reality of living in Cochise County means your structure must be engineered for two extremes: the relentless, high-altitude UV rays of the summer and the violent, wind-heavy moisture of the monsoon season.
 
 At Su Casa Builders Inc, we approach custom pergola construction in Sierra Vista, AZ, through the lens of a general contractor. This means we don't just look at how the wood looks against your siding; we look at how the structure interacts with local wind loads, soil conditions, and drainage requirements. Engineering a pergola for "real" protection requires a shift in philosophy from purely decorative to structurally defensive.
