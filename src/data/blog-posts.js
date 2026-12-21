@@ -31,6 +31,13 @@ While pergolas are traditionally open-topped, many Cochise County residents opt 
 
 The foundation of a monsoon-resistant pergola is the material from which it is built. As a builder with over 20 years of local experience, Su Casa Builders, Inc. emphasizes materials that can withstand the specific chemistry of the Arizona environment.
 
+| Material Type | Pros for Arizona Climate | Engineering Considerations |
+|---|---|---|
+| Heavy Timber (Cedar/Redwood) | Natural resistance to decay; structural weight helps with wind stability. | Requires high-quality UV-rated sealants and regular maintenance. |
+| Powder-Coated Steel | Exceptional wind resistance; will not warp or rot. | Must be properly treated to prevent rust during humid monsoon weeks. |
+| Engineered Wood/Glulams | Higher strength-to-weight ratio than standard lumber. | Best for long spans where fewer posts are desired. |
+| Aluminum | Lightweight and rust-proof. | Requires specialized anchoring to prevent wind displacement. |
+
 When we discuss custom pergola construction in Sierra Vista, AZ, we often lean toward heavier wood members or reinforced metal structures. The mass of the material itself acts as a first line of defense against wind-induced vibration and movement.
 
 ## Structural Support and The "Ground-Up" Philosophy
@@ -711,14 +718,15 @@ Some homeowners prefer a company where the owner stays directly involved in each
 
 The lowest total is not always the best value, and the highest is not always the most thorough. Estimates are only comparable when they describe the same scope of work. A clear estimate typically spells out the following.
 
-| What to look for | Why it matters
-| Scope of work | Defines what is and isn't included, so you can compare bids accurately
-| Materials and specifications | The type and grade of key materials affect cost, performance, and maintenance
-| Allowances | Placeholder amounts for items not yet selected, such as fixtures or finishes, which can change the final cost
-| Permits and fees | Shows whether permit costs are included or billed separately
-| Exclusions | Lists work the contractor is not including, such as electrical upgrades or site work
-| Payment schedule | Explains when payments are due and which milestones they are tied to
-| Change order process | Describes how changes to the scope are priced and approved
+| What to look for | Why it matters |
+|---|---|
+| Scope of work | Defines what is and isn't included, so you can compare bids accurately |
+| Materials and specifications | The type and grade of key materials affect cost, performance, and maintenance |
+| Allowances | Placeholder amounts for items not yet selected, such as fixtures or finishes, which can change the final cost |
+| Permits and fees | Shows whether permit costs are included or billed separately |
+| Exclusions | Lists work the contractor is not including, such as electrical upgrades or site work |
+| Payment schedule | Explains when payments are due and which milestones they are tied to |
+| Change order process | Describes how changes to the scope are priced and approved |
 
 Be cautious of an estimate that is much lower than the others without a clear explanation. The gap may reflect a smaller scope, different materials, or items that were left out.
 
@@ -728,12 +736,13 @@ Sierra Vista's climate places specific demands on exterior materials and buildin
 
 You don't need to be an expert in these details, but a good contractor should be able to explain how they apply to your project. Useful questions include:
 
-| Condition | Question to ask
-| Sun and UV exposure | Which exterior paints, coatings, or materials do you recommend for sun-exposed surfaces, and what maintenance will they need?
-| Monsoon rain | How will roof penetrations, flashing, and the connection between new and existing construction be detailed to manage water?
-| Wind | How will outdoor structures such as patio covers or pergolas be designed and attached for wind? Will engineering be needed?
-| Drainage | How will grading and drainage around new construction direct water away from the foundation?
-| Heat and energy use | How will insulation, windows, and air sealing be handled to support comfort and energy efficiency?
+| Condition | Question to ask |
+|---|---|
+| Sun and UV exposure | Which exterior paints, coatings, or materials do you recommend for sun-exposed surfaces, and what maintenance will they need? |
+| Monsoon rain | How will roof penetrations, flashing, and the connection between new and existing construction be detailed to manage water? |
+| Wind | How will outdoor structures such as patio covers or pergolas be designed and attached for wind? Will engineering be needed? |
+| Drainage | How will grading and drainage around new construction direct water away from the foundation? |
+| Heat and energy use | How will insulation, windows, and air sealing be handled to support comfort and energy efficiency? |
 
 Good answers are specific to your project and explain trade-offs. Be wary of promises that a material will last forever or never need maintenance.
 
