@@ -9,7 +9,7 @@ export const BLOG_POSTS = [
     image: '/assets/blog/monsoon-pergolas-header.webp',
     body: `For homeowners in Sierra Vista and Hereford, the outdoor living space is an extension of the home. However, the Southeast Arizona climate presents a unique set of challenges that standard "big box" pergola kits are often unequipped to handle. While shade is the primary driver for many backyard projects, the reality of living in Cochise County means your structure must be engineered for two extremes: the relentless, high-altitude UV rays of the summer and the violent, wind-heavy moisture of the monsoon season.
 
-At Su Casa Builders Inc, we approach custom pergola construction in Sierra Vista, AZ, through the lens of a general contractor. This means we don't just look at how the wood looks against your siding; we look at how the structure interacts with local wind loads, soil conditions, and drainage requirements. Engineering a pergola for "real" protection requires a shift in philosophy from purely decorative to structurally defensive.
+At [Su Casa Builders Inc](https://sucasabuildersinc.com/), we approach [custom pergola construction in Sierra Vista, AZ](https://sucasabuildersinc.com/#services), through the lens of a general contractor. This means we don't just look at how the wood looks against your siding; we look at how the structure interacts with local wind loads, soil conditions, and drainage requirements. Engineering a pergola for "real" protection requires a shift in philosophy from purely decorative to structurally defensive.
 
 ## The Southeast Arizona Climate Challenge: Why Standard Designs Fail
 
@@ -21,7 +21,7 @@ Sierra Vista's elevation means the sun is more than just hot — it is corrosive
 
 ### Monsoon Winds and Uplift
 
-The monsoon season brings sudden, intense bursts of wind that can reach speeds capable of lifting unanchored or poorly designed structures. In engineering terms, a pergola roof — even one with open slats — acts as a sail. If the rafters and beams are not mechanically fastened with the correct hardware, or if the posts are not deeply anchored, the wind can create enough uplift to shift or collapse the entire unit.
+The monsoon season brings sudden, intense bursts of wind that can reach speeds capable of lifting unanchored or poorly designed structures. In engineering terms, a pergola roof — even one with open slats — acts as a sail. If the rafters and beams are not mechanically fastened with the correct hardware, or if the posts are not deeply anchored, [the wind can create enough uplift](https://www.westerntimberframe.com/how-custom-pergolas-perform-in-harsh-weather-conditions/) to shift or collapse the entire unit.
 
 ### Flash Rain and Drainage
 
@@ -39,7 +39,7 @@ A pergola is only as strong as its connection to the earth. In Hereford and Sier
 
 ### Deep-Set Concrete Footings
 
-We do not recommend securing a pergola simply to a thin patio slab. For true monsoon protection, posts should be anchored into dedicated concrete footings that extend deep enough to resist the lateral forces of high winds. This "ballast" effect ensures that even if the wind creates significant uplift, the weight of the concrete keeps the structure stationary.
+We do not recommend securing a pergola simply to a thin patio slab. For true monsoon protection, posts should be anchored into [dedicated concrete footings that extend deep enough to resist the lateral forces of high winds](https://aeoutdoorliving.com/learning-center/pergola-ramada-design-phoenix). This "ballast" effect ensures that even if the wind creates significant uplift, the weight of the concrete keeps the structure stationary.
 
 ### Advanced Hardware and Connectors
 
@@ -109,7 +109,7 @@ Even the best-engineered structure requires maintenance to fight off the effects
 
 A pergola should be more than a weekend DIY project; it should be a permanent improvement to your property that adds value and utility. By focusing on engineering, material science, and local climate realities, Su Casa Builders, Inc. creates structures that stand firm when the monsoons roll in and provide cool relief when the sun is at its peak.
 
-Ready to upgrade your backyard with a thoughtfully designed pergola? Let Su Casa Builders, Inc. help you create an outdoor structure that balances style, functionality, and structural performance. Contact us to get started!
+Ready to upgrade your backyard with a thoughtfully designed pergola? Let Su Casa Builders, Inc. help you create an outdoor structure that balances style, functionality, and structural performance. [Contact us to get started](https://sucasabuildersinc.com/#contact)!
 
 ## Frequently Asked Questions: Custom Pergola Construction in Sierra Vista
 
@@ -297,7 +297,7 @@ One of the most significant omissions in advertised base prices is the cost of s
 
 Site preparation involves clearing brush, removing rocks, and, most importantly, grading the land to ensure proper drainage. In a region known for heavy monsoon rains, drainage is not a luxury; it is a structural necessity. If your lot has an elevation change, you may require retaining walls or specialized foundation work that a standard base price never accounts for.
 
-Furthermore, utility trenching and hookups are frequently excluded. Bringing electricity, water, and septic or sewer lines from the property edge to the building site can add thousands to your custom home building estimates. When [Su Casa Builders, Inc.](https://sucasabuildersinc.com/) evaluates a project, we look at the specific geography of the Hereford or Sierra Vista site. We understand that a home is only as stable as the ground it sits on, and ignoring these foundational costs early in the process is a recipe for budget exhaustion before the walls even go up.
+Furthermore, utility trenching and hookups are frequently excluded. Bringing electricity, water, and septic or sewer lines from the property edge to the building site can add thousands to your custom home building estimates. When [[Su Casa Builders, Inc.](https://sucasabuildersinc.com/)](https://sucasabuildersinc.com/) evaluates a project, we look at the specific geography of the Hereford or Sierra Vista site. We understand that a home is only as stable as the ground it sits on, and ignoring these foundational costs early in the process is a recipe for budget exhaustion before the walls even go up.
 
 ## Beyond the Shell: The Reality of Upgrades and Finishes
 
