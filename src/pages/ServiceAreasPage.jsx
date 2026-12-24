@@ -5,10 +5,10 @@ import Footer  from '../components/Footer'
 
 const AREAS = [
   { name: 'Sierra Vista', description: 'Our home base — full-service general contracting across Sierra Vista and the surrounding neighborhoods.' },
-  { name: 'Bisbee', description: 'Historic home renovation, additions, and specialty construction in Bisbee.' },
+  { name: 'Bisbee', description: 'Additions and specialty construction in select areas of Bisbee.' },
   { name: 'Douglas', description: 'Residential and commercial construction services in Douglas.' },
-  { name: 'Tombstone', description: 'Framing, remodeling, and custom builds in Tombstone.' },
-  { name: 'Huachuca City', description: 'Home additions and remodeling projects in Huachuca City.' },
+  { name: 'Tombstone', description: 'Framing, additions, and custom builds in Tombstone.' },
+  { name: 'Huachuca City', description: 'Home additions and custom builds in Huachuca City.' },
   { name: 'Cochise County', description: 'Serving all of Cochise County, AZ — contact us to confirm availability in your area.' },
 ]
 

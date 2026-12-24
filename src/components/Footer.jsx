@@ -21,7 +21,7 @@ function FooterLink({ href, children }) {
 const SERVICE_LINKS = [
   { label: 'Custom Home Design', href: '#services' },
   { label: 'Home Construction', href: '#services' },
-  { label: 'Renovations and Additions', href: '#services' },
+  { label: 'Room Additions', href: '#services' },
   { label: 'Windows', href: '#services' },
   { label: 'Pergolas', href: '#services' },
   { label: 'Subcontracting', href: '#services' },
@@ -31,7 +31,7 @@ const SERVICE_LINKS = [
 
 const PROJECT_LINKS = [
   { label: 'Custom Homes', href: '#projects' },
-  { label: 'Renovations', href: '#projects' },
+  { label: 'Additions', href: '#projects' },
   { label: 'Testimonials', href: '#testimonials' },
   { label: 'Contact', href: '#contact' },
 ]

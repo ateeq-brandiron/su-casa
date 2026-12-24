@@ -9,7 +9,7 @@ export default function ProjectsPage() {
     <>
       <Helmet>
         <title>Featured Projects | Su Casa Builders Inc – Sierra Vista, AZ</title>
-        <meta name="description" content="Browse completed construction projects by Su Casa Builders Inc in Sierra Vista &amp; Cochise County, AZ. Framing, home additions, remodeling, and custom home builds." />
+        <meta name="description" content="Browse completed construction projects by Su Casa Builders Inc in Sierra Vista &amp; Cochise County, AZ. Framing, home additions, and custom home builds." />
         <link rel="canonical" href="https://sucasabuildersinc.com/projects/" />
         <meta property="og:url" content="https://sucasabuildersinc.com/projects/" />
         <meta property="og:title" content="Featured Projects | Su Casa Builders Inc – Sierra Vista, AZ" />

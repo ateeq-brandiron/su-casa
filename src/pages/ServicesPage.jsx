@@ -9,7 +9,7 @@ export default function ServicesPage() {
     <>
       <Helmet>
         <title>Construction Services | Su Casa Builders Inc – Sierra Vista, AZ</title>
-        <meta name="description" content="General contracting, subcontracting, and specialty construction services in Sierra Vista &amp; Cochise County, AZ. Framing, home additions, remodeling, and custom homes since 2003." />
+        <meta name="description" content="General contracting, subcontracting, and specialty construction services in Sierra Vista &amp; Cochise County, AZ. Framing, painting, home additions, and custom homes since 2003." />
         <link rel="canonical" href="https://sucasabuildersinc.com/services/" />
         <meta property="og:url" content="https://sucasabuildersinc.com/services/" />
         <meta property="og:title" content="Construction Services | Su Casa Builders Inc – Sierra Vista, AZ" />
