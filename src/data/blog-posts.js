@@ -9,7 +9,7 @@ export const BLOG_POSTS = [
     image: '/assets/blog/monsoon-pergolas-header.webp',
     body: `For homeowners in Sierra Vista and Hereford, the outdoor living space is an extension of the home. However, the Southeast Arizona climate presents a unique set of challenges that standard "big box" pergola kits are often unequipped to handle. While shade is the primary driver for many backyard projects, the reality of living in Cochise County means your structure must be engineered for two extremes: the relentless, high-altitude UV rays of the summer and the violent, wind-heavy moisture of the monsoon season.
 
-At [Su Casa Builders Inc](https://sucasabuildersinc.com/), we approach [custom pergola construction in Sierra Vista, AZ](https://sucasabuildersinc.com/#services), through the lens of a general contractor. This means we don't just look at how the wood looks against your siding; we look at how the structure interacts with local wind loads, soil conditions, and drainage requirements. Engineering a pergola for "real" protection requires a shift in philosophy from purely decorative to structurally defensive.
+At [Su Casa Builders, Inc.](https://sucasabuildersinc.com/), we approach [custom pergola construction in Sierra Vista, AZ](https://sucasabuildersinc.com/#services), through the lens of a general contractor. This means we don't just look at how the wood looks against your siding; we look at how the structure interacts with local wind loads, soil conditions, and drainage requirements. Engineering a pergola for "real" protection requires a shift in philosophy from purely decorative to structurally defensive.
 
 ## The Southeast Arizona Climate Challenge: Why Standard Designs Fail
 
@@ -86,7 +86,7 @@ Since 2003, Su Casa Builders, Inc. has operated with a "transparency-first" appr
 
 ### Why Custom Framing Matters
 
-Our background in B2B subcontracting for framing and roofing gives us a deeper understanding of load-bearing structures than a typical "handyman" service. We treat a pergola like a structural addition to your home. This means using straight-grained timber, checking for moisture content, and ensuring every cut is precise to prevent the gaps that lead to structural rot over time.
+Our background in B2B framing subcontracting gives us a deeper understanding of load-bearing structures than a typical "handyman" service. We treat a pergola like a structural addition to your home. This means using straight-grained timber, checking for moisture content, and ensuring every cut is precise to prevent the gaps that lead to structural rot over time.
 
 ### Local Expertise in Cochise County Codes
 
@@ -142,15 +142,15 @@ We analyze the sun's path across your property to ensure the slats are oriented 
   },
   {
     slug: 'aging-in-place-remodeling-sierra-vista',
-    title: 'Aging-in-Place Remodeling Sierra Vista: Safety & Access',
-    excerpt: `Staying in your home as you age requires strategic modifications — from curbless showers and grab bars to wider doorways and better lighting. Su Casa Builders has served Sierra Vista and Cochise County since 2003, delivering the structural expertise to make your home safe and accessible for the long term.`,
+    title: 'Aging-in-Place Home Modifications in Sierra Vista: Safety & Access',
+    excerpt: `Staying in your home as you age requires strategic modifications — from curbless showers and grab bars to wider doorways and better lighting. Su Casa Builders, Inc. has served Sierra Vista and Cochise County since 2003, delivering the structural expertise to make your home safe and accessible for the long term.`,
     date: '2026-11-25',
     category: 'Home Accessibility',
     readTime: '10 min read',
     image: '/assets/blog/aging-in-place-header.webp',
     body: `For many residents in Sierra Vista and across Cochise County, the home is more than just a building; it is a repository of memories and a sanctuary of independence. As we age, however, the physical layout of a house can present new challenges. What was once a simple threshold can become a trip hazard, and a standard bathtub may become difficult to navigate.
 
-Choosing to stay in your current residence rather than moving to a managed care facility is a process known as "aging in place." Achieving this safely requires a proactive approach to home modifications. At Su Casa Builders, we have been serving this community since 2003, and we understand that aging-in-place remodeling in Sierra Vista is about more than just construction — it is about providing peace of mind for homeowners and their families.
+Choosing to stay in your current residence rather than moving to a managed care facility is a process known as "aging in place." Achieving this safely requires a proactive approach to home modifications. At Su Casa Builders, Inc., we have been serving this community since 2003, and we understand that aging-in-place home modifications in Sierra Vista is about more than just construction — it is about providing peace of mind for homeowners and their families.
 
 ### What is Aging in Place?
 
@@ -158,9 +158,9 @@ Aging in place refers to the ability to live in one's own home and community saf
 
 ## Signs Your Home May Need Accessibility Modifications
 
-It is often better to plan for modifications before they become an emergency. Recognizing the early signs that a home is no longer serving your needs is the first step in a successful remodeling project. You might notice that certain tasks feel more strenuous than they used to, or perhaps you have experienced a "near-miss" slip in the bathroom.
+It is often better to plan for modifications before they become an emergency. Recognizing the early signs that a home is no longer serving your needs is the first step in a successful home modification project. You might notice that certain tasks feel more strenuous than they used to, or perhaps you have experienced a "near-miss" slip in the bathroom.
 
-Common indicators that it is time to consider aging-in-place remodeling include:
+Common indicators that it is time to consider aging-in-place home modifications include:
 
 - **Difficulty navigating stairs:** Even one or two steps at an entryway can become a barrier.
 - **Struggling in the bathroom:** If getting in or out of the tub feels precarious, or if you find yourself grabbing onto towel racks for balance (which are not designed to hold human weight), modifications are necessary.
@@ -170,7 +170,7 @@ Common indicators that it is time to consider aging-in-place remodeling include:
 
 ## The Bathroom: Prioritizing Safety in High-Risk Areas
 
-Statistically, the bathroom is one of the most hazardous rooms in the home due to wet surfaces and the physical requirements of bathing. When we discuss aging-in-place remodeling in Sierra Vista, the bathroom is usually the primary focus of the project.
+Statistically, the bathroom is one of the most hazardous rooms in the home due to wet surfaces and the physical requirements of bathing. When we discuss aging-in-place home modifications in Sierra Vista, the bathroom is usually the primary focus of the project.
 
 ### Curbless and Walk-In Showers
 
@@ -178,7 +178,7 @@ Traditional bathtubs require a high step-over, which can be dangerous. A curbles
 
 ### Grab Bars and Structural Blocking
 
-A common misconception is that grab bars can simply be screwed into any wall. For a grab bar to be safe, it must be anchored into solid wood blocking behind the drywall. During a remodel, Su Casa Builders ensures that this structural reinforcement is installed correctly. We recommend placing bars near the toilet and inside the shower area to provide stable points of contact.
+A common misconception is that grab bars can simply be screwed into any wall. For a grab bar to be safe, it must be anchored into solid wood blocking behind the drywall. During a home modification project, Su Casa Builders, Inc. ensures that this structural reinforcement is installed correctly. We recommend placing bars near the toilet and inside the shower area to provide stable points of contact.
 
 ### Comfort-Height Toilets
 
@@ -206,7 +206,7 @@ The transition from the outdoors to the indoors should be effortless. In Sierra 
 
 ### Step-Free Entry and Ramps
 
-If your home has a step up from the driveway or porch, a ramp or a graded walkway may be necessary. Su Casa Builders focuses on creating entries that are aesthetically pleasing and structurally sound, ensuring they withstand the intense Arizona sun and monsoon rains. A gradual slope is much safer than a steep incline and provides accessibility for everyone, from guests with strollers to residents with mobility aids.
+If your home has a step up from the driveway or porch, a ramp or a graded walkway may be necessary. Su Casa Builders, Inc. focuses on creating entries that are aesthetically pleasing and structurally sound, ensuring they withstand the intense Arizona sun and monsoon rains. A gradual slope is much safer than a steep incline and provides accessibility for everyone, from guests with strollers to residents with mobility aids.
 
 ### Widening Doorways and Hallways
 
@@ -230,9 +230,9 @@ If your home does have steps or long hallways, installing handrails on both side
 
 ## Structural Work Homeowners Often Overlook
 
-When considering aging-in-place remodeling in Sierra Vista, many people think of the visible changes. However, the most important work often happens behind the walls.
+When considering aging-in-place home modifications in Sierra Vista, many people think of the visible changes. However, the most important work often happens behind the walls.
 
-- **Wall Blocking:** As mentioned with grab bars, installing wood blocking during a renovation is a smart move even if you don't need the bars immediately. It "future-proofs" the home, making it easy to add safety features later without another major remodel.
+- **Wall Blocking:** As mentioned with grab bars, installing wood blocking during a renovation is a smart move even if you don't need the bars immediately. It "future-proofs" the home, making it easy to add safety features later without another major construction project.
 - **Electrical Outlet Height:** Raising electrical outlets a few inches higher than the standard position can reduce the amount of bending required to plug in lamps or appliances.
 - **Structural Framing:** Widening a doorway often involves moving studs and ensuring the header (the beam above the door) is properly supported. This requires a general contractor who understands the structural integrity of your specific home type.
 
@@ -244,7 +244,7 @@ Our local climate also plays a role. We use materials that are durable enough to
 
 ## Phasing the Work: What to Do Now vs. Later
 
-You don't have to remodel your entire home all at once. Many homeowners choose to phase their aging-in-place modifications to manage costs and minimize disruption.
+You don't have to modify your entire home all at once. Many homeowners choose to phase their aging-in-place modifications to manage costs and minimize disruption.
 
 1. **Phase 1 (Immediate Safety):** Focus on the bathroom. Install grab bars and a comfort-height toilet. Improve lighting in hallways and entryways.
 2. **Phase 2 (Accessibility):** Address the main entry to the home. Replace round doorknobs with lever handles.
@@ -254,11 +254,11 @@ By planning these phases with a contractor, you can ensure that the work done to
 
 ## The Importance of Choosing a Local Expert
 
-Aging-in-place remodeling is a specialized field that requires a deep understanding of both structural engineering and human ergonomics. Since 2003, Su Casa Builders has maintained stable local crews who take pride in their work. We don't just build; we build for the long-term well-being of our neighbors.
+Aging-in-place home modification is a specialized field that requires a deep understanding of both structural engineering and human ergonomics. Since 2003, Su Casa Builders, Inc. has maintained stable local crews who take pride in their work. We don't just build; we build for the long-term well-being of our neighbors.
 
 Choosing a contractor who is locally owned and operated means you have a partner who understands the specific building codes and environmental challenges of Cochise County. If you are unsure of where to start, our team can help you prioritize modifications based on your current needs and long-term goals. For tips on vetting a professional, read our article on [How to Choose the Right General Contractor in Sierra Vista, AZ](https://sucasabuildersinc.com/blog/how-to-choose-a-general-contractor-sierra-vista-az/).
 
-## Frequently Asked Questions: Aging-in-Place Remodeling
+## Frequently Asked Questions: Aging-in-Place Home Modifications
 
 ### How wide should doorways be for a wheelchair?
 
@@ -280,16 +280,16 @@ Many of these modifications, such as walk-in showers, improved lighting, and ope
 
 Most experts agree that the bathroom is the most critical area. Reducing the risk of slips and falls in the shower and improving toilet accessibility provides the most immediate impact on daily safety and independence.
 
-## Schedule Your Consultation with Su Casa Builders
+## Schedule Your Consultation with Su Casa Builders, Inc.
 
-Making your home safer shouldn't be a source of stress. Whether you are planning for the future or need immediate modifications to accommodate a change in mobility, Su Casa Builders is here to help. Our team provides clear communication, transparent pricing, and the structural expertise needed to make your home a safe haven for years to come.
+Making your home safer shouldn't be a source of stress. Whether you are planning for the future or need immediate modifications to accommodate a change in mobility, Su Casa Builders, Inc. is here to help. Our team provides clear communication, transparent pricing, and the structural expertise needed to make your home a safe haven for years to come.
 
-**Ready to make your home more accessible? Contact Su Casa Builders today to schedule an in-home accessibility consultation in Sierra Vista or Hereford.**`,
+**Ready to make your home more accessible? Contact Su Casa Builders, Inc. today to schedule an in-home accessibility consultation in Sierra Vista or Hereford.**`,
   },
   {
     slug: 'hidden-costs-sierra-vista-new-construction',
     title: 'The Hidden Costs of Sierra Vista New Construction Prices',
-    excerpt: `The "starting from" price on a new home in Sierra Vista rarely tells the whole story. From site preparation and permits to climate-resilient materials and local labor, Su Casa Builders breaks down what's often left out of construction estimates—and how to plan your budget with confidence.`,
+    excerpt: `The "starting from" price on a new home in Sierra Vista rarely tells the whole story. From site preparation and permits to climate-resilient materials and local labor, Su Casa Builders, Inc. breaks down what's often left out of construction estimates—and how to plan your budget with confidence.`,
     date: '2026-11-18',
     category: 'New Construction',
     readTime: '10 min read',
@@ -328,7 +328,7 @@ Building in Southeast Arizona requires a specific set of skills and a deep under
 
 For example, roofing and painting are not just aesthetic choices here; they are the home's primary defense systems. A standard roof might be included in a base price, but is it engineered for monsoon winds? A basic exterior paint job might look good on day one, but will it fade and crack under the Arizona UV index within three years?
 
-Su Casa Builders, Inc. operates as both a general contractor and a specialized subcontractor in framing, roofing, and painting. We use this dual expertise to ensure that the methods used in our builds are engineered for the local climate. This might mean a higher initial investment in premium paints or reinforced roofing materials, but it eliminates the "hidden cost" of premature repairs and maintenance that plague cheaply built spec homes.
+Su Casa Builders, Inc. operates as both a general contractor and a specialized subcontractor in framing and painting. We use this dual expertise to ensure that the methods used in our builds are engineered for the local climate. This might mean a higher initial investment in premium paints or climate-rated materials, but it eliminates the "hidden cost" of premature repairs and maintenance that plague cheaply built spec homes.
 
 ## The 'Hidden' Labor: Why Local Crews and Stability Matter
 
@@ -358,7 +358,7 @@ When you choose to work with a locally owned general contractor who has served t
 
 Navigating the complexities of new home construction costs in Sierra Vista, AZ, doesn't have to be a gamble. The "starting from" price is just a starting point—a single data point in a much larger conversation. To build a home that lasts, you need a budget that accounts for the land, the climate, the regulations, and your personal requirements.
 
-If you are ready to move past the marketing slogans and start a real conversation about your custom home building project, Su Casa Builders, Inc. is here to help. Whether you are looking for a full-service general contractor for a custom home in Hereford or need a reliable framing and roofing crew for a light commercial project, we bring the same level of precision and honesty to every job.
+If you are ready to move past the marketing slogans and start a real conversation about your custom home building project, Su Casa Builders, Inc. is here to help. Whether you are looking for a full-service general contractor for a custom home in Hereford or need a reliable framing crew for a light commercial project, we bring the same level of precision and honesty to every job.
 
 Don't let unexpected expenses derail your dream. By focusing on durable structures, clear communication, and straightforward scheduling, we ensure that the only surprise you experience is how much you love your finished home. Let's work together to make your vision a reality.
 
@@ -387,14 +387,14 @@ The best way to ensure accuracy is to work with a local contractor who provides 
   {
     slug: 'wood-framing-high-desert-structural-philosophy',
     title: 'Wood Framing for the High Desert: Structural Philosophy',
-    excerpt: `Building in Sierra Vista and Cochise County means wood framing must account for 40°F daily temperature swings, low humidity, and intense UV exposure. Su Casa Builders has refined a structural philosophy over 20+ years to ensure every frame is built for Arizona's unique climate challenges.`,
+    excerpt: `Building in Sierra Vista and Cochise County means wood framing must account for 40°F daily temperature swings, low humidity, and intense UV exposure. Su Casa Builders, Inc. has refined a structural philosophy over 20+ years to ensure every frame is built for Arizona's unique climate challenges.`,
     date: '2026-11-11',
     category: 'Structural & Framing',
     readTime: '11 min read',
     image: '/assets/blog/wood-framing-header.webp',
     body: `In the construction world, wood is often viewed as a universal language. However, any experienced builder will tell you that wood "speaks" differently depending on where it is planted. In the high-desert environment of Sierra Vista, Hereford, and the broader Cochise County area, the rules of residential framing change significantly.
 
-At Su Casa Builders, Inc, we have been operating as a [locally owned general contractor](https://sucasabuildersinc.com/) since 2003. Over two decades of building in Southeast Arizona, we have refined a structural philosophy that prioritizes the realities of the Arizona sun and our unique seasonal weather patterns. When you are planning a custom home or a light commercial addition, understanding why "standard" framing isn't enough for the high desert is the first step toward a durable structure.
+At Su Casa Builders, Inc., we have been operating as a [locally owned general contractor](https://sucasabuildersinc.com/) since 2003. Over two decades of building in Southeast Arizona, we have refined a structural philosophy that prioritizes the realities of the Arizona sun and our unique seasonal weather patterns. When you are planning a custom home or a light commercial addition, understanding why "standard" framing isn't enough for the high desert is the first step toward a durable structure.
 
 ## The High-Desert Climate: A Structural Challenge
 
@@ -414,7 +414,7 @@ While framing is eventually covered by sheathing and siding, the period during w
 
 ## Material Selection: Choosing Lumber for Longevity
 
-Not all wood is created equal, especially when it is destined for a high-desert jobsite. A significant part of our approach at Su Casa Builders involves the careful vetting of materials. We understand that the "cheapest" lumber often carries the highest long-term cost in a dry climate.
+Not all wood is created equal, especially when it is destined for a high-desert jobsite. A significant part of our approach at Su Casa Builders, Inc. involves the careful vetting of materials. We understand that the "cheapest" lumber often carries the highest long-term cost in a dry climate.
 
 ### Dimensional Stability
 
@@ -426,7 +426,7 @@ For longer spans or load-bearing sections of a custom home, we often lean toward
 
 ## Structural Framing Techniques for Sierra Vista, AZ
 
-The way we frame in Cochise County differs from how a crew might work in a more temperate zone. Su Casa Builders, Inc utilizes stable local crews rather than rotating through subcontractors who may not be familiar with desert conditions, maintaining a high standard of craftsmanship.
+The way we frame in Cochise County differs from how a crew might work in a more temperate zone. Su Casa Builders, Inc. utilizes stable local crews rather than rotating through subcontractors who may not be familiar with desert conditions, maintaining a high standard of craftsmanship.
 
 ### Precision in Joist and Stud Spacing
 
@@ -457,11 +457,11 @@ When a frame is caught in a monsoon rain, the wood absorbs moisture rapidly. Our
 
 ## The Role of the General Contractor in Structural Integrity
 
-As a full-service general contractor in Sierra Vista since 2003, Su Casa Builders oversees the project from the initial framing to the final coat of paint. This holistic view is essential for structural success.
+As a full-service general contractor in Sierra Vista since 2003, Su Casa Builders, Inc. oversees the project from the initial framing to the final coat of paint. This holistic view is essential for structural success.
 
 ### Coordination Between Trades
 
-Because we also function as specialized trade subcontractors for framing, roofing, and painting, we understand how these systems interact. A framer who doesn't understand roofing might leave a transition that is difficult to waterproof. A painter who doesn't understand wood movement might apply a finish that cracks as the wood settles.
+Because we also function as specialized trade subcontractors for framing and painting, we understand how these systems interact. A framer who doesn't understand roofing might leave a transition that is difficult to waterproof. A painter who doesn't understand wood movement might apply a finish that cracks as the wood settles.
 
 At Su Casa Builders, Inc., we ensure that the "bones" of the house are prepared for the trades that follow. Our straightforward scheduling and clear upfront pricing mean that the structural phase of your build isn't rushed, but it is executed with the precision required to support a long-lasting exterior finish.
 
@@ -491,7 +491,7 @@ Our local footprint allows us to understand the specific wind tunnels and soil c
 
 ### Stable Local Crews
 
-In the construction industry, turnover is a common problem. However, Su Casa Builders prides itself on stable local crews. This stability means that the person nailing your studs together understands our specific structural philosophy. They aren't just following a blueprint; they are applying years of experience in the Arizona sun to ensure the work is done right.
+In the construction industry, turnover is a common problem. However, Su Casa Builders, Inc. prides itself on stable local crews. This stability means that the person nailing your studs together understands our specific structural philosophy. They aren't just following a blueprint; they are applying years of experience in the Arizona sun to ensure the work is done right.
 
 ## Strategic Planning for Your Build
 
@@ -503,7 +503,7 @@ We believe in direct communication. When we discuss your framing plan, we provid
 
 ### Direct Owner Accountability
 
-When you work with Su Casa Builders, Inc. you are working with a company where the owner is involved and accountable for every nail. This level of oversight is rare in larger, regional firms, and it is a cornerstone of our craftsmanship promise.
+When you work with Su Casa Builders, Inc. you are working with a company where the owner is involved. This level of oversight is rare in larger, regional firms, and it is a cornerstone of our craftsmanship promise.
 
 ## Structural Philosophy FAQ
 
@@ -529,29 +529,29 @@ Absolutely. Wood framing is a cost-effective and durable solution for light comm
 
 ## Build Your Home on a Strong Foundation
 
-The skeleton of your home or business is not the place to compromise. In the high desert of Sierra Vista, Hereford, and Cochise County, the environment is constantly testing the integrity of your structure. By choosing a partner like Su Casa Builders, you are choosing a team that understands the nuances of wood framing in Arizona.
+The skeleton of your home or business is not the place to compromise. In the high desert of Sierra Vista, Hereford, and Cochise County, the environment is constantly testing the integrity of your structure. By choosing a partner like Su Casa Builders, Inc., you are choosing a team that understands the nuances of wood framing in Arizona.
 
 We have spent over 20 years perfecting our approach. From material selection to monsoon-ready bracing, every decision we make is designed to ensure your property remains beautiful, functional, and structurally sound for a lifetime.
 
-**Planning a new home in the high desert?** Partner with Su Casa Builders for [professional construction solutions](https://sucasabuildersinc.com/#services) designed around your property's needs. Contact us to discuss your project!`,
+**Planning a new home in the high desert?** Partner with Su Casa Builders, Inc. for [professional construction solutions](https://sucasabuildersinc.com/#services) designed around your property's needs. Contact us to discuss your project!`,
   },
   {
     slug: 'dual-revenue-reliability-su-casa-builders-advantage',
     title: 'Dual-Revenue Reliability: The Su Casa Builders Advantage',
-    excerpt: `Most GCs manage—they don't build. Su Casa Builders operates as both a general contractor and a specialized subcontractor in framing, roofing, and painting, giving clients in Sierra Vista and Cochise County a single point of accountability, streamlined scheduling, and transparent pricing with no middleman markups.`,
+    excerpt: `Most GCs manage—they don't build. Su Casa Builders, Inc. operates as both a general contractor and a specialized subcontractor in framing and painting, giving clients in Sierra Vista and Cochise County a single point of accountability, streamlined scheduling, and transparent pricing with no middleman markups.`,
     date: '2026-11-04',
     category: 'General Contracting',
     readTime: '10 min read',
     image: '/assets/blog/dual-revenue-header.webp',
     body: `In the construction industry, the traditional model often resembles a complex web of hand-offs. A homeowner or commercial property owner hires a General Contractor (GC), who then hires a series of independent subcontractors, who may, in turn, rely on temporary labor to fill the gaps. While this model is standard, it is frequently the source of the most common frustrations in building: scheduling delays, "finger-pointing" when errors occur, and fluctuating costs that seem to appear out of thin air.
 
-At Su Casa Builders, we have operated differently since 2003. Based in Sierra Vista and serving the greater Cochise County area, we have refined a dual-revenue model. We act as the General Contractor for custom homes, additions, and light commercial projects, but we also maintain our own stable, local crews to perform specialized B2B subcontracting in framing, roofing, and painting. This isn't just a business strategy; it is a philosophy of reliability. When your GC is also the trade professional performing the critical structural work, the result is a level of accountability that external-only models simply cannot match.
+At Su Casa Builders, Inc., we have operated differently since 2003. Based in Sierra Vista and serving the greater Cochise County area, we have refined a dual-revenue model. We act as the General Contractor for custom homes, additions, and light commercial projects, but we also maintain our own stable, local crews to perform specialized B2B subcontracting in framing and painting. This isn't just a business strategy; it is a philosophy of reliability. When your GC is also the trade professional performing the critical structural work, the result is a level of accountability that external-only models simply cannot match.
 
 ## The Myth of the "Paper Contractor" and the Reality of Craftsmanship
 
 In the modern market, many general contracting firms have evolved into what we call "paper contractors." These are entities that own a laptop and a list of phone numbers but do not own a hammer or employ a single tradesperson directly. They manage the logistics, which is a vital skill, but they are entirely dependent on the availability and whim of third-party subcontractors. If a crew finds a more lucrative job across the state, the paper contractor is left making excuses to the client about why no one showed up on Tuesday.
 
-Su Casa Builders, Inc. was built on the principle that "We have quality nailed." To live up to that tagline, we realized early on that we needed to control the most critical phases of the build. By maintaining our own internal capabilities for framing, roofing, and painting and offering Pella Windows, we move beyond mere management and into the realm of [direct craftsmanship](https://felixconstruction.com/careers).
+Su Casa Builders, Inc. was built on the principle that "We have quality nailed." To live up to that tagline, we realized early on that we needed to control the most critical phases of the build. By maintaining our own internal capabilities for framing and painting and offering Pella Windows, we move beyond mere management and into the realm of [direct craftsmanship](https://felixconstruction.com/careers).
 
 When a Sierra Vista homeowner hires us for a custom home or a significant addition, they aren't just hiring a manager; they are hiring a team of local experts who will be on-site physically executing the work. This integration ensures that the structural philosophy we promise during the design phase is the one actually implemented in the field. In the high desert of Southeast Arizona, where wood framing requires a specific structural philosophy to combat the intense sun and dry heat, this direct control is not just a benefit—it is a necessity for long-term durability.
 
@@ -559,7 +559,7 @@ When a Sierra Vista homeowner hires us for a custom home or a significant additi
 
 One of the greatest stressors in any construction project is the "waiting game." You have likely heard stories of projects stalling for weeks because the plumber is waiting for the framer, or the painter is waiting for the roofer to finish. In a traditional model, the GC is often at the mercy of these independent schedules. If one subcontractor falls behind, it creates a domino effect that can push a completion date back by months.
 
-Because Su Casa Builders, Inc. provides [integrated construction services](https://www.azleg.gov/ars/41/02580.htm), we hold the master key to the schedule. Our dual-revenue model means our crews are already synchronized. We don't have to wait for a third-party framing company to fit us into their calendar; we manage our own framing crews. We know exactly when the roofing team will be ready because they are part of the same organization, anchored by the same local roots in Hereford and Sierra Vista.
+Because Su Casa Builders, Inc. provides [integrated construction services](https://www.azleg.gov/ars/41/02580.htm), we hold the master key to the schedule. Our dual-revenue model means our crews are already synchronized. We don't have to wait for a third-party framing company to fit us into their calendar; we manage our own framing crews. Our crews are part of the same organization, anchored by the same local roots in Hereford and Sierra Vista.
 
 This level of coordination allows for straightforward scheduling. We don't deal in "best-guess" timelines. Because we are the ones performing the labor in key phases, we can provide clear, upfront timelines that reflect the reality of our internal capacity. For the client, this translates to a project that moves with purpose, avoiding the stagnant periods that characterize so many other construction experiences.
 
@@ -567,7 +567,7 @@ This level of coordination allows for straightforward scheduling. We don't deal 
 
 Perhaps the most significant advantage of working with a GC who also provides subcontractor services is the elimination of the "blame game." In a fractured construction model, if a leak occurs or a wall is out of plumb, the GC blames the subcontractor, and the subcontractor blames the supplier or the previous trade. The client is left in the middle, frustrated and facing potential extra costs.
 
-At Su Casa Builders, Inc. the buck stops with us. Since we handle the framing, roofing, and painting internally, there is no one else to point to. If we are building a custom home in Cochise County and we are also the ones who framed it and roofed it, we take 100% responsibility for the structural integrity of that building.
+At Su Casa Builders, Inc. the buck stops with us. Since we handle the framing and painting internally, there is no one else to point to. If we are building a custom home in Cochise County and we are also the ones who framed it, we take 100% responsibility for the structural integrity of that building.
 
 This internal accountability naturally leads to higher quality control. Our crews know that their work will be inspected by their own colleagues and supervisors who are responsible for the entire project's success. We aren't just trying to get through a "work order" and move to the next city; we are building our reputation in our own community, where we have operated since 2003. Every nail driven and every shingle laid is a reflection of our 20-plus-year local footprint.
 
@@ -575,15 +575,15 @@ This internal accountability naturally leads to higher quality control. Our crew
 
 We deal with an intense UV index that degrades materials faster than in almost any other climate, and we face seasonal monsoons that bring torrential rains and high winds.
 
-Our integrated approach allows us to specialize in engineering structures specifically for these conditions. When we act as the framing and roofing subcontractor, we apply a deep understanding of local climate realities. We know how the high desert sun affects wood expansion and how monsoon-driven winds impact roof uplift.
+Our integrated approach allows us to specialize in engineering structures specifically for these conditions. When we act as the framing subcontractor, we apply a deep understanding of local climate realities. We know how the high desert sun affects wood expansion and how monsoon-driven winds stress a structure.
 
-For example, when we design and build outdoor living spaces—such as pergolas, covered patios, and metal awnings—we aren't just looking at the aesthetics. We are looking at the structural framing and roofing requirements necessary to ensure that a screened porch or a patio cover doesn't just look good on day one, but remains standing after a decade of Arizona summers. Because we perform the work ourselves, we can guarantee that the materials and techniques used are the ones best suited for Cochise County's unique environment.
+For example, when we design and build outdoor living spaces—such as pergolas, covered patios, and metal awnings—we aren't just looking at the aesthetics. We are looking at the structural framing requirements necessary to ensure that a screened porch or a patio cover doesn't just look good on day one, but remains standing after a decade of Arizona summers. Because we perform the work ourselves, we can guarantee that the materials and techniques used are the ones best suited for Cochise County's unique environment.
 
 ## Transparency and Clear Upfront Pricing
 
 One of the most common complaints about the construction industry is the "starting from" price. Many contractors will quote a low initial number to win a contract, only to bury the client in change orders and hidden costs once the project is underway. Often, these costs arise because the GC didn't realize how much their subcontractors were going to charge or because the subcontractors discovered "unforeseen" issues that the GC didn't account for.
 
-Because Su Casa Builders, Inc. is a locally owned and operated general contractor and a B2B subcontractor, we have a granular understanding of costs. We know exactly what the labor and materials for framing, roofing, and painting cost because we handle them every day. This allows us to offer clear, upfront pricing with a transparency-first approach.
+Because Su Casa Builders, Inc. is a locally owned and operated general contractor and a B2B subcontractor, we have a granular understanding of costs. We know exactly what the labor and materials for framing and painting cost because we handle them every day. This allows us to offer clear, upfront pricing with a transparency-first approach.
 
 We don't need to guess what a framing crew will charge us; we are the framing crew. This eliminates the "markup on a markup" that often happens when a GC subcontracts every single aspect of a build. We provide our clients in Sierra Vista and Hereford with a straightforward financial picture from the beginning, demystifying the hidden costs that plague the industry.
 
@@ -591,31 +591,31 @@ We don't need to guess what a framing crew will charge us; we are the framing cr
 
 The construction industry is notorious for high turnover and "ghosting." Many companies rely on revolving doors of temporary workers who have no long-term stake in the company's reputation. Su Casa Builders, Inc. differentiates itself through its stable, local crews.
 
-Our team members aren't just names on a payroll; they are the backbone of our 20-year history in Cochise County. Many of our crew members have been with us through countless monsoons and hundreds of custom builds. This stability is the secret ingredient to our "quality nailed" promise. When you have a team that has worked together for years, they develop a shorthand and a collective standard of excellence that a group of strangers simply cannot replicate.
+Our team members aren't just names on a payroll; they are the backbone of our 20-year history in Cochise County. Many of our crew members have been with us through hundreds of custom builds. This stability is the secret ingredient to our "quality nailed" promise. When you have a team that has worked together for years, they develop a shorthand and a collective standard of excellence.
 
-For a homeowner, this means seeing familiar faces on the job site. It means knowing that the people framing your house are the same people who will be there to roof it and paint it. This continuity builds trust and ensures that the specific instructions and nuances of your project are carried through every phase of construction without being lost in translation between different companies.
+For a homeowner, this means seeing familiar faces on the job site. It means knowing that the same company is accountable for your project from framing through finish. This continuity builds trust and ensures that the specific instructions and nuances of your project are carried through every phase of construction without being lost in translation between different companies.
 
 ## Versatility: From Custom Homes to Light Commercial
 
-Our dual-revenue model doesn't just benefit residential clients; it is equally effective for light commercial property owners and regional general contractors who need reliable partners. Because we maintain specialized expertise in framing, roofing, and painting, we are a trusted subcontractor for other GCs across Southeast Arizona who need a subcontractor they can trust to show up and perform to code.
+Our dual-revenue model doesn't just benefit residential clients; it is equally effective for light commercial property owners and regional general contractors who need reliable partners. As a company that specializes in framing and painting, we are a trusted subcontractor for other GCs across Southeast Arizona who need a subcontractor they can trust to show up and perform to code.
 
-For commercial owners, this means we can handle everything from structural modifications to full-scale commercial framing and roofing. Whether it's a new retail space in Sierra Vista or a structural renovation in Hereford, our integrated approach ensures that the project remains on schedule and within budget. We understand the local building codes in Cochise County intimately, ensuring that every commercial project is not only durable but fully compliant with all regional regulations.
+For commercial owners, this means we can handle everything from structural modifications to full-scale commercial framing. Whether it's a new retail space in Sierra Vista or a structural modification in Hereford, our integrated approach ensures that the project remains on schedule and within budget. We understand the local building codes in Cochise County intimately, ensuring that every commercial project is not only durable but fully compliant with all regional regulations.
 
-This versatility also extends to specialized [residential construction services](https://sucasabuildersinc.com/#services) needs, such as aging-in-place remodeling and Pella window replacements. Because we have the structural expertise of a framer and the finishing expertise of a painter, we can execute complex remodels that require both heavy lifting and fine detail. We don't have to call in three different companies to replace a window and repair the surrounding wall; we have the internal skills to handle the entire scope.
+This versatility also extends to specialized [residential construction services](https://sucasabuildersinc.com/#services) needs, such as aging-in-place modifications and Pella window replacements. Because we have the structural expertise of a framer and the finishing expertise of a painter, we can execute complex projects that require both heavy lifting and fine detail. We don't have to call in three different companies to replace a window and repair the surrounding wall; we have the internal skills to handle the entire scope.
 
 ## Why "Locally Owned and Operated" Matters
 
-In an era where regional and national construction entities are expanding into smaller markets, the value of a truly local partner cannot be overstated. Su Casa Builders isn't a franchise or a satellite office of a Phoenix-based firm. We are rooted in Sierra Vista.
+In an era where regional and national construction entities are expanding into smaller markets, the value of a truly local partner cannot be overstated. Su Casa Builders, Inc. isn't a franchise or a satellite office of a Phoenix-based firm. We are rooted in Sierra Vista.
 
 Being local means we are accountable to our neighbors. If a roof we installed in 2010 has an issue after a record-breaking monsoon, we are here to answer the call. We aren't going to disappear when the project ends. Our reputation is built on two decades of integrity-driven service in Cochise County.
 
-Our deep local roots also mean we have established relationships with local inspectors and permit offices. We know the [specific requirements for building](https://roc.az.gov/) in Hereford vs. Sierra Vista. We understand the soil conditions, the wind patterns, and the drainage needs of the high desert. This local knowledge, combined with our integrated service model, makes Su Casa Builders a dependable partner for anyone looking to build for the long term in Southeast Arizona.
+Our deep local roots also mean we have established relationships with local inspectors and permit offices. We know the [specific requirements for building](https://roc.az.gov/) in Hereford vs. Sierra Vista. We understand the soil conditions, the wind patterns, and the drainage needs of the high desert. This local knowledge, combined with our integrated service model, makes Su Casa Builders, Inc. a dependable partner for anyone looking to build for the long term in Southeast Arizona.
 
 ## Choosing a More Connected Construction Experience
 
 Ultimately, the decision of who to hire for your construction project comes down to trust. Do you trust a fragmented system of disconnected subcontractors, or do you trust a unified team with a 20-year track record of doing the work themselves?
 
-The dual-revenue model of Su Casa Builders—serving as both your General Contractor and your specialized subcontractor—is designed to provide peace of mind. It simplifies communication, ensures structural accountability, and delivers a level of craftsmanship that only comes from stable, local crews who take pride in their work.
+The dual-revenue model of Su Casa Builders, Inc.—serving as both your General Contractor and your specialized subcontractor—is designed to provide peace of mind. It simplifies communication, ensures structural accountability, and delivers a level of craftsmanship that only comes from stable, local crews who take pride in their work.
 
 We invite you to experience the difference that integrated construction services can make. Whether you are planning a custom home, an addition, or a light commercial project, choose a partner who has quality nailed from the first frame to the final coat of paint.
 
@@ -623,25 +623,25 @@ We invite you to experience the difference that integrated construction services
 
 ### 1. What is the main benefit of hiring a GC that also does subcontracting?
 
-The primary benefit is accountability. When a General Contractor like Su Casa Builders uses their own internal crews for framing, roofing, and painting, there is no "middleman." This leads to better communication, more accurate scheduling, and a single point of responsibility for the quality and structural integrity of the project.
+The primary benefit is accountability. When a General Contractor like Su Casa Builders, Inc. uses their own internal crews for framing and painting, there is no "middleman." This leads to better communication, more accurate scheduling, and a single point of responsibility for the quality and structural integrity of the project.
 
 ### 2. Does this model make the project more expensive?
 
 Actually, it often makes the project more cost-effective. By handling key trades internally, we eliminate the multiple layers of markups that occur when a GC has to hire external subcontractors for every task. It also reduces the likelihood of costly delays and "surprise" charges during the build.
 
-### 3. Are Su Casa Builders' crews local to the Sierra Vista area?
+### 3. Are Su Casa Builders, Inc.'s crews local to the Sierra Vista area?
 
 Yes. We are locally owned and operated, and we pride ourselves on maintaining stable, local crews. Many of our team members live in Sierra Vista, Hereford, and the surrounding Cochise County area, which contributes to our deep understanding of the local climate and building codes.
 
 ### 4. How does the Arizona climate affect the way you build?
 
-The intense sun and monsoon rains in Southeast Arizona require a specific structural philosophy. Because we handle our own framing and roofing, we can ensure that every structure is engineered to withstand high UV exposure and heavy seasonal rainfall, using materials and techniques proven to last in the high desert.
+The intense sun and monsoon rains in Southeast Arizona require a specific structural philosophy. Because we handle our own framing, we can ensure that every structure is engineered to withstand high UV exposure and heavy seasonal rainfall, using materials and techniques proven to last in the high desert.
 
 ### 5. Can Su Casa Builders, Inc. help with smaller projects, or only full custom homes?
 
 We handle a wide range of projects. While we are experts in custom home construction, our integrated model is perfect for residential additions, outdoor living spaces (like pergolas and screened porches), Pella window replacements, and light commercial structural modifications.
 
-Looking for a contractor who can simplify project coordination and deliver dependable workmanship? Discover how Su Casa Builders can bring your construction project together. [Contact us today](https://sucasabuildersinc.com/#contact).`,
+Looking for a contractor who can simplify project coordination and deliver dependable workmanship? Discover how Su Casa Builders, Inc. can bring your construction project together. [Contact us today](https://sucasabuildersinc.com/#contact).`,
   },
   {
     slug: 'how-to-choose-a-general-contractor-sierra-vista-az',
@@ -817,7 +817,7 @@ Not automatically. Compare what each bid includes, the materials specified, the 
 
 The right contractor should make your project easier to understand, not harder. Verifying licensing and insurance, comparing detailed estimates, and asking how the work will be managed gives you clearer expectations before construction starts.
 
-If you're planning a construction or home improvement project, you can learn more about [Su Casa Builders Inc.](https://sucasabuildersinc.com/) and [the services Su Casa provides](https://sucasabuildersinc.com/#services). When you're ready to talk through your project's scope and priorities, [contact Su Casa Builders to request an estimate](https://sucasabuildersinc.com/#contact).`,
+If you're planning a construction or home improvement project, you can learn more about [Su Casa Builders, Inc.](https://sucasabuildersinc.com/) and [the services Su Casa provides](https://sucasabuildersinc.com/#services). When you're ready to talk through your project's scope and priorities, [contact Su Casa Builders, Inc. to request an estimate](https://sucasabuildersinc.com/#contact).`,
   },
   {
     slug: 'custom-carpentry-sierra-vista-home',
@@ -829,7 +829,7 @@ If you're planning a construction or home improvement project, you can learn mor
     image: '/assets/blog/custom-carpentry-header.webp',
     body: `Custom carpentry upgrades for Sierra Vista homes usually fall into two groups: outdoor structures that make a yard usable in the sun, such as pergolas, covered patios, and screened porches, or elevate the interior of your home by expanding the layout or refreshing the trim, molding or building storage solutions. The right choice depends on how you plan to use the space, how much sun and rain protection you need, and how the new work will connect to your existing house.
 
-This guide from [Su Casa Builders Inc.](https://sucasabuildersinc.com/) walks through common carpentry upgrades, what each one involves, how local conditions affect material choices, and what to ask before you hire someone to build it.
+This guide from [Su Casa Builders, Inc.](https://sucasabuildersinc.com/) walks through common carpentry upgrades, what each one involves, how local conditions affect material choices, and what to ask before you hire someone to build it.
 
 ## What Is Custom Carpentry?
 
@@ -961,7 +961,7 @@ A general contractor manages a whole project and coordinates multiple trades. A 
 
 The most successful carpentry projects start with clear priorities: how you want to use the space, how much protection you need from sun and rain, and how the new work will fit your house. Thinking through materials, permits, and maintenance early helps avoid surprises once construction begins.
 
-If you are considering a carpentry project in Sierra Vista, you can [review the services Su Casa Builders offers](https://sucasabuildersinc.com/#services) or [contact Su Casa to request an estimate](https://sucasabuildersinc.com/#contact) and talk through your plans.`,
+If you are considering a carpentry project in Sierra Vista, you can [review the services Su Casa Builders, Inc. offers](https://sucasabuildersinc.com/#services) or [contact Su Casa to request an estimate](https://sucasabuildersinc.com/#contact) and talk through your plans.`,
   },
   {
     slug: 'room-addition-sierra-vista-planning-guide',
@@ -1075,7 +1075,7 @@ It may, but no addition guarantees a specific return. Value depends on the local
 
 A successful room addition starts with clear goals, an honest look at the site, and realistic expectations about permits, cost factors, and scheduling. The more of these questions you answer early, the fewer surprises you face once construction begins.
 
-If you are considering a room addition in Sierra Vista, Su Casa Builders Inc. can walk through your goals, review your property, and explain what the project may involve. [Contact Su Casa Builders](https://sucasabuildersinc.com/#contact) to request an estimate or schedule a consultation.`,
+If you are considering a room addition in Sierra Vista, Su Casa Builders, Inc. can walk through your goals, review your property, and explain what the project may involve. [Contact Su Casa Builders, Inc.](https://sucasabuildersinc.com/#contact) to request an estimate or schedule a consultation.`,
   },
   {
     slug: 'framing-stage-of-construction-guide',
@@ -1190,6 +1190,6 @@ Minor changes, such as moving a non-structural interior wall slightly, may be po
 
 The framing stage sets the structure, layout, and accuracy that every later stage depends on. Knowing what happens and what to check helps you stay involved in the right decisions at the right time.
 
-If you are planning new construction or an addition in Sierra Vista, Su Casa Builders Inc. can explain how framing fits into your project and what to expect at each stage. [Contact Su Casa Builders](https://sucasabuildersinc.com/) to request an estimate or schedule a consultation.`,
+If you are planning new construction or an addition in Sierra Vista, Su Casa Builders, Inc. can explain how framing fits into your project and what to expect at each stage. [Contact Su Casa Builders, Inc.](https://sucasabuildersinc.com/) to request an estimate or schedule a consultation.`,
   },
 ]
