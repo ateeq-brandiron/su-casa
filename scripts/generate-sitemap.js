@@ -10,7 +10,6 @@ const routes = [
   { path: '/projects/',     priority: '0.8', changefreq: 'monthly' },
   { path: '/service-areas/', priority: '0.7', changefreq: 'monthly' },
   { path: '/contact/',      priority: '0.7', changefreq: 'yearly'  },
-  { path: '/blog/',         priority: '0.8', changefreq: 'weekly'  },
   { path: '/blog/framing-stage-of-construction-guide/', priority: '0.7', changefreq: 'monthly' },
   { path: '/blog/room-addition-sierra-vista-planning-guide/', priority: '0.7', changefreq: 'monthly' },
   { path: '/blog/custom-carpentry-sierra-vista-home/', priority: '0.7', changefreq: 'monthly' },
