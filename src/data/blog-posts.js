@@ -1,4 +1,4 @@
-export const BLOG_POSTS = [
+const POSTS = [
   {
     slug: 'monsoon-resistant-pergolas-sierra-vista',
     title: 'Monsoon-Resistant Pergolas: Engineering for Sierra Vista',
@@ -1193,3 +1193,5 @@ The framing stage sets the structure, layout, and accuracy that every later stag
 If you are planning new construction or an addition in Sierra Vista, Su Casa Builders, Inc. can explain how framing fits into your project and what to expect at each stage. [Contact Su Casa Builders, Inc.](https://sucasabuildersinc.com/) to request an estimate or schedule a consultation.`,
   },
 ]
+
+export const BLOG_POSTS = [...POSTS].sort((a, b) => b.date.localeCompare(a.date))
